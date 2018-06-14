@@ -9,9 +9,19 @@ Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www
 
 ### Entwicklung
 
-### Service Development
+Zuständig für die Entwicklung des PoC sind Marcel Boer und Mario Krämer.
+**BILD**
+
+### Service Design
+
+Zusätzlich zur technischen Evaluation ist es die Aufgabe des Projektteams den vorliegenden Sachverhalt aus einer serviceorientierten Sicht zu beleuchten.  Es gilt verschiedene Varianten für die Lösung des gegebenen Sachverhaltes zu finden und diese gegeneinander aufzuwiegen. Diese Teilaufgabe wird von Marcus Friedrich und Jan Niclas Weiss übernommen.
+**BILD**
 
 ### Dokumentation
+
+Damit der Hackathon Früchte tragen kann, muss das Erarbeitete dokumentiert werden. Der Weg von den ersten Ideen bis zum fertigen PoC wird von Philipp Noack und M. Soleyman Fazeli niedergeschrieben. 
+**BILD**
+
 
 ## Konzept
 
