@@ -2,6 +2,6 @@
 
 ## IoT
 
-## Living_Lab
+## Living Lab
 
 ## Hackathon
