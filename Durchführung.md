@@ -20,6 +20,6 @@ Für den vorliegenden Prototypen wurde auf die bereits vorinstallierten Versione
 Für die Ausführung der Web-Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da dieser für Ubuntu optimiert ist.
 
 ### Installation der USB-Webcam
-Nun wurde eine USB-Webcam (Logitech C525) angeschlossen und konfiguriert.
+Nun wurde eine USB-Webcam (Logitech C525) angeschlossen und war direkt funktionsfähig. Dies wurde mit einer kleinen [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft.
 
 ## Evaluation
