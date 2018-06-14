@@ -1,0 +1,3 @@
+Der Service Blueprint Canvas ist eine Methode zur Analyse, Visualisierung und Optimierung von Dienstleistungsprozessen. Der Service Blueprint vereint sowohl die Sicht des Kunden, als auch die Sicht des Anbieters auf die Dienstleistung. Aus dem Blueprint wird sichtbar, wie die Komponenten des Services miteinander verzahnt sind. Der Verlauf der Dienstleistung wird dabei in einem Ablaufdiagramm dargestellt, wie auf der unteren Abbildung zu sehen ist:
+
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/ServiceBlueprint.PNG)
