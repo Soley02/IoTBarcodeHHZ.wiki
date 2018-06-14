@@ -3,6 +3,7 @@
 ## Zusammenfassung
 
 ## Kritische Reflexion
+* Architekturanpassung für produtive Umgebung notwendig
 
 ## Ausblick
 
