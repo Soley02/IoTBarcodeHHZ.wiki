@@ -11,7 +11,6 @@ In dieser Wiki-Seite wird der PoC "Elektronischer Einkaufszettel", das Projektte
    1. [Projektaufgabe](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#tProjektaufgabe)
    2. [Das Team](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#das-team)
    3. [Konzept](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#Konzept)
-   4. [Projektressourcen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#Projektressourcen)
 
 2. [Theoretische Grundlagen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen)
    1. [Internet der Dinge](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#IoT)
