@@ -10,19 +10,25 @@ Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www
 ### Entwicklung
 
 Zuständig für die Entwicklung des PoC sind Marcel Boer und Mario Krämer. Sie verproben neue Ideen und arbeiten an einem MVP. 
-**BILD**
 
-### Service Design
+### Modellierung 
 
-Zusätzlich zur technischen Evaluation ist es die Aufgabe des Projektteams den vorliegenden Sachverhalt aus einer serviceorientierten Sicht zu beleuchten.  Es gilt verschiedene Varianten für die Lösung des gegebenen Sachverhaltes zu finden und diese gegeneinander aufzuwiegen. Diese Teilaufgabe wird von Marcus Friedrich und Jan Niclas Weiss übernommen.
-**BILD**
+Zusätzlich zur technischen Evaluation ist es die Aufgabe des Projektteams den vorliegenden Sachverhalt aus einer Makroperspektive zu beleuchten.  Marcus Friedrich und Jan Niclas Weiss sind dafür zuständig, verschiedene Varianten zur Problemlösung zu definieren.
 
 ### Dokumentation
 
 Damit der Hackathon Früchte tragen kann, muss das Erarbeitete dokumentiert werden. Der Weg von den ersten Ideen bis zum fertigen PoC wird von Philipp Noack und M. Soleyman Fazeli niedergeschrieben. 
-**BILD**
-
 
 ## Konzept
+
+In Anbetracht der gegebenen Problemstellung muss ein Weg gefunden werden, die beim Einkauf erfassten Produkte direkt ohne manuelles Abgleichen von der Liste zu streichen. Hierfür müssen die Informationen digital vorliegen.
+Über das Kassensystem wird dies bereits erreicht, indem Barcodes eingescannt werden (1). Folglich ist das Kassensystem bereits mit einem Barcodescanner und einer Software, welche diese interpretieren kann ausgestattet. Um auf bestehende Ressourcen zugreifen zu können, setzt auch das vorliegende Konzept auf Barcodes. 
+
+Im nächsten Schritt muss nun ein Weg gefunden werden, den Kunden zu identifizieren, um die gesammelten Daten mit seiner Liste abzugleichen. Auch dies kann über einen Barcode realisiert werden, welcher über das Kassensystem gescannt wird (2). Dieser Barcode verweist auf die Kundeninformationen und wird durch dessen Smartphone erzeugt. Anhand dieses Verweises wird ein Endpoint definiert (3), an welchen die Daten zum aktuellen Einkauf gesendet werden.
+
+Im letzten Schritt müssen diese Daten nun mit der Liste des Kunden abgeglichen werden (4). Die einzige Einschränkung für die Applikation, welche die Liste verwaltet besteht darin, dass sie eine von außen erreichbare API anbieten muss. Eine solche App ist Wunderlist. Daten die über diesen Weg an Wunderlist gesendet werden, werden über eine Funktion der API von der Liste gestrichen. 
+
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Konzept.png)
+
 
 ## Projektressourcen
