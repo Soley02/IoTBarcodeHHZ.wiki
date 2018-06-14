@@ -2,7 +2,7 @@
 
 ## Projektaufgabe
 
-## Team
+## Das Team
 
 ## Konzept
 
