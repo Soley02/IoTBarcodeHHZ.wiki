@@ -1,7 +1,5 @@
 # Durchführung
 
-https://elinux.org/RPi_USB_Webcams
-
 Der Hackathon und die zugehörige, hier vorliegende Dokumentation ist entsprechend den Phasen eines Living Labs aufgebaut.
 
 ## Co-Creation
@@ -25,6 +23,6 @@ Die Begründung für die Wahl dieser beiden Komponenten ist in XXXXX beschrieben
 Für die Ausführung der Web-Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da sich dieser Browser am besten für den Raspberry eignet.
 
 ### Installation der USB-Webcam
-Nun wurde eine USB-Webcam (Logitech C525) angeschlossen und war direkt funktionsfähig. Dies wurde mit einer kleinen [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera 
+Nun wurde eine USB-Webcam (Logitech C525) angeschlossen und war direkt funktionsfähig. Dies wurde mit einer kleinen [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera wurde ausgewählt, da sie ohne zusätzliche Stromversorgung auskommt und FullHD als AUflösung bietet.
 
 ## Evaluation
