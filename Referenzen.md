@@ -6,6 +6,6 @@ Ogonowski, C.; Jakobi, T.; Stevens, G.; Meurer, J.: Living Lab As A Service: Das
 http://www.agilita.ch/warum-raspberry-pi/
 https://developer-blog.net/raspberry-pi-im-internet-surfen/
 
-##Bildquellen
+## Bildquellen
 
 https://www.ausmt.org/imagefiles/134/134LEFigure1.png
