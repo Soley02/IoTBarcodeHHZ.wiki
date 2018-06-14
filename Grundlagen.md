@@ -1,8 +1,8 @@
-## IoT
+## Internet of Things
 
-Das Internet of Things (IoT), oder zu deutsch Internet der Dinge, ist ein sehr weiter Begriff, für den es viele verschiedene Definitionen gibt. Im Allgemeinen kann gesagt werden, dass das IoT mehr ist als Geräte mit einem Internetanschluss ist. Es thematisiert vielmehr den Nutzen, den diese Vernetzung mit sich bringt. Die Geräte oder "Dinge" kommunizieren miteinander und bieten Services an. Auch den Daten, welche über das IoT kommuniziert werden wird eine große Bedeutung zugesprochen, da sie die reale Welt abbilden.
+Das Internet of Things (IoT), oder zu deutsch Internet der Dinge, ist ein sehr weiter Begriff, für den es viele verschiedene Definitionen gibt. Im Allgemeinen kann gesagt werden, dass das IoT mehr ist als Geräte mit einem Internetanschluss. Es thematisiert vielmehr den Nutzen, den diese Vernetzung mit sich bringt. Die Geräte oder "Dinge" kommunizieren miteinander und bieten Services an. Auch den Daten, welche über das IoT kommuniziert werden wird eine große Bedeutung zugesprochen, da sie die reale Welt abbilden.
 
-Um den Aufbau eines solchen Systems zu unterstützen gibt es einige Designprinzipien, welche in der Vorlesung besprochen wurden. Da diese in dem vorliegenden Projekt einbezogen werden, werden sie im folgenden kurz beleuchtet.
+Um den Aufbau eines solchen Systems zu unterstützen gibt es einige Designprinzipien, welche in der Vorlesung besprochen wurden. Da diese in dem vorliegenden Projekt einbezogen werden, werden sie im folgenden kurz dargestellt.
 
 ### Unsichtbarkeit
 Bei einem IoT arbeitet die Technologie im Hintergrund, also ohne eine separate Benutzeroberfläche. Der Nutzer soll das Objekt als solches nutzen, wobei ihm die Technologie einen zusätzlichen Nutzen bietet.
@@ -20,12 +20,12 @@ Living Labs werden durch vier Phasen charakterisiert, welche in der folgenden Ab
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Living%20Labs.png)
 
-Die Besonderheiten der Living Labs sind folglich die starke Einbindung der Nutzer, die Möglichkeit Methoden situationsbezogen zu bündeln und durch diesen ganzheitlichen Ansatz den Interaktionsprozess zwischen unterschiedlichen Akteuren im Markt und Nutzern zu fördern. Damit dienen Living Labs als realweltliche Explorations- und Testumgebungen.
+Die Besonderheiten der Living Labs sind folglich die starke Einbindung der Nutzer, die Möglichkeit, Methoden situationsbezogen zu bündeln und durch diesen ganzheitlichen Ansatz den Interaktionsprozess zwischen unterschiedlichen Akteuren im Markt und Nutzern zu fördern. Damit dienen Living Labs als realweltliche Explorations- und Testumgebungen.
 
 ## Hackathon
 
-Der Begriff Hackathon ist eine Wortschöpfung aus den beiden Worten „Hacken“ und „Marathon“ und bezeichnet kollaborative Software- und Hardwareentwicklungsveranstaltungen. In den letzten Jahren hat das Eventformat auch außerhalb der Hacker-Community an Popularität gewonnen. Das Ziel eines Hackathons ist es in den Bereichen Softwareentwicklung, Hardware- und Open-Data-Projekte, aber auch in der Wirtschaft und in Bezug auf globale soziale Herausforderungen, in kleinen Gruppen und in einer kurzen Zeitspanne effektiv Problemlösungen und konkrete Resultate zu erarbeiten. Aufgrund des hohen Einflusses der Hackathons werden mittlerweile ähnliche Veranstaltungen in den Bereichen Bildung, Bioinformatik, Marketing, Gesundheitswesen und Big Data. Hackathons werden eingesetzt um Unternehmensideen zu generieren und Innovationsprozesse zu beschleunigen.
-Die vier Hauptcharakteristika von Hackathons sind die folgenden
+Der Begriff Hackathon ist eine Wortschöpfung aus den beiden Worten „Hacken“ und „Marathon“ und bezeichnet kollaborative Software- und Hardwareentwicklungsveranstaltungen. In den letzten Jahren hat das Eventformat auch außerhalb der Hacker-Community an Popularität gewonnen. Das Ziel eines Hackathons ist, in den Bereichen Softwareentwicklung, Hardware- und Open-Data-Projekte, aber auch in der Wirtschaft und in Bezug auf globale soziale Herausforderungen, in kleinen Gruppen und in einer kurzen Zeitspanne effektiv Problemlösungen und konkrete Resultate zu erarbeiten. Aufgrund des hohen Einflusses der Hackathons werden mittlerweile ähnliche Veranstaltungen in den Bereichen Bildung, Bioinformatik, Marketing, Gesundheitswesen und Big Data durchgeführt. Hackathons werden eingesetzt, um Unternehmensideen zu generieren und Innovationsprozesse zu beschleunigen.
+Die vier Hauptcharakteristika von Hackathons sind die folgenden:
 * Teilnehmer, die in kleinen Gruppen organisiert sind und intensiv arbeiten
 * Eine kurze Zeitspanne in der das Projekt vom Konzept bis zum Prototyp umgesetzt wird
 * Ein zentraler Ort an dem sich die Teams treffen, arbeiten und Ressourcen teilen
