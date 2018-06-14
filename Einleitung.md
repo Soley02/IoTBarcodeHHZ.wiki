@@ -1,21 +1,21 @@
 ## Projektaufgabe
 
 Die anhaltende Digitalisierung unserer Gesellschaft hat mittlerweile viele Teile des Lebens durchdrungen, so auch den Einzelhandel. Die Zeiten, in denen man sich einen Einkaufszettel auf Papier geschrieben hat sind für viele schon lange vorbei. Apps und mobile Geräte haben diesen Platz eingenommen. Obwohl auch die Systeme des Anbieters in den meisten Fällen digital sind, muss der Verbraucher immer noch per Hand Dinge von seinem digitalen Einkaufszettel streichen, nachdem er sie gekauft hat - ein unnötiger, manueller Vorgang.
-Ziel dieses Projekts ist es, ein IoT-System zu entwickeln, welches diesen manuellen Schritt digitalisiert.
+Ziel dieses Projekts ist es, ein IoT-System zu entwickeln, welches diesen manuellen Schritt digitalisiert und automatisiert.
 
 ## Das Team
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_3512_namen.JPG)
 
-Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www.hhz.de/home/), welche dieses Projekt im Rahmen des Wahlfachs "Internet of Things" bearbeiten. Das Team unterteilt sich in folgende Arbeitsgruppen.
+Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www.hhz.de/home/), welche dieses Projekt im Rahmen des Wahlfachs "Internet of Things" bearbeiten. Das Team unterteilt sich in die folgenden vier Arbeitsgruppen.
 
 ### Entwicklung
 
-Zuständig für die Entwicklung des Proof of Concept (PoC) sind Marcel Boer und Mario Krämer. Sie verproben neue Ideen und arbeiten an einem MVP. 
+Zuständig für die Entwicklung des Proof of Concept (PoC) sind Marcel Boer und Mario Krämer. Sie verproben die Ideen und arbeiten an einem MVP bzw. der Realisierung eines Prototyps.
 
 ### Modellierung 
 
-Zusätzlich zur technischen Evaluation ist es die Aufgabe des Projektteams den vorliegenden Sachverhalt aus einer Makroperspektive zu beleuchten.  Marcus Friedrich und Jan Niclas Weiss sind dafür zuständig, verschiedene Varianten zur Problemlösung zu definieren.
+Zusätzlich zur technischen Evaluation ist es die Aufgabe des Projektteams den vorliegenden Sachverhalt aus einer Makroperspektive zu beleuchten. Marcus Friedrich und Jan Niclas Weiss sind dafür zuständig, verschiedene Varianten zur Problemlösung zu definieren.
 
 ### Dokumentation
 
