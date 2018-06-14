@@ -52,3 +52,21 @@ Um die Idee in die Realität umzusetzen, sind verschiedene weitere Schritte erfo
 * Die Einkaufs-App müsste um die Erstellung eines Barcodes ergänzt werden, damit hierüber direkt die Authentifikation erfolgen kann.
 * Die Installation auf dem Raspberry Pi müsste in eine bestehende Kassenanwendung integriert werden, die auch die entsprechende Performance hat.
 * An den Supermarkt-Kassen müssten Terminals installiert werden, an denen sich die Kunden per Barcode identifizieren und damit das automatische Aktualisieren starten können.
+
+### Berücksichtigung der IoT-Entwurfsprinzipien
+Die in den theoretischen Grundlagen beschriebenen Entwurfsprinzipien wurden wie folgt umgesetzt:
+**Unsichtbarkeit**
+Für den Anwender sind zur Nutzung des Systems keine weiteren Anwendungen notwendig. Die Integration erfolgt einerseits in ein bestehendes Kassensystem und in eine bestehende Einkaufslisten-App. Gleiches gilt für das Smartphone, das der Anwender i.d.R. bereits im Einsatz hat. Einzig die Identifikation am Kassensystem ist ein neuer Schritt, der durch das System erfordert wird.
+**Manueller Vorrang**
+Nachdem von der Anwendung die Einkaufsliste überarbeitet wurde, kann der Nutzer die Änderungen wieder rückgängig machen bzw. weitere Änderungen vornehmen. Diese Änderungen überschreiben die automatischen Änderungen.
+**Rückkopplung**
+Der Nutzer erhält nach dem Aktualisieren der Einkaufsliste eine Push-Benachrichtigung und kann auch in der Einkaufslisten-App selbst die Historie der Änderungen einsehen. Damit sind für den Nutzer die Änderungen, die die Anwendung vorgenommen hat, nachvollziehbar. Dennoch arbeitet das System weitgehend im Hintergrund, der Nutzer interagiert nur bei der Identifikation und der Überprüfung der Änderungen mit der Anwendung.
+
+### IoT Value Driver
+
+Nach Elgar Fleisch gibt es zwei Value Driver im Kontext von Internet of Things:
+* Machine-to-Machine (M2M)
+* Integration mit Nutzern
+Im vorliegenden Projekt handelt es sich um eine Integration mit Nutzern. Grund hierfür ist, dass der Smart Checkout Rückmeldung an den Nutzer gibt, was eingekauft bzw. in der Einkaufsliste abgehakt wurde. Durch eine entsprechende Rückmeldung und Darstellung innerhalb der Einkaufslisten-App wird dem Nutzer der Ablauf sichtbar gemacht und der Nutzer kann den Zustand der (nicht) gekauften Produkte nachvollziehen. Außerdem wird das Verhalten des Nutzers beeinflusst, da damit der nächste Einkauf bereits vorbereitet wird.
+
+
