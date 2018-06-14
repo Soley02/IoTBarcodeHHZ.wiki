@@ -9,7 +9,7 @@ Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www
 
 ### Entwicklung
 
-Zuständig für die Entwicklung des PoC sind Marcel Boer und Mario Krämer.
+Zuständig für die Entwicklung des PoC sind Marcel Boer und Mario Krämer. Sie verproben neue Ideen und arbeiten an einem MVP. 
 **BILD**
 
 ### Service Design
