@@ -18,11 +18,11 @@ In dieser Wiki-Seite wird der PoC "Elektronischer Einkaufszettel", das Projektte
    2. [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#Living_Lab)
    3. [Hackathon](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#Hackathon)
 
-3. [Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchfuehrung)
-   1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchfuehrung#Co_Creation)
-   2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchfuehrung#Exploration)
-   3. [Experimentation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchfuehrung#Experimentation)
-   4. [Evaluation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchfuehrung#Evaluation)
+3. [Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
+   1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#Co_Creation)
+   2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#Exploration)
+   3. [Experimentation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#Experimentation)
+   4. [Evaluation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#Evaluation)
 
 4. [Schlussbemerkung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung)
    1. [Zusammenfassung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#Zusammenfassung)
