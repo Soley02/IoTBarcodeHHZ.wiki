@@ -11,7 +11,7 @@ Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www
 
 ### Entwicklung
 
-Zuständig für die Entwicklung des PoC sind Marcel Boer und Mario Krämer. Sie verproben neue Ideen und arbeiten an einem MVP. 
+Zuständig für die Entwicklung des Proof of Concept (PoC) sind Marcel Boer und Mario Krämer. Sie verproben neue Ideen und arbeiten an einem MVP. 
 
 ### Modellierung 
 
@@ -26,7 +26,7 @@ Damit der Hackathon Früchte tragen kann, muss das Erarbeitete dokumentiert werd
 In Anbetracht der gegebenen Problemstellung muss ein Weg gefunden werden, die beim Einkauf erfassten Produkte direkt ohne manuelles Abgleichen von der Liste zu streichen. Hierfür müssen die Informationen digital vorliegen.
 Über das Kassensystem wird dies bereits erreicht, indem Barcodes eingescannt werden (1). Folglich ist das Kassensystem bereits mit einem Barcodescanner und einer Software, welche diese interpretieren kann ausgestattet. Um auf bestehende Ressourcen zugreifen zu können, setzt auch das vorliegende Konzept auf Barcodes. 
 
-Im nächsten Schritt muss nun ein Weg gefunden werden, den Kunden zu identifizieren, um die gesammelten Daten mit seiner Liste abzugleichen. Auch dies kann über einen Barcode realisiert werden, welcher über das Kassensystem gescannt wird (2). Dieser Barcode verweist auf die Kundeninformationen und wird durch dessen Smartphone erzeugt. Anhand dieses Verweises wird ein Endpoint definiert (3), an welchen die Daten zum aktuellen Einkauf gesendet werden.
+Im nächsten Schritt muss daran gearbeitet werden, die gesammelten Daten mit der Liste des Kunden abzugleichen. Auch dies kann über einen Barcode realisiert werden, welcher über das Kassensystem gescannt wird (2). Dieser Barcode verweist auf die Kundeninformationen und wird durch dessen Smartphone erzeugt. Anhand dieses Verweises wird ein Endpoint definiert (3), an welchen die Daten zum aktuellen Einkauf gesendet werden.
 
 Im letzten Schritt müssen diese Daten nun mit der Liste des Kunden abgeglichen werden (4). Die einzige Einschränkung für die Applikation, welche die Liste verwaltet besteht darin, dass sie eine von außen erreichbare API anbieten muss. Eine solche App ist Wunderlist. Daten die über diesen Weg an Wunderlist gesendet werden, werden über eine Funktion der API von der Liste gestrichen. 
 
