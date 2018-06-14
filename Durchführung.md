@@ -17,9 +17,10 @@ Daraufhin wurde die microSD-Karte in den Raspberry PI gesteckt, der Micro-USB-Ne
 
 ### Installation der node.js und mongoDB
 Für den vorliegenden Prototypen wurde auf die bereits vorinstallierten Versionen von node.js und der mongoDB zurückgegriffen. Die Funktionsfähigkeit wurde mit einem [Testaufbau überprüft](https://hevodata.com/blog/install-nodejs-with-mongodb-on-ubuntu/).
+Die Begründung für die Wahl dieser beiden Komponenten ist in XXXXX beschrieben.
 
 ### Installation eines Browsers
-Für die Ausführung der Web-Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da dieser für den Raspberry woptimiert ist.
+Für die Ausführung der Web-Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da sich dieser Browser am besten für den Raspberry eignet.
 
 ### Installation der USB-Webcam
 Nun wurde eine USB-Webcam (Logitech C525) angeschlossen und war direkt funktionsfähig. Dies wurde mit einer kleinen [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera 
