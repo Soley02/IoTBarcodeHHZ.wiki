@@ -9,17 +9,17 @@ In dieser Wiki-Seite wird der PoC "Elektronischer Einkaufszettel", das Projektte
 ## Inhalt
 1. [Einleitung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung)
    1. [Projektaufgabe](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#tProjektaufgabe)
-   2. [Das Team](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#Das-Team)
+   2. [Das Team](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#das-team)
    3. [Konzept](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#Konzept)
    4. [Projektressourcen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#Projektressourcen)
 
 2. [Theoretische Grundlagen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen)
    1. [Internet der Dinge](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#IoT)
-   2. [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#Living-Lab)
+   2. [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#living-lab)
    3. [Hackathon](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#Hackathon)
 
 3. [Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
-   1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#Co-Creation)
+   1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#co-creation)
    2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#Exploration)
    3. [Experimentation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#Experimentation)
    4. [Evaluation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#Evaluation)
