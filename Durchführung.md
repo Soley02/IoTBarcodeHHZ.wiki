@@ -25,4 +25,22 @@ Für die Ausführung der Web-Kassenanwendung ist ein Browser notwendig. Hierfür
 ### Installation der USB-Webcam
 Nun wurde eine USB-Webcam (Logitech C525) angeschlossen und war direkt funktionsfähig. Dies wurde mit einer kleinen [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera wurde ausgewählt, da sie ohne zusätzliche Stromversorgung auskommt und FullHD als AUflösung bietet.
 
+### Minimum Viable Product (MVP)
+
+Für die konkrete Realisierung im Rahmen des Hackathons wurde als Minimimum Viable Product (MVP) folgender Inhalt gewählt:
+Es soll demonstriert werden, dass
+* die Kommunikation zwischen einer Kassenanwendung und einer App zur Einkaufslistenverwaltung realisiert werden kann,
+* die App die Einkaufsliste aktualisieren kann und
+* sich Nutzer per Barcode identifiziert werden können.
+Hierbei wurde auf eine bestehende App (Wunderlist) zurückgegriffen, da diese bereits die Möglichkeit zur Verwaltung von Einkaufslisten bietet und damit nicht neu entwickelt werden muss. Gleiches gilt für die Erstellung von Barcodes, für das auf bestehende Anwendungen zurückgegriffen wurde.
+Der Fokus wurde wie beschrieben gewählt, um einen Prototypen zu erstellen, der die Grundfunktionalitäten darstellt und die Basis für weitere Entwicklungen bildet.
+
 ## Evaluation
+
+Im Hackathon wurde anhand der bereits beschriebenen Technologien und Vorgehensweise ein Prototyp für den Smart Checkout erstellt. Hierbei wurde festgestellt, dass die Idee grundsätzlich mit heute vorhandener Technologie realisierbar ist.
+Bei den Tests mit dem Raspberry PI ist jedoch aufgefallen, dass die CPU-Auslastung sehr hoch ist, sobald die USB-Webcam angeschlossen und in der Kassenanwendung verwendet wird. Dadurch wird auch die Dauer beeinflusst, die bis zur Erkennung des Barcodes benötigt wird.
+
+Um die Idee in die Realität umzusetzen, sind verschiedene weitere Schritte erforderlich:
+* Die Einkaufs-App müsste um die Erstellung eines Barcodes ergänzt werden, damit hierüber direkt die Authentifikation erfolgen kann.
+* Die Installation auf dem Raspberry Pi müsste in eine bestehende Kassenanwendung integriert werden, die auch die entsprechende Performance hat.
+* An den Supermarkt-Kassen müssten Terminals installiert werden, an denen sich die Kunden per Barcode identifizieren und damit das automatische Aktualisieren starten können.
