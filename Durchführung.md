@@ -53,6 +53,13 @@ Um die Idee in die Realität umzusetzen, sind verschiedene weitere Schritte erfo
 * Die Installation auf dem Raspberry Pi müsste in eine bestehende Kassenanwendung integriert werden, die auch die entsprechende Performance hat.
 * An den Supermarkt-Kassen müssten Terminals installiert werden, an denen sich die Kunden per Barcode identifizieren und damit das automatische Aktualisieren starten können.
 
+### Smart Object Computer
+
+Im Rahmen von Smart Object Computern werden Computer in Dinge eingebettet, die weiterhin uneingeschränkt ihre ursprüngliche Funktion beibehalten, aber durch die Einbettung weitere Funktionen erhalten und damit zusätzlichen Nutzen generieren. Dabei erfassen Sensoren die Umgebung des Objekts und ermöglichen eine Interaktion.
+Im Falle des Smart Checkouts erfasst die Kasse per Barcode-Scanner zum einen die gekauften Produkte und zum anderen den Barcode zur Identifikation des Anwenders. Die Daten werden dann im Hintergrund verarbeitet und mit der Einkaufslisten-App synchronisiert. Dort ist dann die weitere Interaktion mit dem Anwender, der seine aktualisierte Einkaufsliste überprüfen kann.
+Die Kasse selbst ist auch weiterhin ohne Benutzer-Identifikation und Synchronisation mit der Einkaufslisten-App im ursprünglichen Anwendungsfall nutzbar.
+
+
 ### Berücksichtigung der IoT-Entwurfsprinzipien
 Die in den theoretischen Grundlagen beschriebenen Entwurfsprinzipien wurden wie folgt umgesetzt:
 **Unsichtbarkeit**
