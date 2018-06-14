@@ -29,4 +29,6 @@ In dieser Wiki-Seite wird der PoC "Elektronischer Einkaufszettel", das Projektte
    2. [Kritische Reflexion](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#kritische-reflexion)
    3. [Ausblick](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#Ausblick)
 
+5. [Referenzen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Referenzen)
+
  
