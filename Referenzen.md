@@ -6,6 +6,8 @@ Hackathons as Community-Based Learning: a Case Study, in TechTrends, September 2
 
 „HackHPI“: How to organize a Hackathon, in Veranstaltungen 4.0 pp 155-169, Juni 2016, Nico Knoll.
 
+Elgar Fleisch, What is the Internet of Things? An Economic Perspective, Auto-ID Labs White Paper, Januar 2014
+
 ## Internetquellen
 http://www.agilita.ch/warum-raspberry-pi/
 
