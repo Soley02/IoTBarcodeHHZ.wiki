@@ -7,6 +7,8 @@ http://www.agilita.ch/warum-raspberry-pi/
 
 https://developer-blog.net/raspberry-pi-im-internet-surfen/
 
+https://elinux.org/RPi_USB_Webcams
+
 ## Bildquellen
 
 https://www.ausmt.org/imagefiles/134/134LEFigure1.png
