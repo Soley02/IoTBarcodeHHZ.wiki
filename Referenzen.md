@@ -2,6 +2,10 @@
 
 Ogonowski, C.; Jakobi, T.; Stevens, G.; Meurer, J.: Living Lab As A Service: Das Living Lab als Dienstleistungsbaukasten zur Nutzer-zentrierten Entwicklung und Evaluation innovativer Smart Home Lösungen, in Mensch und Computer 2015 Workshopband, hrsg. v. Weisbecker, A.; Burmeister, M.; Schmidt, A., Stuttgart, 2015, S. 701-711.
 
+Hackathons as Community-Based Learning: a Case Study, in TechTrends, September 2016, Volume 60, Issue 5, pp 486–495, Miguel Laura, Kate Lockwood.
+
+„HackHPI“: How to organize a Hackathon, in Veranstaltungen 4.0 pp 155-169, Juni 2016, Nico Knoll.
+
 ## Internetquellen
 http://www.agilita.ch/warum-raspberry-pi/
 
