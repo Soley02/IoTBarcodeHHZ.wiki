@@ -6,13 +6,6 @@ Willkommen auf unserer Wiki Seite des IoT "Smart-Checkout" Hackathons
 
 In dieser Wiki-Seite wird der PoC "Elektronischer Einkaufszettel", das Projektteam und das Vorgehen beschrieben.
 
-## Problemstellung & Ziel
-
-* Problemstellung: Wird ein Artikel gekauft, muss er vom Nutzer auf dem Zettel markiert werden.
-
-* Ziel: IoT soll diesen manuellen Vorgang besser unterstützen.
-[Aufgabenstellung](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/IoT_Hackathon_Aufgabe.pdf)
-
 ## Inhalt
 1. [Einleitung]()
    1. [Projektaufgabe]()
