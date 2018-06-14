@@ -11,8 +11,7 @@ In dieser Wiki-Seite wird das Anwendungsprojekt "Elektronischer Einkaufszettel" 
 * Problemstellung: Wird ein Artikel gekauft, muss er vom Nutzer auf dem Zettel markiert werden.
 
 * Ziel: IoT soll diesen manuellen Vorgang besser unterstützen.
-
-Aufgabenstellung: [Aufgabenstellung](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/IoT_Hackathon_Aufgabe.pdf)
+[Aufgabenstellung](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/IoT_Hackathon_Aufgabe.pdf)
 
 ## Inhalt
 1. [Einleitung](https://github.com/cdeck3r/SCM-DataProduct/wiki/Einleitung)
