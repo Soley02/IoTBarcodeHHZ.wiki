@@ -96,7 +96,8 @@ Routen der REST API von Wunderlist, die im Programmcode verwendet werden sind fo
 * Informationen über die Tasks einer Liste: **GET a.wunderlist.com/api/v1/tasks**
 * Erstellung eines Tasks: **POST a.wunderlist.com/api/v1/tasks**
 * Erstellung eines Subtasks: **POST a.wunderlist.com/api/v1/subtasks**
-* Informationen über eine **GET a.wunderlist.com/api/v1/tasks/:id**
+* Informationen über einen Task: **GET a.wunderlist.com/api/v1/tasks/:id**
+* Bearbeiten von Task Eigenschaften: **PATCH a.wunderlist.com/api/v1/tasks/:id**
 * Erstellung eines Reminders: **POST a.wunderlist.com/api/v1/reminders**
 * Erstellung einer Notiz: **POST a.wunderlist.com/api/v1/notes**
 
