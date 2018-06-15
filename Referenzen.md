@@ -13,6 +13,9 @@ Elgar Fleisch, What is the Internet of Things? An Economic Perspective, Auto-ID 
 * https://developer-blog.net/raspberry-pi-im-internet-surfen/
 * https://elinux.org/RPi_USB_Webcams
 * https://www.it-economics.de/blog/2016-3/rolggashb0gz5cieb3ovy39if68iwf
+* http://www.senaeh.de/definition-des-mean-stacks/
+* https://ourcodeworld.com/articles/read/460/how-to-create-a-live-barcode-scanner-using-the-webcam-in-javascript 
+* https://www.programmableweb.com/api/wunderlist 
 
 ## Bildquellen
 
@@ -20,3 +23,5 @@ Elgar Fleisch, What is the Internet of Things? An Economic Perspective, Auto-ID 
 * https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
 * https://www.logitech.com/en-hk/product/hd-webcam-c525
 * https://experience.sap.com/designservices/approach/scenes
+* https://blog.cloudboost.io/mongodb-express-angularjs-1-6-and-nodejs-mean-29f136f482a9
+* https://serratus.github.io/quaggaJS/examples/live_w_locator.html 
