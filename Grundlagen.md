@@ -1,6 +1,6 @@
 ## Internet of Things
 
-Das Internet of Things (IoT), oder zu deutsch Internet der Dinge, ist ein sehr weiter Begriff, für den es viele verschiedene Definitionen gibt. Im Allgemeinen kann gesagt werden, dass das IoT mehr ist als Geräte mit einem Internetanschluss. Es thematisiert vielmehr den Nutzen, den diese Vernetzung mit sich bringt. Die Geräte oder "Dinge" kommunizieren miteinander und bieten (sich gegenseitig) Services an. Auch den Daten, welche über das IoT kommuniziert werden wird eine große Bedeutung zugesprochen, da sie die reale Welt abbilden.
+Das Internet of Things (IoT), oder zu deutsch Internet der Dinge, ist ein sehr weiter Begriff, für den es viele verschiedene Definitionen gibt. Im Allgemeinen kann gesagt werden, dass das IoT mehr ist als Geräte mit einem Internetanschluss. Es thematisiert vielmehr den Nutzen, den diese Vernetzung mit sich bringt. Die Geräte oder "Dinge" kommunizieren miteinander und bieten (sich gegenseitig) Services an. Auch den Daten, welche über ein IoT kommuniziert werden wird eine große Bedeutung zugesprochen, da sie die reale Welt abbilden.
 
 Um den Aufbau eines solchen Systems zu unterstützen gibt es einige Designprinzipien, welche in der Vorlesung besprochen wurden. Da diese in dem vorliegenden Projekt einbezogen werden, werden sie im folgenden kurz dargestellt.
 
@@ -12,6 +12,12 @@ Die Unsichtbarkeit der Technologie führt dazu, dass viele Aktionen in einem IoT
 
 ### Rückkopplung
 In Verbindung mit all dieser Automatisierung muss das System immer nachvollziehbar bleiben. Insbesondere in komplexen Systemen kann es schwer sein vorherzusehen, wie verschiedene Komponenten aufeinander wirken, wenn dieses Prinzip nicht erfüllt wird. Dies kann im schlechtesten Fall zu einem Sicherheitsrisiko werden.
+
+Darüber hinaus wurden in der Vorlesung einige Charakteristika von IoT-Kommunikation besprochen. Deshalb werden diese im Folgenden lediglich aufgelistet:
+* Organisation u. Struktur des Netzwerkes
+* Betriebsmodus
+* Phys. Eigenschaften
+* Leistung
 
 ## Living Lab
 
