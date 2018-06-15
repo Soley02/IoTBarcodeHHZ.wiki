@@ -58,6 +58,15 @@ Die grafische Benutzeroberfläche besitzt folgende vier Seiten:
   - Leiste für den Abruf von Kassenfunktionen 
 * Account: Ermöglicht das Abändern der Nutzerdaten durch die Bearbeitung der Daten.
 
+1. Bildschirmaufnahme der Seite Login
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
+2. Bildschirmaufnahme der Seite Registrierung
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
+3. Bildschirmaufnahme der Seite Home
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
+4. Bildschirmaufnahme der Seite Account
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
+
 
 ## Installationsbeschreibung
 
