@@ -52,10 +52,10 @@ Die grafische Benutzeroberfläche besitzt folgende vier Seiten:
 * Registrierung: Dient zum Registrieren eines neuen Benutzers durch die Angabe von First Name, Last Name, Username und Password.
 * Home: Stellt die grafische Oberfläche der Kasse dar und besteht aus folgenden Komponenten:
   - Liste über die Artikel im Warenkorb
-- Summe der Preise für die Artikel im Warenkorb
-- Container für den Barcode-Scanner
-- Tastatur für die Eingabe von Werten (aktuell keine Funktion)
-- Leiste für den Abruf von Kassenfunktionen 
+  - Summe der Preise für die Artikel im Warenkorb
+  - Container für den Barcode-Scanner
+  - Tastatur für die Eingabe von Werten (aktuell keine Funktion)
+  - Leiste für den Abruf von Kassenfunktionen 
 * Account: Ermöglicht das Abändern der Nutzerdaten durch die Bearbeitung der Daten.
 
 
