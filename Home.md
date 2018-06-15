@@ -24,7 +24,8 @@ In dieser Wiki-Seite wird der PoC "Elektronischer Einkaufszettel", das Projektte
       * [Service-Blueprint-Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Service-Blueprint-Canvas)
 
    3. [Experimentation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Experimentation)
-[Technische Implementierung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Technische-Implementierung)
+* [Technische Implementierung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Technische-Implementierung)
+* [Installationsbeschreibung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Installationsbeschreibung)
    4. [Evaluation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation)
 
 4. [Schlussbemerkung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung)
