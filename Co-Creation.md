@@ -1,4 +1,4 @@
-Abgesehen von der theoretischen Betrachtung, welche in der Vorlesung und dem ersten Teil dieser Dokumentation erfolgte, ist die Ideenfindung ein wichtiger erster Teil eines Hackathons. Aufbauend auf der Problemstellung "Abstreichen von Positionen auf einem Einkaufszettel" werden mit Hilfe eines Brainstormings durch das Projektteam folgende Lösungsansätze vorgeschlagen.
+Abgesehen von der theoretischen Betrachtung, welche in der Vorlesung und dem ersten Teil dieser Dokumentation erfolgte, ist die Ideenfindung ein wichtiger erster Teil eines Hackathons. Aufbauend auf der Problemstellung "Abstreichen von Positionen auf einem Einkaufszettel" werden mit Hilfe eines Brainstormings durch das Projektteam folgende Lösungsansätze vorgeschlagen. Jeder dieser Ansätze versucht folgende Frage zu beantworten: Wie können Informationen des Einkaufs zur Applikation, welche die Einkaufsliste verwaltet, gesendet werden?
 
 ## Manuelles Abhaken
 
@@ -10,7 +10,7 @@ Im Kassensystem liegen die gesammelten Informationen über den Einkauf ohnehin v
 
 ## Einscannen von QR-Codes
 
-Die zuvor besprochene Variante hat einen zentralen Nachteil: Das Kassensystem muss verändert werden. Alternativ könnte ein zweites, parallel agierendes System installiert werden
+Die zuvor besprochene Variante hat einen zentralen Nachteil: Das Kassensystem muss verändert werden. Alternativ könnte ein zweites, parallel agierendes System installiert werden. Dieses müsste erkennen können, welche Produkte abkassiert werden, beispielsweise über eine Kamera oder einen weiteren Scanner. Sobald der Einkauf abgeschlossen ist, erzeugt das System einen Code, den der Kunde einscannen kann. Der Code (beispielsweise ein QR-Code), welcher auf einem separaten Bildschirm angezeigt werden kann, enthält die Informationen des aktuellen Einkaufs. Das Scannen des Codes erfolgt nun direkt aus der Einkaufsapp des Kunden, welche den Einkauf mit der Liste vergleicht. Demnach wird in diesem Fall nur die App, welche die Einkaufsliste vergleicht, erweitert, sowie ein zusätzliches System im Laden installiert. 
 
 
 ## Auswahl
