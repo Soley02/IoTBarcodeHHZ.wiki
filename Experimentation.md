@@ -97,6 +97,7 @@ Routen der REST API von Wunderlist, die im Programmcode verwendet werden sind fo
 * Informationen über eine **GET a.wunderlist.com/api/v1/tasks/:id**
 * Erstellung eines Reminders: **POST a.wunderlist.com/api/v1/reminders**
 * Erstellung einer Notiz: **POST a.wunderlist.com/api/v1/notes**
+
 Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen.
 
 ### Datensätze der Barcodes
