@@ -15,7 +15,7 @@ In dieser Wiki-Seite wird das "Smart-Checkout" System, das Projektteam und das V
 2. [Theoretische Grundlagen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen)
    1. [Internet der Dinge](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#IoT)
    2. [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#living-lab)
-   3. [Hackathon](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#Hackathon)
+   3. [Hackathon](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#hackathon)
 
 3. [Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
    1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)
