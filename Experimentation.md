@@ -106,7 +106,7 @@ Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der 
 
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/items.png)
 ```javascript
-// [ Barcode-ID, Item, Description, Price, Number]
+  // [ Barcode-ID, Item, Description, Price, Number]
         var items = [
             [ "00000017", "Nudeln", "DescriptionNudeln", "1.99", "0"],
             [ "00000024", "Eier", "DescriptionEier", "3.49", "0"],
@@ -119,9 +119,13 @@ Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der 
 ```
 * Users: Diese Datensätze enthalten die Authentifizierungsdaten der Einkauflisten-Nutzer, die für die Schnittstelle einer smarten Einkauflisten-App genutzt werden.
 Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Datensätze zu identifizieren.
-
-  ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/users.png)
-
+```javascript
+  //[Barcode, Client-ID, Wunderlist-Token, Wunderlist-List-ID, isCurrentUser, Wunderlist-History-List-ID]
+        var users = [
+            [ "90311017","588538a81d23d9275ed7", "3d11ca29b52057ec511cf487c84ee4e655f5d829083ed8ddc17cdc925000", "353993604","0","353993625"],
+            [ "00000086","c6cbc57bcc2adfe80be4", "af9b424386d056070502f4a88b266f4c92d2a6d5d4eed4affec5ec50981b", "353992302","0","353992384"]
+        ];
+```
 ### Visualisierter MVP Prozess
 Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration der MVP eine wesentliche Rolle gespielt haben.
 
