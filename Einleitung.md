@@ -40,4 +40,4 @@ Zur Unterstützung der Projektorganisation wird [Trello](https://trello.com) ver
 
 Zur Dokumentation der Projektarbeit und Projektergebnisse wird [GitHub](https://github.com) verwendet. Hier wurden das Team vorgestellt und das Vorgehen, die theoretischen Grundlagen und die Ergebnisse dokumentiert.
 
-[![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/trello.JPG)](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/trello.JPG)
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/trello.JPG)
