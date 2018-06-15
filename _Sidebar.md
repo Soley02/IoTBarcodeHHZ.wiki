@@ -17,9 +17,9 @@
       * [Einscannen von QR-Codes](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#einscannen-von-qr-codes)
    2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration)
       * [Variantenauswahl](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration/variantenvergleich)
-      * [Business-Process-Modelling-Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Business-Process-Modelling-Notation-(BPMN))
-      * [Service-Blueprint-Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Service-Blueprint-Canvas)
-      * [Value Proposition Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Value-Proposition-Canvas)
+      * [Business Process Modelling Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#business-process-modelling-notation-bpmn)
+      * [Service Blueprint Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#service-blueprint-canvas)
+      * [Value Proposition Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#value-proposition-canvas)
    3. [Experimentation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Experimentation)
       * [Minimum Viable Product](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Experimentation#minimum-viable-product)
       * [Technische Implementierung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Experimentation#technische-implementierung)
@@ -30,7 +30,6 @@
       * [Charakteristika von IoT-Kommunikation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#charakteristika-von-iot-kommunikation)
       * [IoT Value Driver](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#iot-value-driver)
    
-
 4. [Schlussbemerkung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung)
    1. [Zusammenfassung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#zusammenfassung)
    2. [Kritische Reflexion](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#kritische-reflexion)
