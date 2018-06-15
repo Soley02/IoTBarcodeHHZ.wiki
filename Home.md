@@ -1,6 +1,6 @@
 Willkommen auf unserer Wiki Seite des IoT "Smart Checkout" Hackathons
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Hackathon.png)
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Heckathon.png)
 
 # Smart-Checkout
 
