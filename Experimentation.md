@@ -110,9 +110,11 @@ Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Dat
 
 ***
 Bildschirmaufnahme des Datensatz Items
+
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/items.png)
 
 Bildschirmaufnahme des Datensatz Users
+
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/users.png)
 ***
 
