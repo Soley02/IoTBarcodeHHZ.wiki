@@ -1,4 +1,3 @@
-## Inhalt
 1. [Einleitung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung)
    1. [Projektaufgabe](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#tprojektaufgabe)
    2. [Das Team](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#das-team)
@@ -7,7 +6,7 @@
 2. [Theoretische Grundlagen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen)
    1. [Internet der Dinge](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#IoT)
    2. [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#living-lab)
-   3. [Hackathon](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#Hackathon)
+   3. [Hackathon](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#hackathon)
 
 3. [Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
    1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)
@@ -21,10 +20,15 @@
       * [Technische Implementierung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Technische-Implementierung)
       * [Installationsbeschreibung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Installationsbeschreibung)
    4. [Evaluation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation)
+      * [Smart Object Computer](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#smart-object-computer)
+      * [Berücksichtigung der IoT-Entwurfsprinzipien](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#ber%C3%BCcksichtigung-der-iot-entwurfsprinzipien)
+      * [Charakteristika von IoT-Kommunikation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#charakteristika-von-iot-kommunikation)
+      * [IoT Value Driver](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#iot-value-driver)
+   
 
 4. [Schlussbemerkung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung)
-   1. [Zusammenfassung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#Zusammenfassung)
+   1. [Zusammenfassung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#zusammenfassung)
    2. [Kritische Reflexion](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#kritische-reflexion)
-   3. [Ausblick](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#Ausblick)
+   3. [Ausblick](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#ausblick)
 
 5. [Referenzen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Referenzen)
