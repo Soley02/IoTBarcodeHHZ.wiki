@@ -25,7 +25,6 @@ In dieser Wiki-Seite wird das "Smart Checkout" System, das Projektteam und das V
       * [Business-Process-Modelling-Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Business-Process-Modelling-Notation-(BPMN))
       * [Service-Blueprint-Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Service-Blueprint-Canvas)
       * [Value Proposition Model](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Value-Proposition-Model)
-
    3. [Experimentation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Experimentation)
       * [Minimum Viable Product](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Minimum-Viable-Product)
       * [Technische Implementierung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Technische-Implementierung)
