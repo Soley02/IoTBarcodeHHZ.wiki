@@ -12,6 +12,8 @@ Die folgende Abbildung zeigt den Aufbau des MVP:
 ![Architektur des MVP](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Architektur.JPG)
 Über die Bilderkennung der USB-Webcam werden sowohl die eingekauften Produkte, als auch die Nutzerkarte des Anwenders eingescannt und über den jeweils vorhandenen Barcode identifizert. Diese Daten werden in der Kassenanwendung verarbeitet und über das Internet per HTTPS an die Rest-API der Wunderlist-App übertragen. Dort findet dann der Abgleich mit der verknüpften Einkaufsliste statt, die daraufhin aktualisiert wird und den Anwender informiert.
 
+Der Nachrichtenaustausch im MVP basiert auf einem Push/Pull Konzept. Beim Push wird der Nachrichtenaustausch initiiert und zum Sender übertragen. Auf der anderen Seite ist Pull die Anfrage für eine Information. Die Kassenanwendung fordert per Pull Daten (Einkaufsliste, Userinformationen) von der Wunderlist-App an und per Push können die Einkaufsinformationen an die Wunderlist-App gesendet werden. Der Datentransport findet in zufälligen Intervallen statt, nachdem sich der Nutzer an der Kasse authentifiziert hat und der smarte Checkout durchgeführt wurde.
+
 ### Architekturmodell
 Die folgende Abbildung zeigt das Architekturmodell nach Elgar Fleisch et al., das die Aufteilung des MVP in die verschiedene Architektur-Layer darstellt. Dieses wurde verwendet, da der IoT Stack anhand dieses Architektur sehr gut abgebildet werden kann. Anhand der Abbildung wird deutlich, dass IoT mehr als eine Telemetrie Applikation ist und zusätzliche Services bietet.
 
