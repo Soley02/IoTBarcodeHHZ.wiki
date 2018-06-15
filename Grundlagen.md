@@ -13,6 +13,8 @@ Die Unsichtbarkeit der Technologie führt dazu, dass viele Aktionen in einem IoT
 ### Rückkopplung
 In Verbindung mit all dieser Automatisierung muss das System immer nachvollziehbar bleiben. Insbesondere in komplexen Systemen kann es schwer sein vorherzusehen, wie verschiedene Komponenten aufeinander wirken, wenn dieses Prinzip nicht erfüllt wird. Dies kann im schlechtesten Fall zu einem Sicherheitsrisiko werden.
 
+### Charakteristika 
+
 Darüber hinaus wurden in der Vorlesung einige Charakteristika von IoT-Kommunikation besprochen. Deshalb werden diese im Folgenden lediglich aufgelistet:
 * Organisation u. Struktur des Netzwerkes
 * Betriebsmodus
