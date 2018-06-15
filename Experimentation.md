@@ -33,7 +33,6 @@ Zwischen Kamera und Kassensystem (und den daran anknüpfenden Systemen) liegt ei
 ### MEAN-Bündel
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/mean.png)
-
 [MEAN](http://www.senaeh.de/definition-des-mean-stacks/) ist ein kostenloses Open-Source-Softwarebündel, um dynamische Webseiten und Webapplikationen auf der Basis der Programmiersprache JavaScript zu entwickeln. Das Softwarebündel ist eine Zusammenstellung von verschiedenen Technologien und beschleunigt beispielsweise durch die geräteübergreifende Kompatibilität die Entwicklung von Webapplikationen. Aus diesem Grund ist das Bündel für die Entwicklung zeitkritischer Applikationen im Rahmen eines Hackathons sehr geeignet. Das Akronym MEAN repräsentiert folgende Frameworks:
 * MongoDB: Dokumentenbasiertes NoSQL-Datenbanksystem
 * Express: Serverseitiges Web-Framework
@@ -60,17 +59,17 @@ Die grafische Benutzeroberfläche besitzt folgende vier Seiten:
 
 ***
 
-Bildschirmaufnahme der Seite Login
+Bildschirmaufnahme der Seite Login:
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
 
-Bildschirmaufnahme der Seite Registrierung
+Bildschirmaufnahme der Seite Registrierung:
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
 
-Bildschirmaufnahme der Seite Home
+Bildschirmaufnahme der Seite Home:
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
 
-Bildschirmaufnahme der Seite Account
+Bildschirmaufnahme der Seite Account:
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
 
