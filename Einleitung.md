@@ -64,5 +64,5 @@ Hackathon Tag 2:
 * Dreh des Erklärvideos
 * Präsentationsvorbereitung und Abschluss
 
-Das weitere wissenschaftliche Vorgehen wird im Abschnitt  erklärt.
+Das weitere wissenschaftliche Vorgehen wird im Abschnitt [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#living-lab) erklärt.
 
