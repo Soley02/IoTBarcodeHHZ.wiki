@@ -44,3 +44,25 @@ Zur Dokumentation der Projektarbeit und Projektergebnisse wird [GitHub](https://
 
 ## Vorgehen
 
+Für das Vorgehen hat sich das Team auf die folgenden Punkte geeinigt.
+
+Preparation Meeting: 
+* Teamfindung
+* Projektzielfindung
+* Evaluation der benötigten Hardware
+
+Hackathon Tag 1: 
+* Hardware Unboxing
+* Zuweisung der Verantwortlichkeiten
+* Aufsetzen der Hardware
+* Konzeption und Entwicklung des Lösungsansatzes
+* Dokumentation anlegen und sukzessiv erweitern
+
+Hackathon Tag 2:
+* Testen der entwickelten Lösung
+* Fertigstellen der Dokumentation 
+* Dreh des Erklärvideos
+* Präsentationsvorbereitung und Abschluss
+
+Das weitere wissenschaftliche Vorgehen wird im Abschnitt Living Lab erklärt.
+
