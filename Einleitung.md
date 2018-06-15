@@ -64,5 +64,5 @@ Hackathon Tag 2:
 * Dreh des Erklärvideos
 * Präsentationsvorbereitung und Abschluss
 
-Das weitere wissenschaftliche Vorgehen wird im Abschnitt Living Lab erklärt.
+Das weitere wissenschaftliche Vorgehen wird im Abschnitt  erklärt.
 
