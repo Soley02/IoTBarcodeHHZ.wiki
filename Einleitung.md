@@ -56,9 +56,11 @@ Für das Vorgehen hat sich das Team auf die folgenden Punkte geeinigt.
 * Zuweisung der Verantwortlichkeiten
 * Aufsetzen der Hardware
 * Konzeption und Entwicklung des Lösungsansatzes
+* Implementierung des Minimal Valuable Product (MVP)
 * Dokumentation anlegen und sukzessiv erweitern
 
 **Hackathon Tag 2:**
+* Abschluss der Implementierung
 * Testen der entwickelten Lösung
 * Fertigstellen der Dokumentation 
 * Dreh des Erklärvideos
