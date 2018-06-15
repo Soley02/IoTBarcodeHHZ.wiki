@@ -67,9 +67,11 @@ Bildschirmaufnahme der Seite Registrierung
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
 
 Bildschirmaufnahme der Seite Home
+
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
 
 Bildschirmaufnahme der Seite Account
+
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
 
 ***
