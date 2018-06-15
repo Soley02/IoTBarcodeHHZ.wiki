@@ -1,13 +1,11 @@
 ## Zusammenfassung
-Im Rahmen des Hackathons wurde gezeigt, dass ein Smart Checkout grundsätzlich möglich ist. Hierfür wurde eine technische Implementierung mit Unterstützung eines Raspberry PI 3 und einer USB-Webcam konzipiert und realisiert.
+Im Rahmen des Hackathons wurde gezeigt, dass ein Smart Checkout grundsätzlich möglich ist. Hierfür wurde eine technische Implementierung mit Unterstützung eines Raspberry Pi 3 und einer USB-Webcam konzipiert und realisiert.
 Dennoch wurde deutlich, dass für eine Umsetzung im produktiven Betrieb noch einige Anpassungen erforderlich sind, die im Folgenden beschrieben werden.
 
-Ein zusammenfassendes Video kann durch Klicken auf das unterstehende Bild aufgerufen werden. 
+Ein abschließendes Video über den Prozess des Smart Checkouts kann durch Klicken auf das unterstehende Bild aufgerufen werden. Das Video zeigt, dass durch die Anreicherung der Kasse als physisches Objekt mit digitalen Services die Kasse als intelligent wahrgenommen wird.
 
 [![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Screenshot_Video.png)](https://www.youtube.com/watch?v=pkSWvLYcgFc)
 
-## Kritische Reflexion
-* Architekturanpassung für produktive Umgebung notwendig
 
 ## Ausblick
 
