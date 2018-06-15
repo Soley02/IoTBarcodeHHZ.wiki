@@ -7,5 +7,9 @@
 
 ## Ausblick
 
-* Momentan 1:1 Mapping --> später nicht ein 1:1
---> Entweder Topologie um auf Produkte zu schließen, oder nur Produkte in der Liste erlauben, die auch so exisiteren. 
+Die aktuelle Implementation im Rahmen des MVP erlaubt nur ein 1:1 Mapping zwischen Produkten auf der Einkaufsliste und der Rückmeldung des Kassensystems. Dies bedeutet, dass durch den Kauf des Produktes "Milch", der Eintrag "Milch" abgehakt wird; nicht jedoch der Eintrag "H-Milch" oder "Frischmilch".
+Um dies für den produktiven Einsatz zu erweitern, existieren zwei Möglichkeiten;
+* Erweiterung des Mappings, beispielsweise mit Machine Learning Unterstützung.
+* Nur bestimmte Produkte können auf die Einkaufsliste gesetzt werden. Hier ist beispielsweise eine Verbindung mit dem Warenwirtschaftssystems eines (oder mehrerer) Supermarkts sinnvoll, damit nur die dort angebotenen Produkte ausgewählt werden können.
+
+Aus Sicht der Anwender erscheint aktuell die erste Variante als gewinnbringender. Hiermit ist es dem Anwender möglich, eine Einkaufsliste für alle Supermärkte zu erstellen, wodurch durch Machine Learning die entsprechenden Einträge abgehakt werden.
