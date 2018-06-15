@@ -46,12 +46,12 @@ Zur Dokumentation der Projektarbeit und Projektergebnisse wird [GitHub](https://
 
 Für das Vorgehen hat sich das Team auf die folgenden Punkte geeinigt.
 
-**Preparation Meeting: **
+**Preparation Meeting:**
 * Teamfindung
 * Projektzielfindung
 * Evaluation der benötigten Hardware
 
-**Hackathon Tag 1: **
+**Hackathon Tag 1:**
 * Hardware Unboxing
 * Zuweisung der Verantwortlichkeiten
 * Aufsetzen der Hardware
