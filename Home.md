@@ -36,7 +36,6 @@ Willkommen auf unserer Wiki Seite des IoT "Smart Checkout" Hackathons. Auf diese
       * [Charakteristika von IoT-Kommunikation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#charakteristika-von-iot-kommunikation)
       * [IoT Value Driver](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#iot-value-driver)
    
-
 4. [Schlussbemerkung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung)
    1. [Zusammenfassung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#zusammenfassung)
    2. [Kritische Reflexion](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#kritische-reflexion)
