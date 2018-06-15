@@ -11,7 +11,7 @@ Um die Idee in die Realität umzusetzen, sind verschiedene weitere Schritte erfo
 
 Im Rahmen von Smart Object Computern werden Computer in Dinge eingebettet, die weiterhin uneingeschränkt ihre ursprüngliche Funktion beibehalten, aber durch die Einbettung weitere Funktionen erhalten und damit zusätzlichen Nutzen generieren. Die Erweiterung der physischen Objekte durch digitale Services führt dazu, das Objekte als intelligent wahrgenommen werden. Dabei erfassen Sensoren und Aktuatoren die Umgebung des Objekts und ermöglichen eine Interaktion von digitalen Services.
 
-Im Falle des Smart Checkouts erfasst die Kasse per Barcode-Scanner zum einen die gekauften Produkte und zum anderen den Barcode zur Identifikation des Anwenders. Die Daten werden dann im Hintergrund verarbeitet und mit der Einkaufslisten-App synchronisiert. Dort ist dann die weitere Interaktion mit dem Anwender, der seine aktualisierte Einkaufsliste überprüfen kann. Die Kasse selbst ist auch weiterhin ohne Benutzer-Identifikation und Synchronisation mit der Einkaufslisten-App im ursprünglichen Anwendungsfall nutzbar.
+Im Falle des Smart Checkouts erfasst die Kasse per Barcode-Scanner zum einen die gekauften Produkte und zum anderen den Barcode zur Identifikation des Anwenders. Die Daten werden dann im Hintergrund verarbeitet und durch den Zugriff auf Internet Services mit der Einkaufslisten-App synchronisiert. Dort ist dann die weitere Interaktion mit dem Anwender, der seine aktualisierte Einkaufsliste überprüfen kann. Die Kasse selbst ist auch weiterhin ohne Benutzer-Identifikation und Synchronisation mit der Einkaufslisten-App im ursprünglichen Anwendungsfall nutzbar.
 
 
 ### Berücksichtigung der IoT-Entwurfsprinzipien
