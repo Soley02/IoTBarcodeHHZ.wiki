@@ -85,18 +85,18 @@ Für die Erstellung der Barcodes wird ein Online-Generator (https://barcode.tec-
 
 Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos in MEAN-basierte Projekte integriert werden und kann direkt auf den Stream eine Webcam zugreifen. QuaggaJS eigent sich besonders durch die Robustheit gegen Rotation und Bewegungen der Barcodes. 
 
-#### Barcode-Scanner-Software
+#### Wunderlist API
 
 Wunderlist ist eine von Microsoft angebotene mobile Web-Anwendung zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
 
 Routen der REST API von Wunderlist, die im Programmcode verwendet werden sind folgende:
-* Informationen über den aktuell angemeldeten Nutzer: GET a.wunderlist.com/api/v1/user
-* Informationen über die Tasks einer Liste: GET a.wunderlist.com/api/v1/tasks
-* Erstellung eines Tasks: POST a.wunderlist.com/api/v1/tasks
-* Erstellung eines Subtasks: POST a.wunderlist.com/api/v1/subtasks
-* Informationen über eine GET a.wunderlist.com/api/v1/tasks/:id
-* Erstellung eines Reminders: POST a.wunderlist.com/api/v1/reminders
-* Erstellung einer Notiz: POST a.wunderlist.com/api/v1/notes
+* Informationen über den aktuell angemeldeten Nutzer: **GET a.wunderlist.com/api/v1/user**
+* Informationen über die Tasks einer Liste: **GET a.wunderlist.com/api/v1/tasks**
+* Erstellung eines Tasks: **POST a.wunderlist.com/api/v1/tasks**
+* Erstellung eines Subtasks: **POST a.wunderlist.com/api/v1/subtasks**
+* Informationen über eine **GET a.wunderlist.com/api/v1/tasks/:id**
+* Erstellung eines Reminders: **POST a.wunderlist.com/api/v1/reminders**
+* Erstellung einer Notiz: **POST a.wunderlist.com/api/v1/notes**
 Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen.
 
 ### Datensätze der Barcodes
