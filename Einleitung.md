@@ -38,6 +38,7 @@ Das Ziel dieses Projektes ist es ein System zu entwickeln, welches digital die D
 
 Zur Unterstützung der Projektorganisation wird [Trello](https://trello.com) verwendet. Dort wurden zu Beginn die ersten Aufgaben eingetragen, die nach und nach erweitert wurden. Außerdem wurden dort die Zuständigkeiten hinterlegt und der Status der Aufgaben verfolgt.
 
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/trello.JPG)
+
 Zur Dokumentation der Projektarbeit und Projektergebnisse wird [GitHub](https://github.com) verwendet. Hier wurden das Team vorgestellt und das Vorgehen, die theoretischen Grundlagen und die Ergebnisse dokumentiert.
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/trello.JPG)
