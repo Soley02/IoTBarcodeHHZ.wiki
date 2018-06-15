@@ -85,7 +85,7 @@ Für die Erstellung der Barcodes wird ein Online-Generator (https://barcode.tec-
 
 Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos in MEAN-basierte Projekte integriert werden und kann direkt auf den Stream eine Webcam zugreifen. QuaggaJS eigent sich besonders durch die Robustheit gegen Rotation und Bewegungen der Barcodes. 
 
-#### Wunderlist API
+### Wunderlist API
 
 Wunderlist ist eine von Microsoft angebotene mobile Web-Anwendung zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
 
