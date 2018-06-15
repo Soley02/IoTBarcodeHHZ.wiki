@@ -5,7 +5,7 @@
 * Monitor mit HDMI-Anschluss
 
 ## Netzwerk
-In der folgenden Grafik wird dargestellt, auf welche bestehenden Protokolle und Standards zurückgegriffen wird.
+In der folgenden Grafik wird dargestellt, auf welche bestehenden Protokolle und Standards im Zusammenhang mit dem Netzwerk zurückgegriffen wird.
 ![Netzwerk](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Netzwerk.JPG)
 
 Die Synchronisation zwischen Smartphone/App und Kassenanwendung erfolgt per TCP/IP.
