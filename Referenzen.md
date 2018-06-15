@@ -9,12 +9,13 @@ Hackathons as Community-Based Learning: a Case Study, in TechTrends, September 2
 Elgar Fleisch, What is the Internet of Things? An Economic Perspective, Auto-ID Labs White Paper, Januar 2014
 
 ## Internetquellen
-http://www.agilita.ch/warum-raspberry-pi/
-
-https://developer-blog.net/raspberry-pi-im-internet-surfen/
-
-https://elinux.org/RPi_USB_Webcams
+* http://www.agilita.ch/warum-raspberry-pi/
+* https://developer-blog.net/raspberry-pi-im-internet-surfen/
+* https://elinux.org/RPi_USB_Webcams
 
 ## Bildquellen
 
-https://www.ausmt.org/imagefiles/134/134LEFigure1.png
+* https://www.ausmt.org/imagefiles/134/134LEFigure1.png
+* https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
+* https://www.logitech.com/en-hk/product/hd-webcam-c525
+* https://experience.sap.com/designservices/approach/scenes
