@@ -58,15 +58,59 @@ Die grafische Benutzeroberfläche besitzt folgende vier Seiten:
   - Leiste für den Abruf von Kassenfunktionen 
 * Account: Ermöglicht das Abändern der Nutzerdaten durch die Bearbeitung der Daten.
 
-1. Bildschirmaufnahme der Seite Login
+***
+
+Bildschirmaufnahme der Seite Login
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
-2. Bildschirmaufnahme der Seite Registrierung
+Bildschirmaufnahme der Seite Registrierung
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
-3. Bildschirmaufnahme der Seite Home
+Bildschirmaufnahme der Seite Home
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
-4. Bildschirmaufnahme der Seite Account
+Bildschirmaufnahme der Seite Account
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
 
+***
+
+### Barcodes 
+Barcode sind maschinenlesbare Codes in Form von Zahlen oder der Struktur von Linien, die für die Identifizierung von Produkten verwendet werden. Barcode-Systeme unterstützen die Nachverfolgung von Produkten und können somit zu einer Steigerung der Produktivität und Effizienz beitragen. Supermärkte nutzen Barcode-Scanner, um die Erkennung der Produkte zu beschleunigen. 
+Es gibt unterschiedliche Arten von Barcodes, die für verschiedene Anwendungsfelder entwickelt wurden. Der Strichcode ist in der ISO Norm ISO/IEC 15420 festgelegt. Für den Handel ist unter anderem der Type EAN-8 üblich, der auch für das MVP im Rahmen des Hackathons benutzt wird. EAN-8 besitzt bei einem Zeichenvorrat 0-9 insgesamt acht Stellen, wobei die letzte Stelle eine Prüfziffer darstellt.
+Für die Erstellung der Barcodes wird ein Online-Generator (https://barcode.tec-it.com) verwendet, bei dem unter der Angabe des Barcodetyps und der Daten als numerische Werte ein eindeutiger Barcode generiert wird, der als Download gespeichert werden kann. 
+
+### Barcode-Scanner-Software
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/quagga.png)
+
+Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos in MEAN-basierte Projekte integriert werden und kann direkt auf den Stream eine Webcam zugreifen. QuaggaJS eigent sich besonders durch die Robustheit gegen Rotation und Bewegungen der Barcodes. 
+
+#### Barcode-Scanner-Software
+
+Wunderlist ist eine von Microsoft angebotene mobile Web-Anwendung zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
+
+Routen der REST API von Wunderlist, die im Programmcode verwendet werden sind folgende:
+* Informationen über den aktuell angemeldeten Nutzer: GET a.wunderlist.com/api/v1/user
+* Informationen über die Tasks einer Liste: GET a.wunderlist.com/api/v1/tasks
+* Erstellung eines Tasks: POST a.wunderlist.com/api/v1/tasks
+* Erstellung eines Subtasks: POST a.wunderlist.com/api/v1/subtasks
+* Informationen über eine GET a.wunderlist.com/api/v1/tasks/:id
+* Erstellung eines Reminders: POST a.wunderlist.com/api/v1/reminders
+* Erstellung einer Notiz: POST a.wunderlist.com/api/v1/notes
+Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen.
+
+### Datensätze der Barcodes
+Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der Waren und der Nutzer dienen. Im konkreten handelt es sich um folgende Datenfelder: 
+* Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung (optional), einen Preis und die Anzahl der Items im Warenkorb.
+* Users: Diese Datensätze enthalten die Authentifizierungsdaten der Einkauflisten-Nutzer, die für die Schnittstelle einer smarten Einkauflisten-App genutzt werden.
+Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Datensätze zu identifizieren.
+
+***
+Bildschirmaufnahme des Datensatz Items
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/items.png)
+
+Bildschirmaufnahme des Datensatz Users
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/users.png)
+***
+
+### Visualisierter MVP Prozess
+Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: Visualisierter MVP Prozess.pptx. Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration der MVP eine wesentliche Rolle gespielt haben.
 
 ## Installationsbeschreibung
 
