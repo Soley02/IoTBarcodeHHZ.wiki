@@ -9,14 +9,17 @@ Ein abschließendes Video über den Prozess des Smart Checkouts kann durch Klick
 
 ## Ausblick
 
-Die aktuelle Implementation im Rahmen des MVP erlaubt nur ein 1:1 Mapping zwischen Produkten auf der Einkaufsliste und der Rückmeldung des Kassensystems. Dies bedeutet, dass durch den Kauf des Produktes "Milch", der Eintrag "Milch" abgehakt wird; nicht jedoch der Eintrag "H-Milch" oder "Frischmilch".
-Um dies für den produktiven Einsatz zu erweitern, existieren zwei Möglichkeiten;
+Die aktuelle Implementierung im Rahmen des MVP erlaubt nur ein 1:1 Mapping zwischen Produkten auf der Einkaufsliste und der Rückmeldung des Kassensystems. Dies bedeutet, dass durch den Kauf des Produktes "Milch", der Eintrag "Milch" abgehakt wird; nicht jedoch der Eintrag "H-Milch" oder "Frischmilch".
+Um dies für den produktiven Einsatz zu erweitern, existieren zwei Möglichkeiten:
 * Erweiterung des Mappings, beispielsweise mit Machine Learning Unterstützung.
-* Nur bestimmte Produkte können auf die Einkaufsliste gesetzt werden. Hier ist beispielsweise eine Verbindung mit dem Warenwirtschaftssystems eines (oder mehrerer) Supermarkts sinnvoll, damit nur die dort angebotenen Produkte ausgewählt werden können.
+* Nur bestimmte Produkte können auf die Einkaufsliste gesetzt werden. Hier ist beispielsweise eine Verbindung mit dem Warenwirtschaftssystems eines (oder mehrerer) Supermarktes sinnvoll, damit nur die dort angebotenen Produkte ausgewählt werden können.
 
 Aus Sicht der Anwender erscheint aktuell die erste Variante als gewinnbringender. Hiermit ist es dem Anwender möglich, eine Einkaufsliste für alle Supermärkte zu erstellen, wodurch durch Machine Learning die entsprechenden Einträge abgehakt werden.
-Dies ist jedoch beispielsweise durch eine Martkbefragung weiter zu analyisieren, um letztlich einen Smart Checkout anzubieten, der sowohl von den Unternehmen, als auch den Kunden angenommen wird.
+Dies ist jedoch beispielsweise durch eine Martkbefragung weiter zu analyisieren, um letztlich einen Smart Checkout anbieten zu können, der sowohl von den Unternehmen, als auch den Kunden angenommen wird.
+Darüber hinaus entsteht hierbei kein Vendor Lock-in.
 
 Ein weiterer offener Punkt ist die Verarbeitung von Mengenangaben. Im MVP wird eine eventuelle Mengenangabe nicht berücksichtigt. Dies ist im nächsten Schritt ebenfalls zu erarbeiten und einzubinden.
 
 **Message Broker**
+
+Darüber hinaus müsste die aktuell noch auf http basierende Architektur vergleichsweise umständlich erweitert werden, für den Fall dass ein neuer Teilnehmer, bspw. ein neuer Anbieter, in das System eingebunden werden soll. Dieser Umstand könnte durch die Einführung eines Message Brokers gelöst werden.
