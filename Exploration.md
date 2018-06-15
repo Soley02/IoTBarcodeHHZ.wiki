@@ -8,6 +8,7 @@ Beide Varianten bieten ein automatisches Abhaken der Liste, sowie eine einfache 
 Zusammenfassend dienen folgende Punkte als Grundlage für die Wahl der Variante "Einscannen über Kassensystem":
 * Automatisches Abhaken der Liste (gilt auch für Variante 3)
 * Einfache Interaktion für den Anwender (gilt auch für Variante 3)
+* Optimale Nutzung gegebener Ressourcen
 * Nur geringe Anpassungen an der Einkaufslisten-App notwendig
 * In das Kassensystem eingebunden (kein Medienbruch)
 
