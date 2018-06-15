@@ -50,7 +50,7 @@ Die Beispielapplikation besitzt eine Model-View-Controller-Architektur und ist b
 Die grafische Benutzeroberfläche besitzt folgende vier Seiten: 
 * Login: Dient zum Einloggen eines bestehenden Benutzers in die Web-Applikation durch die Angabe eines Usernamen und Passwords.
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
+  ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
 
 * Registrierung: Dient zum Registrieren eines neuen Benutzers durch die Angabe von First Name, Last Name, Username und Password.
 
@@ -99,12 +99,12 @@ Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind de
 Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der Waren und der Nutzer dienen. Im konkreten handelt es sich um folgende Datenfelder: 
 * Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung (optional), einen Preis und die Anzahl der Items im Warenkorb.
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/items.png)
+  ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/items.png)
 
 * Users: Diese Datensätze enthalten die Authentifizierungsdaten der Einkauflisten-Nutzer, die für die Schnittstelle einer smarten Einkauflisten-App genutzt werden.
 Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Datensätze zu identifizieren.
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/users.png)
+  ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/users.png)
 
 ### Visualisierter MVP Prozess
 Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration der MVP eine wesentliche Rolle gespielt haben.
