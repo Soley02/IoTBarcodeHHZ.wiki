@@ -104,7 +104,6 @@ Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind de
 Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der Waren und der Nutzer dienen. Im konkreten handelt es sich um folgende Datenfelder: 
 * Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung (optional), einen Preis und die Anzahl der Items im Warenkorb.
 
-  ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/items.png)
   ```javascript
   // [ Barcode-ID, Item, Description, Price, Number]
   var items = [
@@ -119,6 +118,7 @@ Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der 
   ```
 * Users: Diese Datensätze enthalten die Authentifizierungsdaten der Einkauflisten-Nutzer, die für die Schnittstelle einer smarten Einkauflisten-App genutzt werden.
 Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Datensätze zu identifizieren.
+
   ```javascript
   //[Barcode, Client-ID, Wunderlist-Token, Wunderlist-List-ID, isCurrentUser, Wunderlist-History-List-ID]
   var users = [
