@@ -19,7 +19,7 @@ In dieser Wiki-Seite wird der PoC "Elektronischer Einkaufszettel", das Projektte
 
 3. [Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
    1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)
-   2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung#Exploration)
+   2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration)
       * [Business-Process-Modelling-Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Business-Process-Modelling-Notation-(BPMN))
       * [Service-Blueprint-Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Service-Blueprint-Canvas)
 
