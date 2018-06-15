@@ -1,6 +1,6 @@
 ## Verwendete Hardware
-* Controller: Raspberry Pi 3 mit Ubuntu 16.04
-* Sensor: USB-Webcam Logitech C525
+* Controller: [Raspberry PI 3](https://www.amazon.de/Raspberry-Pi-Official-Desktop-Starter/dp/B01CI58722/ref=sr_1_8?s=computers&ie=UTF8&qid=1528985737) mit Ubuntu 16.04
+* Sensor: USB-Webcam [Logitech C525](https://www.logitech.com/de-de/product/hd-webcam-c525)
 * Eingabegeräte: USB-Tastatur und USB-Maus
 * Monitor mit HDMI-Anschluss
 
