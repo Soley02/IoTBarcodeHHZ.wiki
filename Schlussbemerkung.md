@@ -2,6 +2,10 @@
 Im Rahmen des Hackathons wurde gezeigt, dass ein Smart Checkout grundsätzlich möglich ist. Hierfür wurde eine technische Implementierung mit Unterstützung eines Raspberry PI 3 und einer USB-Webcam konzipiert und realisiert.
 Dennoch wurde deutlich, dass für eine Umsetzung im produktiven Betrieb noch einige Anpassungen erforderlich sind, die im Folgenden beschrieben werden.
 
+`<video width="320" height="240" controls>
+  <source src="https://github.com/Soley02/IoTBarcodeHHZ/blob/master/SmartCheckout.mp4" type="video/mp4">
+</video>`
+
 ## Kritische Reflexion
 * Architekturanpassung für produtive Umgebung notwendig
 
