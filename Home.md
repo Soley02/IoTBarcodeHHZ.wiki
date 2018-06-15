@@ -29,6 +29,11 @@ In dieser Wiki-Seite wird das "Smart Checkout" System, das Projektteam und das V
       * [Technische Implementierung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Technische-Implementierung)
       * [Installationsbeschreibung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Installationsbeschreibung)
    4. [Evaluation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation)
+      * [Smart Object Computer](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#smart-object-computer)
+      * [Berücksichtigung der IoT-Entwurfsprinzipien](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#ber%C3%BCcksichtigung-der-iot-entwurfsprinzipien)
+      * [Charakteristika von IoT-Kommunikation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#charakteristika-von-iot-kommunikation)
+      * [IoT Value Driver](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation#iot-value-driver)
+   
 
 4. [Schlussbemerkung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung)
    1. [Zusammenfassung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#Zusammenfassung)
