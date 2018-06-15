@@ -22,11 +22,12 @@ In dieser Wiki-Seite wird der PoC "Elektronischer Einkaufszettel", das Projektte
    2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration)
       * [Business-Process-Modelling-Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Business-Process-Modelling-Notation-(BPMN))
       * [Service-Blueprint-Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Service-Blueprint-Canvas)
+      * [Value Proposition Model](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Value-Proposition-Model)
 
    3. [Experimentation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Experimentation)
-* [Minimum Viable Product](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Minimum-Viable-Product)
-* [Technische Implementierung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Technische-Implementierung)
-* [Installationsbeschreibung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Installationsbeschreibung)
+      * [Minimum Viable Product](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Minimum-Viable-Product)
+      * [Technische Implementierung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Technische-Implementierung)
+      * [Installationsbeschreibung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Installationsbeschreibung)
    4. [Evaluation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Evaluation)
 
 4. [Schlussbemerkung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung)
