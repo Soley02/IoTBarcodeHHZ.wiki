@@ -105,27 +105,27 @@ Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der 
 * Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung (optional), einen Preis und die Anzahl der Items im Warenkorb.
 
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/items.png)
-```javascript
+  ```javascript
   // [ Barcode-ID, Item, Description, Price, Number]
-        var items = [
-            [ "00000017", "Nudeln", "DescriptionNudeln", "1.99", "0"],
-            [ "00000024", "Eier", "DescriptionEier", "3.49", "0"],
-            [ "00000031", "Eis", "DescriptionEis", "0.50", "0"],
-            [ "00000048", "Bier", "DescriptionBier", "6.91", "0"],
-            [ "00000079", "Chips", "DescriptionChips", "2.49", "0"],
-            [ "00000062", "Zeitung", "DescriptionZeitung", "0.99", "0"],
-            [ "00000055", "Orangensaft", "DescriptionOrangensaft", "1.49", "0"]        
-        ];
-```
+  var items = [
+    [ "00000017", "Nudeln", "DescriptionNudeln", "1.99", "0"],
+    [ "00000024", "Eier", "DescriptionEier", "3.49", "0"],
+    [ "00000031", "Eis", "DescriptionEis", "0.50", "0"],
+    [ "00000048", "Bier", "DescriptionBier", "6.91", "0"],
+    [ "00000079", "Chips", "DescriptionChips", "2.49", "0"],
+    [ "00000062", "Zeitung", "DescriptionZeitung", "0.99", "0"],
+    [ "00000055", "Orangensaft", "DescriptionOrangensaft", "1.49", "0"]        
+  ];
+  ```
 * Users: Diese Datensätze enthalten die Authentifizierungsdaten der Einkauflisten-Nutzer, die für die Schnittstelle einer smarten Einkauflisten-App genutzt werden.
 Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Datensätze zu identifizieren.
-```javascript
+  ```javascript
   //[Barcode, Client-ID, Wunderlist-Token, Wunderlist-List-ID, isCurrentUser, Wunderlist-History-List-ID]
-        var users = [
-            [ "90311017","588538a81d23d9275ed7", "3d11ca29b52057ec511cf487c84ee4e655f5d829083ed8ddc17cdc925000", "353993604","0","353993625"],
-            [ "00000086","c6cbc57bcc2adfe80be4", "af9b424386d056070502f4a88b266f4c92d2a6d5d4eed4affec5ec50981b", "353992302","0","353992384"]
-        ];
-```
+  var users = [
+    [ "90311017","588538a81d23d9275ed7", "3d11ca29b52057ec511cf487c84ee4e655f5d829083ed8ddc17cdc925000", "353993604","0","353993625"],
+    [ "00000086","c6cbc57bcc2adfe80be4", "af9b424386d056070502f4a88b266f4c92d2a6d5d4eed4affec5ec50981b", "353992302","0","353992384"]
+  ];
+  ```
 ### Visualisierter MVP Prozess
 Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration der MVP eine wesentliche Rolle gespielt haben.
 
