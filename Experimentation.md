@@ -41,6 +41,23 @@ Zwischen Kamera und Kassensystem (und den daran anknüpfenden Systemen) liegt ei
 * Node.js: Serverlaufzeitumgebung
 Das Frontend besteht aus Vereinfachungsgründen zum größten Teil aus HTML-, CSS-, and Javascript-Komponenten, da eine Einarbeitung in AngularJS als clientseitiges Web-Framework bisher noch nicht erfolgte.
 
+### Grundgerüst der Web-Applikation
+Das Grundgerüst der entwickelten Web-Applikation basiert auf einem rudimentären MEAN-Stapel-Beispiel zum Login und Registrieren. Der Programmcode für das verwendete Beispiel ist auf folgendem [Github Repository](https://github.com/cornflourblue/mean-stack-registration-login-example) abrufbar und unterliegt der MIT Lizenz, das heißt, der Code kann kostenlos sowie ohne Einschränkung verwendet werden. 
+Für die Zwecke des Hackathons wurde das MEAN-Stapel-Beispiel entsprechend unter dem Verzeichnis /app angepasst.
+Die Beispielapplikation besitzt eine Model-View-Controller-Architektur und ist baut auf dem MEAN-Stapel auf. Das Grundgerüst bietet bereits eine grafische Benutzeroberfläche und ein funktionierendes Backend. Für die Nutzung der Applikation wird eine lokale MongoDB-Instanz benötigt, um den Login zu ermöglichen. Für den Zweck des Hackathons spielt die Login- und Register-Funktion keine funktionale Rolle.
+
+### Grafische Benutzeroberfläche
+Die grafische Benutzeroberfläche besitzt folgende vier Seiten: 
+* Login: Dient zum Einloggen eines bestehenden Benutzers in die Web-Applikation durch die Angabe eines Usernamen und Passwords.
+* Registrierung: Dient zum Registrieren eines neuen Benutzers durch die Angabe von First Name, Last Name, Username und Password.
+* Home: Stellt die grafische Oberfläche der Kasse dar und besteht aus folgenden Komponenten:
+** Liste über die Artikel im Warenkorb
+** Summe der Preise für die Artikel im Warenkorb
+** Container für den Barcode-Scanner
+** Tastatur für die Eingabe von Werten (aktuell keine Funktion)
+** Leiste für den Abruf von Kassenfunktionen 
+* Account: Ermöglicht das Abändern der Nutzerdaten durch die Bearbeitung der Daten.
+
 
 ## Installationsbeschreibung
 
