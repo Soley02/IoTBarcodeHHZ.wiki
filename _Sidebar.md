@@ -2,6 +2,7 @@
    1. [Projektaufgabe](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#tprojektaufgabe)
    2. [Das Team](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#das-team)
    3. [Konzept](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#konzept)
+   4. [Projektorganisation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#projektorganisation)
 
 2. [Theoretische Grundlagen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen)
    1. [Internet der Dinge](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#IoT)
