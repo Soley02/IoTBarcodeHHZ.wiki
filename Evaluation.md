@@ -1,0 +1,30 @@
+Im Hackathon wurde anhand der bereits beschriebenen Technologien und Vorgehensweise ein Prototyp für den Smart Checkout erstellt. Hierbei wurde festgestellt, dass die Idee grundsätzlich mit heute vorhandener Technologie realisierbar ist.
+Bei den Tests mit dem Raspberry PI ist jedoch aufgefallen, dass die CPU-Auslastung sehr hoch ist, sobald die USB-Webcam angeschlossen und in der Kassenanwendung verwendet wird. Dadurch wird auch die Dauer beeinflusst, die bis zur Erkennung des Barcodes benötigt wird.
+
+Um die Idee in die Realität umzusetzen, sind verschiedene weitere Schritte erforderlich:
+* Die Einkaufs-App müsste um die Erstellung eines Barcodes ergänzt werden, damit hierüber direkt die Authentifikation erfolgen kann.
+* Die Installation auf dem Raspberry Pi müsste in eine bestehende Kassenanwendung integriert werden, die auch die entsprechende Performance hat.
+* An den Supermarkt-Kassen müssten Terminals installiert werden, an denen sich die Kunden per Barcode identifizieren und damit das automatische Aktualisieren starten können.
+
+### Smart Object Computer
+
+Im Rahmen von Smart Object Computern werden Computer in Dinge eingebettet, die weiterhin uneingeschränkt ihre ursprüngliche Funktion beibehalten, aber durch die Einbettung weitere Funktionen erhalten und damit zusätzlichen Nutzen generieren. Dabei erfassen Sensoren die Umgebung des Objekts und ermöglichen eine Interaktion.
+Im Falle des Smart Checkouts erfasst die Kasse per Barcode-Scanner zum einen die gekauften Produkte und zum anderen den Barcode zur Identifikation des Anwenders. Die Daten werden dann im Hintergrund verarbeitet und mit der Einkaufslisten-App synchronisiert. Dort ist dann die weitere Interaktion mit dem Anwender, der seine aktualisierte Einkaufsliste überprüfen kann.
+Die Kasse selbst ist auch weiterhin ohne Benutzer-Identifikation und Synchronisation mit der Einkaufslisten-App im ursprünglichen Anwendungsfall nutzbar.
+
+
+### Berücksichtigung der IoT-Entwurfsprinzipien
+Die in den theoretischen Grundlagen beschriebenen Entwurfsprinzipien wurden wie folgt umgesetzt:
+**Unsichtbarkeit**
+Für den Anwender sind zur Nutzung des Systems keine weiteren Anwendungen notwendig. Die Integration erfolgt einerseits in ein bestehendes Kassensystem und in eine bestehende Einkaufslisten-App. Gleiches gilt für das Smartphone, das der Anwender i.d.R. bereits im Einsatz hat. Einzig die Identifikation am Kassensystem ist ein neuer Schritt, der durch das System erfordert wird.
+**Manueller Vorrang**
+Nachdem von der Anwendung die Einkaufsliste überarbeitet wurde, kann der Nutzer die Änderungen wieder rückgängig machen bzw. weitere Änderungen vornehmen. Diese Änderungen überschreiben die automatischen Änderungen.
+**Rückkopplung**
+Der Nutzer erhält nach dem Aktualisieren der Einkaufsliste eine Push-Benachrichtigung und kann auch in der Einkaufslisten-App selbst die Historie der Änderungen einsehen. Damit sind für den Nutzer die Änderungen, die die Anwendung vorgenommen hat, nachvollziehbar. Dennoch arbeitet das System weitgehend im Hintergrund, der Nutzer interagiert nur bei der Identifikation und der Überprüfung der Änderungen mit der Anwendung.
+
+### IoT Value Driver
+
+Nach Elgar Fleisch gibt es zwei Value Driver im Kontext von Internet of Things:
+* Machine-to-Machine (M2M)
+* Integration mit Nutzern
+Im vorliegenden Projekt handelt es sich um eine Integration mit Nutzern. Grund hierfür ist, dass der Smart Checkout Rückmeldung an den Nutzer gibt, was eingekauft bzw. in der Einkaufsliste abgehakt wurde. Durch eine entsprechende Rückmeldung und Darstellung innerhalb der Einkaufslisten-App wird dem Nutzer der Ablauf sichtbar gemacht und der Nutzer kann den Zustand der (nicht) gekauften Produkte nachvollziehen. Außerdem wird das Verhalten des Nutzers beeinflusst, da damit der nächste Einkauf bereits vorbereitet wird.
