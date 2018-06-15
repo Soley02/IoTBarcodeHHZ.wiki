@@ -1,4 +1,4 @@
-Abgesehen von der theoretischen Betrachtung, welche in der Vorlesung und dem ersten Teil dieser Dokumentation erfolgte, ist die Ideenfindung ein wichtiger erster Teil eines Hackathons. Aufbauend auf der Problemstellung "Abstreichen von Positionen auf einem Einkaufszettel" werden mit Hilfe eines Brainstormings durch das Projektteam folgende Lösungsansätze vorgeschlagen. Jeder dieser Ansätze versucht folgende Frage zu beantworten: Wie können Informationen des Einkaufs zur Applikation, welche die Einkaufsliste verwaltet, übermittelt werden?
+Abgesehen von der theoretischen Betrachtung, welche in der Vorlesung IoT und dem ersten Teil dieser Dokumentation erfolgte, ist die Ideenfindung ein wichtiger erster Teil eines Hackathons. Aufbauend auf der Problemstellung "Abstreichen von Positionen auf einem Einkaufszettel" werden mit Hilfe eines Brainstormings durch das Projektteam folgende Lösungsansätze vorgeschlagen. Jeder dieser Ansätze versucht folgende Frage zu beantworten: Wie können Informationen des Einkaufs zur Applikation, welche die Einkaufsliste verwaltet, übermittelt werden?
 
 ## Manuelles Abhaken
 
