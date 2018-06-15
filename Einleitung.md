@@ -46,23 +46,23 @@ Zur Dokumentation der Projektarbeit und Projektergebnisse wird [GitHub](https://
 
 Für das Vorgehen hat sich das Team auf die folgenden Punkte geeinigt.
 
-Preparation Meeting: 
+**Preparation Meeting: **
 * Teamfindung
 * Projektzielfindung
 * Evaluation der benötigten Hardware
 
-Hackathon Tag 1: 
+**Hackathon Tag 1: **
 * Hardware Unboxing
 * Zuweisung der Verantwortlichkeiten
 * Aufsetzen der Hardware
 * Konzeption und Entwicklung des Lösungsansatzes
 * Dokumentation anlegen und sukzessiv erweitern
 
-Hackathon Tag 2:
+**Hackathon Tag 2:**
 * Testen der entwickelten Lösung
 * Fertigstellen der Dokumentation 
 * Dreh des Erklärvideos
 * Präsentationsvorbereitung und Abschluss
 
-Das weitere wissenschaftliche Vorgehen wird im Abschnitt [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#living-lab) erklärt.
+Das wissenschaftliche Vorgehen orientiert sich am [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#living-lab).
 
