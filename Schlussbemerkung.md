@@ -4,7 +4,7 @@ Dennoch wurde deutlich, dass für eine Umsetzung im produktiven Betrieb noch ein
 
 Ein abschließendes Video über den Prozess des Smart Checkouts kann durch Klicken auf das unterstehende Bild aufgerufen werden. Das Video zeigt, dass durch die Anreicherung der Kasse mit digitalen Services diese als physisches Objekt intelligent wahrgenommen wird.
 
-[![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Screenshot_Video.png)](https://www.youtube.com/watch?v=pkSWvLYcgFc)
+[![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Screenshot_Video.png)](https://raw.githubusercontent.com/Soley02/IoTBarcodeHHZ/master/Videos/Smart_Checkout_Final.mp4)
 
 
 ## Ausblick
