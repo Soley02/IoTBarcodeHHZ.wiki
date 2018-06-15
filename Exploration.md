@@ -18,8 +18,6 @@ Zusammenfassend dienen folgende Punkte als Grundlage für die Wahl der Variante 
 
 [![BPMN-Model](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/BPMN_Final.png)](https://raw.githubusercontent.com/Soley02/IoTBarcodeHHZ/master/Bilder/BPMN_Final.png)
 
-## Ergebnis
-
 In dem dargestellen BPMN-Prozess wird der Einkaufsprozess visualisiert. Die einzelnen Schritte Model sind: 
 
 1. Produkte werden eingescannt
