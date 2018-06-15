@@ -35,11 +35,11 @@ Im MVP ist das Smartphone mit dem Wi-Fi verbunden und die Kassenanwendung per Et
 Zwischen Smartphone und USB-Webcam besteht eine Point-to-Point Verbindung, die Ad-hoc aufgebaut wird, sobald ein Barcode zur Identifikation vor die Kamera gehalten wird.
 Zwischen Kamera und Kassensystem (und den daran anknüpfenden Systemen) liegt eine ständig aufgebaute Netzwerkinfrastruktur vor.
 
-### MEAN-Bündel
+### MEAN-Stack
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/mean.png)
 
-[MEAN](http://www.senaeh.de/definition-des-mean-stacks/) ist ein kostenloses Open-Source-Softwarebündel, um dynamische Webseiten und Webapplikationen auf der Basis der Programmiersprache JavaScript zu entwickeln. Das Softwarebündel ist eine Zusammenstellung von verschiedenen Technologien und beschleunigt beispielsweise durch die geräteübergreifende Kompatibilität die Entwicklung von Webapplikationen. Aus diesem Grund ist das Bündel für die Entwicklung zeitkritischer Applikationen im Rahmen eines Hackathons sehr geeignet. Das Akronym MEAN repräsentiert folgende Frameworks:
+Der [MEAN](http://www.senaeh.de/definition-des-mean-stacks/)-Stack ist ein kostenloses Open-Source-Softwarebündel, um dynamische Webseiten und Webapplikationen auf der Basis der Programmiersprache JavaScript zu entwickeln. Das Softwarebündel ist eine Zusammenstellung von verschiedenen Technologien und beschleunigt beispielsweise durch die geräteübergreifende Kompatibilität die Entwicklung von Webapplikationen. Aus diesem Grund ist das Bündel für die Entwicklung zeitkritischer Applikationen im Rahmen eines Hackathons sehr geeignet. Das Akronym MEAN repräsentiert folgende Frameworks:
 * MongoDB: Dokumentenbasiertes NoSQL-Datenbanksystem
 * Express: Serverseitiges Web-Framework
 * AngularJS: Clientseitiges Web-Framework
@@ -105,6 +105,17 @@ Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der 
 * Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung (optional), einen Preis und die Anzahl der Items im Warenkorb.
 
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/items.png)
+
+// [ Barcode-ID, Item, Description, Price, Number]
+        var items = [
+            [ "00000017", "Nudeln", "DescriptionNudeln", "1.99", "0"],
+            [ "00000024", "Eier", "DescriptionEier", "3.49", "0"],
+            [ "00000031", "Eis", "DescriptionEis", "0.50", "0"],
+            [ "00000048", "Bier", "DescriptionBier", "6.91", "0"],
+            [ "00000079", "Chips", "DescriptionChips", "2.49", "0"],
+            [ "00000062", "Zeitung", "DescriptionZeitung", "0.99", "0"],
+            [ "00000055", "Orangensaft", "DescriptionOrangensaft", "1.49", "0"]        
+        ];
 
 * Users: Diese Datensätze enthalten die Authentifizierungsdaten der Einkauflisten-Nutzer, die für die Schnittstelle einer smarten Einkauflisten-App genutzt werden.
 Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Datensätze zu identifizieren.
