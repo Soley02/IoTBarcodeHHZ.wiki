@@ -36,7 +36,7 @@ Im nächsten Schritt muss daran gearbeitet werden, die gesammelten Daten mit der
 
 Im letzten Schritt müssen diese Daten nun mit der Liste des Kunden abgeglichen werden (4). Die einzige Einschränkung für die Applikation, welche die Liste verwaltet besteht darin, dass sie eine von außen erreichbare API anbieten muss. Eine solche App ist Wunderlist. Daten die über diesen Weg an Wunderlist gesendet werden, werden über eine Funktion der API von der Liste gestrichen. 
 
-Optional kann der Kunde nach dem Abgleich der Listen diese manuell bearbeiten und somit eventuelle Fehleinträge korrigieren (5).
+Optional kann der Kunde nach dem Abgleich der Listen diese manuell bearbeiten und somit eventuelle Fehleinträge korrigieren (nicht im Bild).
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Konzept.png)
 
