@@ -1,10 +1,10 @@
-Willkommen auf unserer Wiki Seite des IoT "Smart-Checkout" Hackathons
+Willkommen auf unserer Wiki Seite des IoT "Smart Checkout" Hackathons
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Hackathon.png)
 
 # Smart-Checkout
 
-In dieser Wiki-Seite wird das "Smart-Checkout" System, das Projektteam und das Vorgehen beschrieben.
+In dieser Wiki-Seite wird das "Smart Checkout" System, das Projektteam und das Vorgehen beschrieben.
 
 ## Inhalt
 1. [Einleitung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung)
@@ -36,5 +36,3 @@ In dieser Wiki-Seite wird das "Smart-Checkout" System, das Projektteam und das V
    3. [Ausblick](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#Ausblick)
 
 5. [Referenzen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Referenzen)
-
- 
