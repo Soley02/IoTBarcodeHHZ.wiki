@@ -29,7 +29,7 @@ Damit der Hackathon Früchte tragen kann, muss das Erarbeitete dokumentiert werd
 
 ## Konzept
 
-In Anbetracht der gegebenen Problemstellung muss ein Weg gefunden werden, die beim Einkauf erfassten Produkte direkt ohne manuelles Abgleichen von der Liste zu streichen. Hierfür müssen die Informationen digital vorliegen.
+In Anbetracht der gegebenen Problemstellung muss ein Weg gefunden werden, um die eingekauften Produkte mit der digitalen Einkaufsliste abzugleichen. Hierfür müssen die Informationen digital vorliegen.
 Über das Kassensystem wird dies bereits erreicht, indem Barcodes eingescannt werden (1). Folglich ist das Kassensystem bereits mit einem Barcodescanner und einer Software, welche diese interpretieren kann ausgestattet. Um auf bestehende Ressourcen zugreifen zu können, setzt auch das vorliegende Konzept auf Barcodes. 
 
 Im nächsten Schritt muss daran gearbeitet werden, die gesammelten Daten mit der Liste des Kunden abzugleichen. Auch dies kann über einen Barcode realisiert werden, welcher über das Kassensystem gescannt wird (2). Dieser Barcode verweist auf die Kundeninformationen und wird durch dessen Smartphone erzeugt. Anhand dieses Verweises wird ein Endpoint definiert (3), an welchen die Daten zum aktuellen Einkauf gesendet werden.
