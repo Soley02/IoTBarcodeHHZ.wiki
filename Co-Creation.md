@@ -17,7 +17,3 @@ Im Kassensystem liegen die gesammelten Informationen über den Einkauf ohnehin v
 Die zuvor besprochene Variante hat einen zentralen Nachteil: Das Kassensystem muss verändert werden. Alternativ könnte ein zweites, parallel agierendes System installiert werden. Dieses müsste erkennen können, welche Produkte abkassiert werden, beispielsweise über eine Kamera oder einen weiteren Scanner. Sobald der Einkauf abgeschlossen ist, erzeugt das System einen Code, den der Kunde einscannen kann. Der Code (beispielsweise ein QR-Code), welcher auf einem separaten Bildschirm angezeigt werden kann, enthält die Informationen des aktuellen Einkaufs. Das Scannen des Codes erfolgt nun direkt aus der Einkaufsapp des Kunden, welche den Einkauf mit der Liste vergleicht. Demnach wird in diesem Fall nur die App, welche die Einkaufsliste vergleicht, erweitert, sowie ein zusätzliches System im Laden installiert. 
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/QR-Code%20einscannen.PNG)
-
-
-## Auswahl
-Softwareupdate ist einfacher als ein Hardwareupdate
