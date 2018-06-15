@@ -1,1 +1,1 @@
-In diesem Kapitel geht es um
+In diesem Kapitel geht es um den zweiten Schritt des Living Labs
