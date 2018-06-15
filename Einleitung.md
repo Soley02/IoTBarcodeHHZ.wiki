@@ -7,7 +7,7 @@ Ziel dieses Projekts ist es, ein IoT-System zu entwickeln, welches diesen manuel
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_3512_namen.JPG)
 
-Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www.hhz.de/home/), welche dieses Projekt im Rahmen des Wahlfachs "Internet of Things" bearbeiten. Das Team unterteilt sich in die folgenden vier Arbeitsgruppen.
+Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www.hhz.de/home/) (Studiengang [Services Computing](http://www.hhz.de/master/services-computing/)), welche dieses Projekt im Rahmen des Wahlfachs "Internet of Things" bearbeiten. Das Team unterteilt sich in die folgenden vier Arbeitsgruppen.
 
 ### Entwicklung
 
