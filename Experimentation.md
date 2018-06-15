@@ -13,7 +13,8 @@ Die folgende Abbildung zeigt den Aufbau des MVP:
 Über die Bilderkennung der USB-Webcam werden sowohl die eingekauften Produkte, als auch die Nutzerkarte des Anwenders eingescannt und über den jeweils vorhandenen Barcode identifizert. Diese Daten werden in der Kassenanwendung verarbeitet und über das Internet per HTTPS an die Rest-API der Wunderlist-App übertragen. Dort findet dann der Abgleich mit der verknüpften Einkaufsliste statt, die daraufhin aktualisiert wird und den Anwender informiert.
 
 ### Architekturmodell
-Die folgende Abbildung zeigt das Architekturmodell nach Elgar Fleisch, das die Aufteilung des MVP in die verschiedene Layer darstellt:
+Die folgende Abbildung zeigt das Architekturmodell nach Elgar Fleisch et al., das die Aufteilung des MVP in die verschiedene Architektur-Layer darstellt. Dieses wurde verwendet, da der IoT Stack anhand dieses Architektur sehr gut abgebildet werden kann.
+
 ![Architekturmodell](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Achitekturmodell.JPG)
 
 ## Technische Implementierung
