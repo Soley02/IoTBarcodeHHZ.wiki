@@ -12,8 +12,11 @@
 
 3. [Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
    1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)
+      * [Manuelles Abhaken](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#manuelles-abhaken)
+      * [Übertragung durch das Kassensystem](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#%C3%9Cbertragung-durch-das-kassensystem)
+      * [Einscannen von QR-Codes](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#einscannen-von-qr-codes)
    2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration)
-      * [Variantenvergleich](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration/variantenvergleich)
+      * [Variantenauswahl](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration/variantenvergleich)
       * [Business-Process-Modelling-Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Business-Process-Modelling-Notation-(BPMN))
       * [Service-Blueprint-Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Service-Blueprint-Canvas)
       * [Value Proposition Model](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Value-Proposition-Model)
