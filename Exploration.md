@@ -15,7 +15,7 @@ Die Business Process Model and Notation (BPMN) ist eine grafische Spezifikations
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/BPMN_Final.png)
 
-# Ergebnis
+## Ergebnis
 
 In unserem BPMN Prozess sind wir auf den Einkaufsprozess näher eingangen. Die einzelnen Schritte von unserem [BPMN](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/BPMN_Final.png) Model sind: 
 
