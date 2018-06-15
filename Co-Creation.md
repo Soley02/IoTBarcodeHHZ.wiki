@@ -10,3 +10,8 @@ Im Kassensystem liegen die gesammelten Informationen über den Einkauf ohnehin v
 
 ## Einscannen von QR-Codes
 
+Die zuvor besprochene Variante hat einen zentralen Nachteil: Das Kassensystem muss verändert werden. Alternativ könnte ein zweites, parallel agierendes System installiert werden
+
+
+## Auswahl
+Softwareupdate ist einfacher als ein Hardwareupdate
