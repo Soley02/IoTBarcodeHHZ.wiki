@@ -6,12 +6,16 @@ Der Raspberry Pi wurde gemäß der in der Verpackung beiliegenden Anleitung zusa
 Im nächsten Schritt wurde eine microSD-Karte mit Hilfe eines Laptops vorbereitet. Diese wurde zuerst mit der Anwendung "SD Formatter 5.0 for SD/SDHC/SDXC Tool" formatiert, damit sie [beschreibbar wird](http://www.technik-tipps-und-tricks.de/raspberry-pi/raspberry-pi-betriebssystem-installation/raspberry-pi-sd-karte-formatieren/#windows). Gemäß einer weiteren [Anleitung](https://praxistipps.chip.de/raspberry-pi-ubuntu-installieren-so-gehts_46394) wurde das Betriebssystem-Image (Ubuntu 16.04) heruntergeladen und auf die microSD-Karte überspielt.
 Daraufhin wurde die microSD-Karte in den Raspberry PI gesteckt, der Micro-USB-Netzadapter angeschlossen und der Raspberry Pi startete. Die damit angestoßene Ubuntu-Installation wurde von Ubuntu selbst geführt und die Sprache, das Tastaturlayout etc. eingestellt und ein Benutzerkonto angelegt.
 
+![Aufbau Raspberry Pi 3](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_5053.JPG)
+
 ### Installation der Node.js und mongoDB
 Für den vorliegenden Prototypen wurde auf die bereits vorinstallierten Versionen von Node.js und der MongoDB zurückgegriffen. Die Funktionsfähigkeit wurde mit einem [Testaufbau überprüft](https://hevodata.com/blog/install-nodejs-with-mongodb-on-ubuntu/).
 Die Begründung für die Wahl dieser beiden Komponenten ist in XXXXXXXXXXXXXXX beschrieben.
 
 ### Installation eines Browsers
 Für die Ausführung der Web-Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da sich dieser Browser am besten für den Raspberry eignet.
+
+![Kassensystem_Browser](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_1326.JPG)
 
 ### Installation der USB-Webcam
 Nun wurde eine USB-Webcam (Logitech C525) angeschlossen, die direkt funktionsfähig war. Dies wurde mit einer [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera wurde ausgewählt, da sie ohne zusätzliche Stromversorgung auskommt und FullHD als Auflösung bietet.
