@@ -31,12 +31,12 @@ Der Nutzer erhält nach dem Aktualisieren der Einkaufsliste eine Push-Benachrich
 ### Charakteristika von IoT-Kommunikation
 * Organisation u. Struktur des Netzwerkes
 Zwischen dem Smartphone und der Webcam liegt eine Point-to-Point-Kommunikation vor.
-# Betriebsmodus
+* Betriebsmodus
 Zwischen dem Smartphone und der Webcam wird immer ein neues Ad-hoc-Netzwerk aufgebaut.
-# Phys. Eigenschaften
+* Phys. Eigenschaften
 Die physikalischen Eigenschaften des Netzwerks hängen stark von den verwendeten Technologien ab, die vom Anwender selbst abhängen. Dieser kann die synchronisierte Einkaufsliste beispielsweise per Wi-Fi oder auch per Ethernet abrufen.
 Im Rahmen des MVP wurde für das Smartphone eine Wi-Fi-Verbindung aufgebaut, das Kassensystem war per Ethernet angebunden.
-# Leistung
+* Leistung
 Die im MVP verwendeten Komponenten sind relativ preisgünstig zu erhalten. Für den Raspberry Pi 3 sind circa 70 € anzusetzen, für die USB-Webcam ca. 50 €.
 Der Energieverbrauch des Raspberry Pi wird direkt über einen Stromanschluss gedeckt, die USB-WEbcam erhält den notwendigen Strom per USB-Anschluss über den Raspberry.
 
