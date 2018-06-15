@@ -1,5 +1,3 @@
-#Schlussbemerkung
-
 ## Zusammenfassung
 
 ## Kritische Reflexion
