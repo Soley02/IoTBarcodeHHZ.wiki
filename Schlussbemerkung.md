@@ -14,3 +14,5 @@ Um dies für den produktiven Einsatz zu erweitern, existieren zwei Möglichkeite
 
 Aus Sicht der Anwender erscheint aktuell die erste Variante als gewinnbringender. Hiermit ist es dem Anwender möglich, eine Einkaufsliste für alle Supermärkte zu erstellen, wodurch durch Machine Learning die entsprechenden Einträge abgehakt werden.
 Dies ist jedoch beispielsweise durch eine Martkbefragung weiter zu analyisieren, um letztlich einen Smart Checkout anzubieten, der sowohl von den Unternehmen, als auch den Kunden angenommen wird.
+
+Ein weiterer offener Punkt ist die Verarbeitung von Mengenangaben. Im MVP wird eine eventuelle Mengenangabe nicht berücksichtigt. Dies ist im nächsten Schritt ebenfalls zu erarbeiten und einzubinden.
