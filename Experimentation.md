@@ -53,5 +53,5 @@ Im Rahmen des Hackathons wurden auch andere Browser getestet (beispielsweise Fir
 ![Kassensystem_Browser](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_1326_1.JPG)
 
 ### Installation der USB-Webcam
-Nun wurde eine USB-Webcam (Logitech C525) angeschlossen, die direkt funktionsfähig war. Dies wurde mit einer [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera wurde ausgewählt, da sie ohne zusätzliche Stromversorgung auskommt und Full HD als Auflösung bietet.
+Nun wurde eine USB-Webcam (Logitech C525) angeschlossen, die direkt funktionsfähig war. Dies wurde mit einer [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera wurde ausgewählt, da sie ohne zusätzliche Stromversorgung auskommt und Full HD als Auflösung bietet. Zur Konfigurierung der Webcam wurde die Kontrollapplikation [Gtk-v4l] (http://www.techytalk.info/webcam-settings-control-ubuntu-linux/) verwendet, um die Auflösung und Bildwechselfrequenz auf die Rechenleistung des Raspi Pis anzupassen.
 ![Aufbau USB-Webcam](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Kamera.JPG)
