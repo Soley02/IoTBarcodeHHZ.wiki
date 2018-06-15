@@ -62,10 +62,13 @@ Die grafische Benutzeroberfläche besitzt folgende vier Seiten:
 
 Bildschirmaufnahme der Seite Login
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
+
 Bildschirmaufnahme der Seite Registrierung
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
+
 Bildschirmaufnahme der Seite Home
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
+
 Bildschirmaufnahme der Seite Account
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
 
@@ -77,7 +80,8 @@ Es gibt unterschiedliche Arten von Barcodes, die für verschiedene Anwendungsfel
 Für die Erstellung der Barcodes wird ein Online-Generator (https://barcode.tec-it.com) verwendet, bei dem unter der Angabe des Barcodetyps und der Daten als numerische Werte ein eindeutiger Barcode generiert wird, der als Download gespeichert werden kann. 
 
 ### Barcode-Scanner-Software
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/quagga.png)
+
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/quaggajs.png)
 
 Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos in MEAN-basierte Projekte integriert werden und kann direkt auf den Stream eine Webcam zugreifen. QuaggaJS eigent sich besonders durch die Robustheit gegen Rotation und Bewegungen der Barcodes. 
 
@@ -110,7 +114,7 @@ Bildschirmaufnahme des Datensatz Users
 ***
 
 ### Visualisierter MVP Prozess
-Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: Visualisierter MVP Prozess.pptx. Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration der MVP eine wesentliche Rolle gespielt haben.
+Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration der MVP eine wesentliche Rolle gespielt haben.
 
 ## Installationsbeschreibung
 
