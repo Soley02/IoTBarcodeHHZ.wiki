@@ -25,11 +25,11 @@ Der Nutzer erhält nach dem Aktualisieren der Einkaufsliste eine Push-Benachrich
 ### Charakteristika von IoT-Kommunikation
 * Organisation u. Struktur des Netzwerkes
 --> Topologien
-•Betriebsmodus
+# Betriebsmodus
 --> Infrastruktur vs. Adhoc
-•Phys. Eigenschaften
+# Phys. Eigenschaften
 --> Bandbreiten, Übertragungsraten, Frequenzen
-•Leistung
+# Leistung
 --> Energieverbrauch, Laufzeiten, Preis
 
 ### IoT Value Driver
