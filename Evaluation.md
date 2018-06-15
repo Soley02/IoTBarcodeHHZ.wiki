@@ -22,6 +22,16 @@ Nachdem von der Anwendung die Einkaufsliste überarbeitet wurde, kann der Nutzer
 **Rückkopplung**
 Der Nutzer erhält nach dem Aktualisieren der Einkaufsliste eine Push-Benachrichtigung und kann auch in der Einkaufslisten-App selbst die Historie der Änderungen einsehen. Damit sind für den Nutzer die Änderungen, die die Anwendung vorgenommen hat, nachvollziehbar. Dennoch arbeitet das System weitgehend im Hintergrund, der Nutzer interagiert nur bei der Identifikation und der Überprüfung der Änderungen mit der Anwendung.
 
+### Charakteristika von IoT-Kommunikation
+* Organisation u. Struktur des Netzwerkes
+--> Topologien
+•Betriebsmodus
+--> Infrastruktur vs. Adhoc
+•Phys. Eigenschaften
+--> Bandbreiten, Übertragungsraten, Frequenzen
+•Leistung
+--> Energieverbrauch, Laufzeiten, Preis
+
 ### IoT Value Driver
 
 Nach Elgar Fleisch gibt es zwei Value Driver im Kontext von Internet of Things:
