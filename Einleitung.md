@@ -41,3 +41,7 @@ Optional kann der Kunde nach dem Abgleich der Listen diese manuell bearbeiten un
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/manuelles%20abhaken.PNG)
 
 ## Projektorganisation
+
+Zur Unterstützung der Projektorganisation wird [Trello](https://trello.com) verwendet. Dort wurden zu Beginn die ersten Aufgaben eingetragen, die nach und nach erweitert wurden. Außerdem wurden dort die Zuständigkeiten hinterlegt und der Status der Aufgaben verfolgt.
+
+Zur Dokumentation der Projektarbeit und Projektergebnisse wird [GitHub](https://github.com) verwendet. Hier wurden das Team vorgestellt und das Vorgehen, die theoretischen Grundlagen und die Ergebnisse dokumentiert.
