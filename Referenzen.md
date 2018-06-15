@@ -12,6 +12,7 @@ Elgar Fleisch, What is the Internet of Things? An Economic Perspective, Auto-ID 
 * http://www.agilita.ch/warum-raspberry-pi/
 * https://developer-blog.net/raspberry-pi-im-internet-surfen/
 * https://elinux.org/RPi_USB_Webcams
+* https://www.it-economics.de/blog/2016-3/rolggashb0gz5cieb3ovy39if68iwf
 
 ## Bildquellen
 
