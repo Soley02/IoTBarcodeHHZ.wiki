@@ -4,7 +4,7 @@ Bei den Tests mit dem Raspberry PI ist jedoch aufgefallen, dass die CPU-Auslastu
 Um die Idee in die Realität umzusetzen, sind verschiedene weitere Schritte erforderlich:
 * Die Einkaufs-App müsste um die Erstellung eines Barcodes ergänzt werden, damit hierüber direkt die Authentifikation erfolgen kann.
 * Die Installation auf dem Raspberry Pi müsste in eine bestehende Kassenanwendung integriert werden, die auch die entsprechende Performance hat und in verschiedenen Supermärkten verwendet wird.
-* Zusätzlich ist eine Infrastruktur aufzusetzen bzw. eine bestehende zu erweitern, die die Schnittstelle zwischen Einkaufslisten-App und KAssenanwendung darstellt.
+* Zusätzlich ist eine Infrastruktur aufzusetzen bzw. eine bestehende zu erweitern, die die Schnittstelle zwischen Einkaufslisten-App und Kassenanwendung darstellt.
 * An den Supermarkt-Kassen müssten Terminals installiert werden, an denen sich die Kunden per Barcode identifizieren und damit das automatische Aktualisieren starten können. Diese sind in [einigen Filialen einer Kette](https://www.focus.de/finanzen/videos/raetselhaftes-geraet-an-der-kasse-so-einfach-funktionieren-die-neuen-payback-terminals-bei-dm_id_4925295.html) bereits heute vorhanden, müssten jedoch weiter ausgebaut werden.
 
 ### Smart Object Computer
