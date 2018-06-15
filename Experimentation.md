@@ -77,7 +77,7 @@ Bildschirmaufnahme der Seite Account
 ### Barcodes 
 Barcode sind maschinenlesbare Codes in Form von Zahlen oder der Struktur von Linien, die für die Identifizierung von Produkten verwendet werden. Barcode-Systeme unterstützen die Nachverfolgung von Produkten und können somit zu einer Steigerung der Produktivität und Effizienz beitragen. Supermärkte nutzen Barcode-Scanner, um die Erkennung der Produkte zu beschleunigen. 
 Es gibt unterschiedliche Arten von Barcodes, die für verschiedene Anwendungsfelder entwickelt wurden. Der Strichcode ist in der ISO Norm ISO/IEC 15420 festgelegt. Für den Handel ist unter anderem der Type EAN-8 üblich, der auch für das MVP im Rahmen des Hackathons benutzt wird. EAN-8 besitzt bei einem Zeichenvorrat 0-9 insgesamt acht Stellen, wobei die letzte Stelle eine Prüfziffer darstellt.
-Für die Erstellung der Barcodes wird ein Online-Generator (https://barcode.tec-it.com) verwendet, bei dem unter der Angabe des Barcodetyps und der Daten als numerische Werte ein eindeutiger Barcode generiert wird, der als Download gespeichert werden kann. 
+Für die Erstellung der Barcodes wird ein [Online-Generator](https://barcode.tec-it.com) verwendet, bei dem unter der Angabe des Barcodetyps und der Daten als numerische Werte ein eindeutiger Barcode generiert wird, der als Download gespeichert werden kann. 
 
 ### Barcode-Scanner-Software
 
