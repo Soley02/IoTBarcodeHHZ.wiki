@@ -1,0 +1,1 @@
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/BPMN_Final.png)
