@@ -9,6 +9,7 @@ Wie mit jeder Technologie muss auch für den gegebenen Sachverhalt ein Vorteil i
 ## Übertragung durch das Kassensystem
 
 Im Kassensystem liegen die gesammelten Informationen über den Einkauf ohnehin vor. Es ist demnach naheliegend diese Informationen direkt über dieses System an die Applikation zu senden, welche die Einkaufsliste des Kunden verwaltet. Hierfür muss das Kassensystem so erweitert werden, dass sie ihre Informationen über ein Internetprotokoll wie etwa HTTP versenden kann. Auch muss es eine Möglichkeit für den Kunden geben, über die er sich bei diesem erweiterten System anmelden kann. Darauf aufbauend muss die Applikation der Einkaufsliste eine Schnittstelle bieten, über welche die Einkaufsdaten übergeben werden können. Die zuvor beschriebene Anmeldung durch den Kunden liefert dabei Informationen zu der verwendeten App und ihrer Schnittstelle.   
+
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/abhaken%20durch%20Kassensystem.PNG)
 
 ## Einscannen von QR-Codes
