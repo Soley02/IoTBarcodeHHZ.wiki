@@ -30,6 +30,15 @@ Im MVP ist das Smartphone mit dem Wi-Fi verbunden und die Kassenanwendung per Et
 Zwischen Smartphone und USB-Webcam besteht eine Point-to-Point Verbindung, die Ad-hoc aufgebaut wird, sobald ein Barcode zur Identifikation vor die Kamera gehalten wird.
 Zwischen Kamera und Kassensystem (und den daran anknüpfenden Systemen) liegt eine ständig aufgebaute Netzwerkinfrastruktur vor.
 
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/mean.png)
+MEAN ist ein kostenloses Open-Source-Softwarebündel, um dynamische Webseiten und Webapplikationen auf der Basis der Programmiersprache JavaScript zu entwickeln. Das Softwarebündel ist eine Zusammenstellung von verschiedenen Technologien und beschleunigt beispielsweise durch die geräteübergreifende Kompatibilität die Entwicklung von Webapplikationen. Aus diesem Grund ist das Bündel für die Entwicklung zeitkritischer Applikationen im Rahmen eines Hackathons sehr geeignet. Das Akronym MEAN repräsentiert folgende Frameworks:
+* MongoDB: Dokumentenbasiertes NoSQL-Datenbanksystem
+* Express: Serverseitiges Web-Framework
+* AngularJS: Clientseitiges Web-Framework
+* Node.js: Serverlaufzeitumgebung
+Das Frontend besteht aus Vereinfachungsgründen zum größten Teil aus HTML-, CSS-, and Javascript-Komponenten, da eine Einarbeitung in AngularJS als clientseitiges Web-Framework bisher noch nicht erfolgte.
+
+
 ## Installationsbeschreibung
 
 ### Aufbau und Installation des Raspberry Pi 3
