@@ -20,6 +20,4 @@ Darüber hinaus entsteht hierbei kein Vendor Lock-in.
 
 Ein weiterer offener Punkt ist die Verarbeitung von Mengenangaben. Im MVP wird eine eventuelle Mengenangabe nicht berücksichtigt. Dies ist im nächsten Schritt ebenfalls zu erarbeiten und einzubinden.
 
-**Message Broker**
-
 Darüber hinaus müsste die aktuell noch auf http basierende Architektur vergleichsweise umständlich erweitert werden, für den Fall dass ein neuer Teilnehmer, bspw. ein neuer Anbieter, in das System eingebunden werden soll. Dieser Umstand könnte durch die Einführung eines Message Brokers gelöst werden.
