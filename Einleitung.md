@@ -38,7 +38,7 @@ Im letzten Schritt müssen diese Daten nun mit der Liste des Kunden abgeglichen 
 
 Optional kann der Kunde nach dem Abgleich der Listen diese manuell bearbeiten und somit eventuelle Fehleinträge korrigieren (5).
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/manuelles%20abhaken.PNG)
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Konzept.PNG)
 
 ## Projektorganisation
 
