@@ -33,6 +33,7 @@ Zwischen Kamera und Kassensystem (und den daran anknüpfenden Systemen) liegt ei
 ### MEAN-Bündel
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/mean.png)
+
 [MEAN](http://www.senaeh.de/definition-des-mean-stacks/) ist ein kostenloses Open-Source-Softwarebündel, um dynamische Webseiten und Webapplikationen auf der Basis der Programmiersprache JavaScript zu entwickeln. Das Softwarebündel ist eine Zusammenstellung von verschiedenen Technologien und beschleunigt beispielsweise durch die geräteübergreifende Kompatibilität die Entwicklung von Webapplikationen. Aus diesem Grund ist das Bündel für die Entwicklung zeitkritischer Applikationen im Rahmen eines Hackathons sehr geeignet. Das Akronym MEAN repräsentiert folgende Frameworks:
 * MongoDB: Dokumentenbasiertes NoSQL-Datenbanksystem
 * Express: Serverseitiges Web-Framework
@@ -48,32 +49,25 @@ Die Beispielapplikation besitzt eine Model-View-Controller-Architektur und ist b
 ### Grafische Benutzeroberfläche
 Die grafische Benutzeroberfläche besitzt folgende vier Seiten: 
 * Login: Dient zum Einloggen eines bestehenden Benutzers in die Web-Applikation durch die Angabe eines Usernamen und Passwords.
+
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
+
 * Registrierung: Dient zum Registrieren eines neuen Benutzers durch die Angabe von First Name, Last Name, Username und Password.
+
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
+
 * Home: Stellt die grafische Oberfläche der Kasse dar und besteht aus folgenden Komponenten:
   - Liste über die Artikel im Warenkorb
   - Summe der Preise für die Artikel im Warenkorb
   - Container für den Barcode-Scanner
   - Tastatur für die Eingabe von Werten (aktuell keine Funktion)
-  - Leiste für den Abruf von Kassenfunktionen 
-* Account: Ermöglicht das Abändern der Nutzerdaten durch die Bearbeitung der Daten.
-
-***
-
-Bildschirmaufnahme der Seite Login:
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
-
-Bildschirmaufnahme der Seite Registrierung:
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
-
-Bildschirmaufnahme der Seite Home:
+  - Leiste für den Abruf von Kassenfunktionen
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
 
-Bildschirmaufnahme der Seite Account:
+* Account: Ermöglicht das Abändern der Nutzerdaten durch die Bearbeitung der Daten.
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
-
-***
 
 ### Barcodes 
 Barcode sind maschinenlesbare Codes in Form von Zahlen oder der Struktur von Linien, die für die Identifizierung von Produkten verwendet werden. Barcode-Systeme unterstützen die Nachverfolgung von Produkten und können somit zu einer Steigerung der Produktivität und Effizienz beitragen. Supermärkte nutzen Barcode-Scanner, um die Erkennung der Produkte zu beschleunigen. 
@@ -104,18 +98,13 @@ Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind de
 ### Datensätze der Barcodes
 Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der Waren und der Nutzer dienen. Im konkreten handelt es sich um folgende Datenfelder: 
 * Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung (optional), einen Preis und die Anzahl der Items im Warenkorb.
-* Users: Diese Datensätze enthalten die Authentifizierungsdaten der Einkauflisten-Nutzer, die für die Schnittstelle einer smarten Einkauflisten-App genutzt werden.
-Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Datensätze zu identifizieren.
-
-***
-Bildschirmaufnahme des Datensatz Items
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/items.png)
 
-Bildschirmaufnahme des Datensatz Users
+* Users: Diese Datensätze enthalten die Authentifizierungsdaten der Einkauflisten-Nutzer, die für die Schnittstelle einer smarten Einkauflisten-App genutzt werden.
+Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Datensätze zu identifizieren.
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/users.png)
-***
 
 ### Visualisierter MVP Prozess
 Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration der MVP eine wesentliche Rolle gespielt haben.
@@ -132,7 +121,7 @@ Daraufhin wurde die microSD-Karte in den Raspberry PI gesteckt, der Micro-USB-Ne
 
 ![Aufbau Raspberry Pi 3](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_5053.JPG)
 
-### Installation der Node.js und mongoDB
+### Installation der Node.js und MongoDB
 Für den vorliegenden Prototypen wurde auf die bereits vorinstallierten Versionen von Node.js und der MongoDB zurückgegriffen. Die Funktionsfähigkeit wurde mit einem [Testaufbau überprüft](https://hevodata.com/blog/install-nodejs-with-mongodb-on-ubuntu/).
 Die Begründung für die Wahl dieser beiden Komponenten wird in der [https://github.com/Soley02/IoTBarcodeHHZ/wiki/Technische-Implementierung](Technischen Implementierung) beschrieben.
 
