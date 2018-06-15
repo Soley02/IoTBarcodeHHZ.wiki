@@ -27,4 +27,6 @@ Der Nutzer erhält nach dem Aktualisieren der Einkaufsliste eine Push-Benachrich
 Nach Elgar Fleisch gibt es zwei Value Driver im Kontext von Internet of Things:
 * Machine-to-Machine (M2M)
 * Integration mit Nutzern
+
 Im vorliegenden Projekt handelt es sich um eine Integration mit Nutzern. Grund hierfür ist, dass der Smart Checkout Rückmeldung an den Nutzer gibt, was eingekauft bzw. in der Einkaufsliste abgehakt wurde. Durch eine entsprechende Rückmeldung und Darstellung innerhalb der Einkaufslisten-App wird dem Nutzer der Ablauf sichtbar gemacht und der Nutzer kann den Zustand der (nicht) gekauften Produkte nachvollziehen. Außerdem wird das Verhalten des Nutzers beeinflusst, da damit der nächste Einkauf bereits vorbereitet wird.
+Im Hintergrund liegt eine M2M-Kommunikation vor, da nach der Identifikation durch den Nutzer das Kassensystem direkt mit der Einkaufslisten-App kommuniziert und der Nutzer erst wieder über die RÜckmeldung in der App interagiert.
