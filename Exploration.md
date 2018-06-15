@@ -15,7 +15,7 @@ Zusammenfassend dienen folgende Punkte als Grundlage für die Wahl der Variante 
 ## Business Process Model and Notation (BPMN)
 [Business Process Model and Notation (BPMN)](https://www.it-economics.de/blog/2016-3/rolggashb0gz5cieb3ovy39if68iwf) ist eine grafische Spezifikationssprache in der Wirtschaftsinformatik für die Geschäftsprozessmodellierung. Sie stellt Symbole zur Verfügung, mit denen Fach- und Informatikspezialisten Geschäftsprozesse und Arbeitsabläufe modellieren und dokumentieren können. 
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/BPMN_Final.png)
+[![BPMN-Model](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/BPMN_Final.png)](https://raw.githubusercontent.com/Soley02/IoTBarcodeHHZ/master/Bilder/BPMN_Final.png)
 
 ## Ergebnis
 
