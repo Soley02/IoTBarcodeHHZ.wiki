@@ -54,7 +54,7 @@ Die grafische Benutzeroberfläche besitzt folgende vier Seiten:
 
 * Registrierung: Dient zum Registrieren eines neuen Benutzers durch die Angabe von First Name, Last Name, Username und Password.
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
+  ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
 
 * Home: Stellt die grafische Oberfläche der Kasse dar und besteht aus folgenden Komponenten:
   - Liste über die Artikel im Warenkorb
@@ -63,11 +63,11 @@ Die grafische Benutzeroberfläche besitzt folgende vier Seiten:
   - Tastatur für die Eingabe von Werten (aktuell keine Funktion)
   - Leiste für den Abruf von Kassenfunktionen
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
+  ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
 
 * Account: Ermöglicht das Abändern der Nutzerdaten durch die Bearbeitung der Daten.
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
+  ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
 
 ### Barcodes 
 Barcode sind maschinenlesbare Codes in Form von Zahlen oder der Struktur von Linien, die für die Identifizierung von Produkten verwendet werden. Barcode-Systeme unterstützen die Nachverfolgung von Produkten und können somit zu einer Steigerung der Produktivität und Effizienz beitragen. Supermärkte nutzen Barcode-Scanner, um die Erkennung der Produkte zu beschleunigen. 
