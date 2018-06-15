@@ -36,8 +36,8 @@ In dieser Wiki-Seite wird das "Smart Checkout" System, das Projektteam und das V
    
 
 4. [Schlussbemerkung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung)
-   1. [Zusammenfassung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#Zusammenfassung)
+   1. [Zusammenfassung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#zusammenfassung)
    2. [Kritische Reflexion](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#kritische-reflexion)
-   3. [Ausblick](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#Ausblick)
+   3. [Ausblick](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Schlussbemerkung#ausblick)
 
 5. [Referenzen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Referenzen)
