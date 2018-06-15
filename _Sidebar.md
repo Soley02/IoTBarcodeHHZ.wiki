@@ -1,4 +1,4 @@
-##[Home](https://github.com/Soley02/IoTBarcodeHHZ/wiki)
+[Home](https://github.com/Soley02/IoTBarcodeHHZ/wiki)
 1. [Einleitung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung)
    1. [Projektaufgabe](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#tprojektaufgabe)
    2. [Das Team](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#das-team)
