@@ -15,11 +15,17 @@ Die Kasse selbst ist auch weiterhin ohne Benutzer-Identifikation und Synchronisa
 
 ### Berücksichtigung der IoT-Entwurfsprinzipien
 Die in den theoretischen Grundlagen beschriebenen Entwurfsprinzipien wurden wie folgt umgesetzt:
+
 **Unsichtbarkeit**
+
 Für den Anwender sind zur Nutzung des Systems keine weiteren Anwendungen notwendig. Die Integration erfolgt einerseits in ein bestehendes Kassensystem und in eine bestehende Einkaufslisten-App. Gleiches gilt für das Smartphone, das der Anwender i.d.R. bereits im Einsatz hat. Einzig die Identifikation am Kassensystem ist ein neuer Schritt, der durch das System erfordert wird.
+
 **Manueller Vorrang**
+
 Nachdem von der Anwendung die Einkaufsliste überarbeitet wurde, kann der Nutzer die Änderungen wieder rückgängig machen bzw. weitere Änderungen vornehmen. Diese Änderungen überschreiben die automatischen Änderungen.
+
 **Rückkopplung**
+
 Der Nutzer erhält nach dem Aktualisieren der Einkaufsliste eine Push-Benachrichtigung und kann auch in der Einkaufslisten-App selbst die Historie der Änderungen einsehen. Damit sind für den Nutzer die Änderungen, die die Anwendung vorgenommen hat, nachvollziehbar. Dennoch arbeitet das System weitgehend im Hintergrund, der Nutzer interagiert nur bei der Identifikation und der Überprüfung der Änderungen mit der Anwendung.
 
 ### Charakteristika von IoT-Kommunikation
