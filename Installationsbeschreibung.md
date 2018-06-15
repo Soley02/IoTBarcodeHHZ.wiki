@@ -10,7 +10,7 @@ Daraufhin wurde die microSD-Karte in den Raspberry PI gesteckt, der Micro-USB-Ne
 
 ### Installation der Node.js und mongoDB
 Für den vorliegenden Prototypen wurde auf die bereits vorinstallierten Versionen von Node.js und der MongoDB zurückgegriffen. Die Funktionsfähigkeit wurde mit einem [Testaufbau überprüft](https://hevodata.com/blog/install-nodejs-with-mongodb-on-ubuntu/).
-Die Begründung für die Wahl dieser beiden Komponenten ist in XXXXXXXXXXXXXXX beschrieben.
+Die Begründung für die Wahl dieser beiden Komponenten wird in der [https://github.com/Soley02/IoTBarcodeHHZ/wiki/Technische-Implementierung](Technischen Implementierung) beschrieben.
 
 ### Installation eines Browsers
 Für die Ausführung der Web-Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da sich dieser Browser am besten für den Raspberry eignet.
