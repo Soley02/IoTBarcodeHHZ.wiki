@@ -1,37 +1,37 @@
 ## Variantenvergleich
 
-Aus den beschriebenen Varianten (siehe ["Co-Creation"](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)) wird nun die vielversprechendste für den PoC ausgewählt. Der gravierendste Unterschied zwischen ihnen ist die Art und Weise, wie die Informationen über den Einkauf in die Applikation der Einkaufsliste gelangen. 
-Bei der Variante eins handelt es sich um das aktuelle Szenario. Ziel dieses Projekts ist es, durch Digitalisierung einen besseren Weg zu finden. Folglich soll diese Auswahl zwischen den Varianten zwei und drei diejenige finden, welche den größten Mehrwert im Vergleich zur Variante eins liefert. 
+Aus den beschriebenen Varianten (siehe ["Co-Creation"](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)) wird nun die vielversprechendste für den Proof-of-Concept (PoC) ausgewählt. Der gravierendste Unterschied zwischen den Varianten ist die Art und Weise, wie die Informationen über den Einkauf in die Applikation der Einkaufsliste gelangen. 
+Bei der Variante 1 handelt es sich um das, im Rahmen dieses Hackathons, verfolgte Szenario. Ziel dieses Projekts ist es, durch Digitalisierung einen besseren Weg zu finden. Folglich soll diese Auswahl zwischen den Varianten 2 und 3 diejenige finden, welche den größten Mehrwert im Vergleich zur Variante 1 liefert. 
 
-Beide Varianten bieten ein automatisches Abhaken der Liste, sowie eine einfache Interaktion durch den Nutzer. In diesen Punkten sind sie der Variante eins schon überlegen und sind somit valide Lösungen für das vorliegende Problem. Da die Lösung zwei (Senden über Kassensystem) durch die Nutzung der Kasse auf bestehende Ressourcen zugreift, wird im Folgenden diese als Gegenstand des PoC verwendet. Zwar erfordert diese einen Eingriff in das System der Kasse, doch wird hierdurch ein möglicher Medienbruch vermieden, da in der Variante drei ein separates System die gleichen Daten erfasst, welche die Kasse parallel ermittelt.
+Die Varianten 1 und 2 bieten ein automatisches Abhaken der Liste, sowie eine einfache Interaktion durch den Nutzer. In diesen Punkten sind sie der Variante 1 bereits überlegen und sind somit valide Lösungen für das vorliegende Problem. Da die Lösung 2 (Übertragung durch das Kassensystem) durch die Nutzung der Kasse auf bestehende Ressourcen zugreift, wird im Folgenden diese als Gegenstand des PoC verwendet. Zwar erfordert diese einen Eingriff in das System der Kasse, doch wird hierdurch ein möglicher Medienbruch vermieden, da in der Variante 3 ein separates System die gleichen Daten erfasst, welche die Kasse bereits parallel ermittelt.
 
-Zusammenfassend dienen folgende Punkte als Grundlage für die Wahl der Variante "Einscannen über Kassensystem":
+Zusammenfassend dienen folgende Punkte als Grundlage für die Wahl der Variante 2 "Übertragung durch das Kassensystem":
 * Automatisches Abhaken der Liste (gilt auch für Variante 3)
 * Einfache Interaktion für den Anwender (gilt auch für Variante 3)
 * Optimale Nutzung gegebener Ressourcen
 * Nur geringe Anpassungen an der Einkaufslisten-App notwendig
-* In das Kassensystem eingebunden (kein Medienbruch)
+* Einbindung in das Kassensystem reduziert den Medienbruch
 
 
 ## Business Process Model and Notation (BPMN)
-[Business Process Model and Notation (BPMN)](https://www.it-economics.de/blog/2016-3/rolggashb0gz5cieb3ovy39if68iwf) ist eine grafische Spezifikationssprache in der Wirtschaftsinformatik für die Geschäftsprozessmodellierung. Sie stellt Symbole zur Verfügung, mit denen Fach- und Informatikspezialisten Geschäftsprozesse und Arbeitsabläufe modellieren und dokumentieren können. 
+Die [Business Process Model and Notation (BPMN)](https://www.it-economics.de/blog/2016-3/rolggashb0gz5cieb3ovy39if68iwf) ist in der Wirtschaftsinformatik eine grafische Spezifikationssprache für die Geschäftsprozessmodellierung. Sie stellt grafische Visualisierungsmöglichkeiten zur Verfügung, mit denen Fach- und Informatikspezialisten Geschäftsprozesse und Arbeitsabläufe modellieren und dokumentieren können. 
 
 [![BPMN-Model](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/BPMN_Final.png)](https://raw.githubusercontent.com/Soley02/IoTBarcodeHHZ/master/Bilder/BPMN_Final.png)
 
-In dem dargestellen BPMN-Prozess wird der Einkaufsprozess visualisiert. Die einzelnen Schritte Model sind: 
+In dem dargestellten BPMN-Prozess wird der Einkaufsprozess visualisiert. Die einzelnen Schritte des Models sind: 
 
 1. Produkte werden eingescannt
-2. Das Kassensystem listet alle Produkte auf. 
-3. Im **"Checkout durch Kassensystem"** sind drei Prozesse aufgeführt, die in dem Subprozess enthalten sind. 
-   * Die Nutzerdaten werden durch den Barcode eingescannt.
-   * Anschließend werden die Nutzerdaten im System eingespielt.
-   * Im Anschluss wird der Warenkorb erstellt.
-4. Kasse importiert die Einkaufsliste von der App "Wunderlist" durch eine Anbindung auf die App.
-5. Im weiteren Schritt wird ein Abgleich zwischen der Einkaufsliste und dem Warenkorb in einem Subprozess durchgeführt. Beim Abgleich der Produkte wird geprüft, ob das Produkt vorhanden ist oder nicht.
-   * Vorhanden: Wird das Produkt von der Einkaufsliste abgehakt und es wird ein Eintrag in der Historie hinzugefügt. 
-   * Nicht vorhanden: Es wird ein Eintrag in der Historie hinzugefügt, dass der Artikel gekauft wurde, aber nicht in der Liste vermerkt ist. 
-6. Am Ende vom Subprozess **"Abgleich Warenkorb - Einkaufsliste"** wird eine Notiz in der App eingefügt.
-7. Der Einkaufsprozess ist beendet
+2. Das Kassensystem listet alle Produkte auf
+3. Im **"Checkout durch Kassensystem"** sind drei Prozesse aufgeführt, die in dem Subprozess enthalten sind:
+   * Die Nutzerdaten werden durch den Barcode eingescannt
+   * Anschließend werden die Nutzerdaten im System eingespielt
+   * Im Anschluss wird der Warenkorb erstellt
+4. Das Kassensystem importiert die digitalisierte Einkaufsliste durch eine Anbindung an die App.
+5. In einem weiteren Schritt wird ein Abgleich zwischen der Einkaufsliste und dem Warenkorb in einem Subprozess durchgeführt. Beim Abgleich der Produkte wird geprüft, ob das Produkt vorhanden ist oder nicht.
+   * Vorhanden: Dann wird das Produkt von der Einkaufsliste abgehakt und ein Eintrag in der Historie hinzugefügt. 
+   * Nicht vorhanden: Es wird ein Eintrag in der Historie hinzugefügt, dass der Artikel gekauft wurde, allerdings wird dieser nicht in der Einkaufliste vermerkt. 
+6. Am Ende des Subprozesses **"Abgleich Warenkorb - Einkaufsliste"** wird eine Erinnerung in Form eines Reminders in der App hinzugefügt.
+7. Der Einkaufsprozess wird anschließend beendet.
 
 
 ## Service Blueprint Canvas
