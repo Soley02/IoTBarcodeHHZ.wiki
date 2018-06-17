@@ -19,7 +19,7 @@ Zuständig für die Entwicklung des Proof of Concept (PoC) sind Marcel Boer und 
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_7304.JPG)
 
-Zusätzlich zur technischen Evaluation ist es die Aufgabe des Projektteams den vorliegenden Sachverhalt aus einer Makroperspektive zu beleuchten. Marcus Friedrich und Jan Niclas Weiss sind dafür zuständig, verschiedene Varianten zur Problemlösung zu definieren.
+Zusätzlich zur technischen Evaluation ist es die Aufgabe des Projektteams, den vorliegenden Sachverhalt aus einer Makroperspektive zu beleuchten. Marcus Friedrich und Jan Niclas Weiss sind dafür zuständig, verschiedene Varianten zur Problemlösung zu definieren.
 
 ### Dokumentation
 
