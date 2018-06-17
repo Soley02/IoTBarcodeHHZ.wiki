@@ -91,17 +91,67 @@ Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](htt
 
 Wunderlist ist eine von Microsoft angebotene mobile Web-Anwendung zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
 
-Routen der REST API von Wunderlist, die im Programmcode verwendet werden sind folgende:
+Folgende Routen der REST API von Wunderlist, die im Programmcode in der Datei [/smartApp/server.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/server.js) enthalten sind wurden zur Ansteuerung der Wunderlist-Applikation verwendet:
 * **GET a.wunderlist.com/api/v1/user** - Informationen über den aktuell angemeldeten Nutzer
 * **GET a.wunderlist.com/api/v1/tasks** - Informationen über die Tasks einer Liste
 * **POST a.wunderlist.com/api/v1/tasks** - Erstellung eines Tasks
-* Erstellung eines Subtasks: **POST a.wunderlist.com/api/v1/subtasks**
-* Informationen über einen Task: **GET a.wunderlist.com/api/v1/tasks/:id**
-* Bearbeitung von Task-Eigenschaften: **PATCH a.wunderlist.com/api/v1/tasks/:id**
-* Erstellung eines Reminders: **POST a.wunderlist.com/api/v1/reminders**
-* Erstellung einer Notiz: **POST a.wunderlist.com/api/v1/notes**
+* **POST a.wunderlist.com/api/v1/subtasks** - Erstellung eines Subtasks
+* **GET a.wunderlist.com/api/v1/tasks/:id** - Informationen über einen Task
+* **PATCH a.wunderlist.com/api/v1/tasks/:id** - Bearbeitung von Task-Eigenschaften
+* **POST a.wunderlist.com/api/v1/reminders** - Erstellung eines Reminders
+* **POST a.wunderlist.com/api/v1/notes** - Erstellung einer Notiz
 
-Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen.
+Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen. Ein Beispiel aus dem Programmcode zum Abhaken von Tasks in der Wunderlist-App ist folgend dargestellt.
+```
+app.post('/completeTasks/:id/:token/:taskid/:revision', function(req, res){
+        var id = req.params.id;
+        var token = req.params.token;
+        var taskid = req.params.taskid;
+        var revision = req.params.revision;
+
+        console.log(id+" "+token+" "+taskid+" "+revision);
+
+        var postData = JSON.stringify({ 
+            'revision' : parseInt(revision),
+            'completed' : true
+        }); 
+
+        console.log(postData);
+
+        var http = require("https");
+
+        var options = {
+        "method": "PATCH",
+        "hostname": "a.wunderlist.com",
+        "port": null,
+        "path": '/api/v1/tasks/'+taskid, 
+        "headers": { 
+            'X-Client-ID': id,
+            'X-Access-Token': token,
+            'Content-Type':'application/json'
+            } 
+        };
+
+        var req1 = http.request(options, function (res1) {
+        var chunks = [];
+
+        res1.on("data", function (chunk) {
+            chunks.push(chunk);
+        });
+
+        res1.on("end", function () {
+            var body = Buffer.concat(chunks);
+            console.log(body.toString());
+            res.send(body.toString());
+        });
+        });
+
+        req1.write(postData);
+
+        req1.end();
+
+});
+```
 
 ### Datensätze der Barcodes
 Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.controller.js) als Controller für zahlreiche Funktionalitäten und enthält darüber hinaus Datensätze, die als Datenbank für die Speicherung der Informationen von Waren und Nutzern dienen. Die Speicherung dieser Informationen im Programmcode ist lediglich eine Vereinfachung im Rahmen des Hackathons, da auf diese Daten bereits zur Laufzeit zugegriffen werden kann. Im konkreten handelt es sich um folgende Datensätze: 
