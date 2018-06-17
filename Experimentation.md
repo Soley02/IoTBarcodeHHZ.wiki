@@ -101,8 +101,9 @@ Folgende Routen der REST API von Wunderlist, die im Programmcode in der Datei [/
 * **POST a.wunderlist.com/api/v1/reminders** - Erstellung eines Reminders
 * **POST a.wunderlist.com/api/v1/notes** - Erstellung einer Notiz
 
-Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen. Ein Beispiel aus dem Programmcode zum Abhaken von Tasks in der Wunderlist-App ist folgend dargestellt.
-```
+Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen. Ein Beispiel aus dem Programmcode zum Abhaken von Tasks in der Wunderlist-App ist der Methode _app.post_ zu entnehmen. Unter der Angabe Authentifizierungsinformationen (_id _& _token_) kann der Task mit der Identifizierung _taskid _und der Revision _revision _abgehakt werden. Die HTTPS-Methode für das Abhaken von bestehenden Tasks in der Wunderlist-App lautet PATCH. Die Optionen des PATCH-Requests können dem Datensatz _options _und die Parameter dem Datensatz _postData_ entnommen werden.
+
+```javascript
 app.post('/completeTasks/:id/:token/:taskid/:revision', function(req, res){
         var id = req.params.id;
         var token = req.params.token;
