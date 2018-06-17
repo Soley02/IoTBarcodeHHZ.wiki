@@ -47,4 +47,4 @@ Tobias geht wöchentlich für seinen Lebensmittelbedarf etc. einkaufen. Dabei le
 ![Persona für Value Proposition Model](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/VPM_Persona.JPG)
 
 Die folgende Abbildung stellt das Value Proposition Canvas für den Customer "Tobias" und das Produkt "Smart Checkout" dar.
-[![Value Proposition Model](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/VPM.JPG)](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/VPM.JPG)
+[![Value Proposition Model](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/VPM.JPG)](https://raw.githubusercontent.com/Soley02/IoTBarcodeHHZ/master/Bilder/VPM.JPG)
