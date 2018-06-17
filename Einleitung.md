@@ -13,7 +13,7 @@ Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_7337.JPG)
 
-Zuständig für die Entwicklung des Proof of Concept (PoC) sind Marcel Boer und Mario Krämer. Sie verproben die Ideen und arbeiten an einem MVP bzw. der Realisierung eines Prototyps. Außerdem wird von ihnen das Vorgehen dokumentiert.
+Zuständig für die Entwicklung des Proof of Concept (PoC) sind Marcel Boer und Mario Krämer. Sie erproben die Ideen und arbeiten an einem MVP bzw. der Realisierung eines Prototyps. Außerdem wird von ihnen das Vorgehen dokumentiert.
 
 ### Modellierung 
 
