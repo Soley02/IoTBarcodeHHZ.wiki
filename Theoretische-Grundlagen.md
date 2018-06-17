@@ -25,7 +25,7 @@ Darüber hinaus wurden in der Vorlesung einige Charakteristika von IoT-Kommunika
 
 Die Ansätze des Living Labs zielen auf die Erforschung von komplexen und dynamischen Wechselwirkungen zwischen Bedarfen und Möglichkeiten in der Aneignung neuer Technologien in einer Realumgebung ab. Die Grundzüge, der in der Wissenschaft anerkannten Innovations- und Forschungsmethodik gehen auf das MIT Media Lab zurück. Living Labs bilden eine Infrastruktur, in der verschiedene Akteure in einem offenen Prozess experimentell entwickeln, diese Entwicklungen in realen Kontexten nutzen und evaluieren. Durch die Kombination mehrerer Methoden nähert sich das Living Lab der komplexen Realität an und bietet, im Gegensatz zu isolierten laborbasierten Methoden, die Möglichkeit, domänenübergreifende Innovationen zu ermöglichen.
 
-Living Labs werden durch vier Phasen charakterisiert, welche in der folgenden Abbildung dargestellt sind:
+Living Labs werden durch vier Phasen charakterisiert, welche in der folgenden Abbildung dargestellt sind und enthält Details zu den einzelnen Phasen:
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Living%20Labs.png)
 
@@ -38,4 +38,4 @@ Die vier Hauptcharakteristika von Hackathons sind die folgenden:
 * Teilnehmer, die in kleinen Gruppen organisiert sind und intensiv arbeiten
 * Eine kurze Zeitspanne in der das Projekt vom Konzept bis zum Prototyp umgesetzt wird
 * Ein zentraler Ort an dem sich die Teams treffen, arbeiten und Ressourcen teilen
-* Unterstützung in Form von technischer Ausrüstung, Essen und Betreuung wird von den Organisatoren und Sponsoren gestellt
+* Unterstützung durch Organisatoren und Sponsoren in Form von technischer Ausrüstung, Essen sowie Betreuung
