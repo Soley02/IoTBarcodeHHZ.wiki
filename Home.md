@@ -24,7 +24,7 @@ Willkommen auf der Wiki-Seite des IoT Hackathon Projekts mit der Bezeichnung "Sm
       * [Einscannen von QR-Codes](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#einscannen-von-qr-codes-variante-3)
    2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration)
       * [Variantenvergleich](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#variantenvergleich)
-      * [Business Process Model and Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#business-process-modelling-notation-bpmn)
+      * [Business Process Model and Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#business-process-model-and-notation-bpmn)
       * [Service Blueprint Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#service-blueprint-canvas)
       * [Value Proposition Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#value-proposition-canvas)
    3. [Experimentation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Experimentation)
