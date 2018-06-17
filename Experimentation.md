@@ -50,7 +50,7 @@ Das Frontend besteht aus Vereinfachungsgründen zum größten Teil aus HTML-, CS
 
 ### Grundgerüst der Web-Applikation
 Das Grundgerüst der entwickelten Web-Applikation basiert auf einem rudimentären MEAN-Stapel-Beispiel zum Login und Registrieren. Der Programmcode für das verwendete Beispiel ist auf folgendem [Github Repository](https://github.com/cornflourblue/mean-stack-registration-login-example) abrufbar und unterliegt der MIT Lizenz, das heißt, der Code kann kostenlos sowie ohne Einschränkung verwendet werden. 
-Für die Zwecke des Hackathons wurde das MEAN-Stapel-Beispiel entsprechend angepasst, vor allem unter dem Verzeichnis [smartApp/app/home](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home) angepasst.
+Für die Zwecke des Hackathons wurde das MEAN-Stapel-Beispiel entsprechend angepasst, vor allem unter dem Verzeichnis [/smartApp/app/home](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home) angepasst.
 Die Beispielapplikation besitzt eine Model-View-Controller-Architektur und baut auf dem MEAN-Stack auf. Das Grundgerüst bietet bereits eine grafische Benutzeroberfläche und ein funktionierendes Backend. Für die Nutzung der Applikation wird eine lokale MongoDB-Instanz benötigt, um den Login zu ermöglichen. Für den Zweck des Hackathons spielt die Login- und Register-Funktion keine funktionale Rolle.
 
 ### Grafische Benutzeroberfläche
@@ -104,7 +104,7 @@ Routen der REST API von Wunderlist, die im Programmcode verwendet werden sind fo
 Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen.
 
 ### Datensätze der Barcodes
-Im Programmcode gibt es Datensätze, die als Datenbank für die Speicherung der Waren und der Nutzer dienen. Im konkreten handelt es sich um folgende Datenfelder: 
+Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.controller.js) als Controller und enthält Datensätze, die als Datenbank für die Speicherung der Informationen von Waren und Nutzern dienen. Im konkreten handelt es sich um folgende Datensätze: 
 * Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung (optional), einen Preis und die Anzahl der Items im Warenkorb.
 
   ```javascript
