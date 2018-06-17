@@ -17,7 +17,7 @@ Der Nachrichtenaustausch im MVP basiert auf einem Push/Pull Konzept. Beim Push w
 ### Architekturmodell
 Die folgende Abbildung zeigt das Architekturmodell nach Elgar Fleisch et al., das die Aufteilung des MVP in die verschiedene Architektur-Layer darstellt. Dieses wurde verwendet, da der IoT Stack anhand dieses Architektur sehr gut abgebildet werden kann. Anhand der Abbildung wird deutlich, dass IoT mehr als eine Telemetrie Applikation ist und zusätzliche Services bietet.
 
-![Architekturmodell](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Achitekturmodell2.JPG)
+![Architekturmodell](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Achitekturmodell3.JPG)
 
 ## Technische Implementierung
 
@@ -39,7 +39,8 @@ Zwischen Kamera und Kassensystem (und den daran anknüpfenden Systemen) liegt ei
 
 ### MEAN-Stack
 
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/mean.png)
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/mean2.png)
+
 Der [MEAN](http://www.senaeh.de/definition-des-mean-stacks/)-Stack ist ein kostenloses Open-Source-Softwarebündel, um dynamische Webseiten und Webapplikationen auf der Basis der Programmiersprache JavaScript zu entwickeln. Das Softwarebündel ist eine Zusammenstellung von verschiedenen Technologien und beschleunigt beispielsweise durch die geräteübergreifende Kompatibilität die Entwicklung von Webapplikationen. Aus diesem Grund ist das Bündel für die Entwicklung zeitkritischer Applikationen im Rahmen eines Hackathons sehr geeignet. Das Akronym MEAN repräsentiert folgende Frameworks:
 * MongoDB: Dokumentenbasiertes NoSQL-Datenbanksystem
 * Express: Serverseitiges Web-Framework
