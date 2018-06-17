@@ -85,7 +85,7 @@ Für die Erstellung der Barcodes wird ein [Online-Generator](https://barcode.tec
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/quaggajs.png)
 
-Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos in MEAN-basierte Projekte integriert werden und kann direkt auf den Stream eine Webcam zugreifen. QuaggaJS eigent sich besonders durch die Robustheit gegen Rotation und Bewegungen der Barcodes. 
+Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos als JavaScript-Bibliothek in MEAN-basierte Projekte integriert werden und kann direkt auf den Stream von Webcams zugreifen. QuaggaJS eigent sich besonders durch die Robustheit gegen Rotation und Bewegungen der Barcodes. 
 
 ### Wunderlist API
 
