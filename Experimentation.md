@@ -22,7 +22,7 @@ Die folgende Abbildung zeigt das Architekturmodell nach Elgar Fleisch et al., da
 ## Technische Implementierung
 
 ### Verwendete Hardware
-* Controller: [Raspberry PI 3](https://www.amazon.de/Raspberry-Pi-Official-Desktop-Starter/dp/B01CI58722/ref=sr_1_8?s=computers&ie=UTF8&qid=1528985737) mit Ubuntu 16.04
+* Controller: [Raspberry Pi 3](https://www.amazon.de/Raspberry-Pi-Official-Desktop-Starter/dp/B01CI58722/ref=sr_1_8?s=computers&ie=UTF8&qid=1528985737) mit Ubuntu 16.04
 * Sensor: USB-Webcam [Logitech C525](https://www.logitech.com/de-de/product/hd-webcam-c525)
 * Eingabegeräte: USB-Tastatur und USB-Maus
 * Monitor mit HDMI-Anschluss
@@ -135,12 +135,12 @@ Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen w
 ## Installationsbeschreibung
 
 ### Aufbau und Installation des Raspberry Pi 3
-Für den Prototypen wurde ein [Raspberry PI 3](https://www.amazon.de/Raspberry-Pi-Official-Desktop-Starter/dp/B01CI58722/ref=sr_1_8?s=computers&ie=UTF8&qid=1528985737) gewählt, da dieser als vollständiger PC verwendet und direkt darauf entwickelt und getestet werden kann. Außerdem sind die entsprechenden Anschlüsse (USB, HDMI, Ethernet) vorhanden, um die erforderliche Peripherie anzuschließen.
+Für den Prototypen wurde ein [Raspberry Pi 3](https://www.amazon.de/Raspberry-Pi-Official-Desktop-Starter/dp/B01CI58722/ref=sr_1_8?s=computers&ie=UTF8&qid=1528985737) gewählt, da dieser als vollständiger PC verwendet und direkt darauf entwickelt und getestet werden kann. Außerdem sind die entsprechenden Anschlüsse (USB, HDMI, Ethernet) vorhanden, um die erforderliche Peripherie anzuschließen.
 
 Der Raspberry Pi wurde gemäß der in der Verpackung beiliegenden Anleitung zusammengebaut und eine USB-Maus und USB-Tastatur angeschlossen. Per HDMI-Kabel wurde ein Bildschirm angeschlossen und ein LAN-Kabel eingesteckt.
 
 Im nächsten Schritt wurde eine microSD-Karte mit Hilfe eines Laptops vorbereitet. Diese wurde zuerst mit der Anwendung "SD Formatter 5.0 for SD/SDHC/SDXC Tool" formatiert, damit sie [beschreibbar wird](http://www.technik-tipps-und-tricks.de/raspberry-pi/raspberry-pi-betriebssystem-installation/raspberry-pi-sd-karte-formatieren/#windows). Gemäß einer weiteren [Anleitung](https://praxistipps.chip.de/raspberry-pi-ubuntu-installieren-so-gehts_46394) wurde das Betriebssystem-Image (Ubuntu 16.04) heruntergeladen und auf die microSD-Karte überspielt.
-Daraufhin wurde die microSD-Karte in den Raspberry PI gesteckt, der Micro-USB-Netzadapter angeschlossen und der Raspberry Pi startete. Die damit angestoßene Ubuntu-Installation wurde von Ubuntu selbst geführt und die Sprache, das Tastaturlayout etc. eingestellt und ein Benutzerkonto (Benutzername: iot, Passwort: Tobias1415) angelegt.
+Daraufhin wurde die microSD-Karte in den Raspberry Pi gesteckt, der Micro-USB-Netzadapter angeschlossen und der Raspberry Pi startete. Die damit angestoßene Ubuntu-Installation wurde von Ubuntu selbst geführt und die Sprache, das Tastaturlayout etc. eingestellt und ein Benutzerkonto (Benutzername: iot, Passwort: Tobias1415) angelegt.
 
 ![Aufbau Raspberry Pi 3](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_5053.JPG)
 
@@ -158,3 +158,22 @@ Im Rahmen des Hackathons wurden auch andere Browser getestet (beispielsweise Fir
 Nun wurde eine USB-Webcam (Logitech C525) angeschlossen, die direkt funktionsfähig war. Dies wurde mit einer [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera wurde ausgewählt, da sie ohne zusätzliche Stromversorgung auskommt und Full HD als Auflösung bietet. Zur Konfigurierung der Webcam wurde die Kontrollapplikation [Gtk-v4l](http://www.techytalk.info/webcam-settings-control-ubuntu-linux/) verwendet, um die Auflösung und Bildwechselfrequenz auf die Rechenleistung des Raspi Pis anzupassen.
 
 ![Aufbau USB-Webcam](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Kamera.JPG)
+
+### Ausführung der Web-Applikation
+Die Ausführung der entwickelten Kassen-Applikation besteht aus zwei einzelnen Schritten. Der erste Schritt ist das Starten eines lokalen MongoDB-Servers auf dem Standard-Port 27017. Zum Starten muss der folgende Befehl über die Kommandozeile ausgeführt werden.
+
+```
+sudo service mongod start
+```
+
+Der zweite Schritt umfasst die Ausführung des lokalen Node.js-Webservers zur Bereitstellung des Front- und Backends der Web-Applikation. Zum Starten des Webservers dient das folgende Kommando, dass über die Kommandozeile im Pfad [/smartApp](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp) ausgeführt wird.
+
+```
+node server.js
+```
+
+Sind die beiden Schritte erfolgreich, kann unter Angabe folgender URL die grafische Benutzerschnittstelle in einem Browser geöffnet werden. 
+
+```
+http://localhost:3000/
+```
