@@ -77,9 +77,11 @@ Die grafische Benutzeroberfläche besteht aus folgenden Seiten:
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
 
 ### Barcodes 
-Barcode sind maschinenlesbare Codes in Form von Zahlen oder der Struktur von Linien, die für die Identifizierung von Produkten verwendet werden. Barcode-Systeme unterstützen die Nachverfolgung von Produkten und können somit zu einer Steigerung der Produktivität und Effizienz beitragen. Supermärkte nutzen Barcode-Scanner, um die Erkennung der Produkte zu beschleunigen. 
-Es gibt unterschiedliche Arten von Barcodes, die für verschiedene Anwendungsfelder entwickelt wurden. Der Strichcode ist in der ISO Norm ISO/IEC 15420 festgelegt. Für den Handel ist unter anderem der Type EAN-8 üblich, der auch für das MVP im Rahmen des Hackathons benutzt wird. EAN-8 besitzt bei einem Zeichenvorrat 0-9 insgesamt acht Stellen, wobei die letzte Stelle eine Prüfziffer darstellt.
-Für die Erstellung der Barcodes wird ein [Online-Generator](https://barcode.tec-it.com) verwendet, bei dem unter der Angabe des Barcodetyps und der Daten als numerische Werte ein eindeutiger Barcode generiert wird, der als Download gespeichert werden kann. 
+Barcode sind maschinenlesbare Codes in Form von Zahlen oder der Struktur von Linien, die für die Identifizierung von Produkten verwendet werden. Barcode-Systeme unterstützen die Nachverfolgung von Produkten und können somit zu einer Steigerung der Produktivität und Effizienz beitragen. Supermärkte nutzen Barcode-Scanner, um die Erkennung der Produkte zu beschleunigen.
+
+Es gibt unterschiedliche Arten von Barcodes, die für verschiedene Anwendungsfelder entwickelt wurden. Der Barcode ist in der ISO Norm ISO/IEC 15420 festgelegt. Für den Handel ist unter anderem der Type EAN-8 üblich, der auch für das MVP im Rahmen des Hackathons benutzt wird. EAN-8 besitzt bei einem Zeichenvorrat 0-9 insgesamt acht Stellen, wobei die letzte Stelle eine Prüfziffer darstellt.
+
+Für die Erstellung der Barcodes wird ein [Online-Generator](https://barcode.tec-it.com) verwendet, bei dem unter der Angabe des Barcodetyps und numerische Werte ein eindeutiger Barcode generiert wird, der als Download heruntergeladen werden kann. 
 
 ### Barcode-Scanner-Software
 
@@ -87,7 +89,7 @@ Für die Erstellung der Barcodes wird ein [Online-Generator](https://barcode.tec
 
 Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos als JavaScript-Bibliothek in MEAN-basierte Projekte integriert werden und befindet sich im Programmcode unter dem Pfad [/smartApp/home/quaggaJS](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home/quaggaJS).
 
-QuaggaJS kann direkt auf den Stream von Webcams zugreifen und eignet sich besonders durch die Robustheit gegen Rotation und Bewegungen zur Verarbeitung von Barcodes. Die Einbindung der Funktionalitäten von QuaggaJS in den Programmcode erfolgte durch die Integration von [quagga.min.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/quaggaJS/dist/quagga.min.js) als Skript in die Datei [/smartApp/app/home/index.html](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.html):
+QuaggaJS kann direkt auf den Stream von Webcams zugreifen und eignet sich besonders durch die Robustheit gegen Rotation und Bewegungen zur Verarbeitung von Barcodes. Die Einbindung der Funktionalitäten von QuaggaJS in den Programmcode erfolgte durch die Integration von [quagga.min.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/quaggaJS/dist/quagga.min.js) als Skript in der Datei [/smartApp/app/home/index.html](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.html):
 
 ```
 <script src="./home/quaggaJS/dist/quagga.min.js"></script>
@@ -95,9 +97,9 @@ QuaggaJS kann direkt auf den Stream von Webcams zugreifen und eignet sich besond
 
 ### Wunderlist API
 
-Wunderlist ist eine von Microsoft angebotene mobile Web-Anwendung zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
+Wunderlist ist eine von Microsoft angebotene mobile Web-Anwendung zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST-API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
 
-Folgende Routen der REST API von Wunderlist, die im Programmcode in der Datei [/smartApp/server.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/server.js) enthalten sind wurden zur Ansteuerung der Wunderlist-Applikation verwendet:
+Folgende Routen der REST-API von Wunderlist, die im Programmcode in der Datei [/smartApp/server.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/server.js) enthalten sind, wurden zur Ansteuerung der Wunderlist-Applikation verwendet:
 * GET a.wunderlist.com/api/v1/user - Informationen über den aktuell angemeldeten Nutzer
 * GET a.wunderlist.com/api/v1/tasks - Informationen über die Tasks einer Liste
 * POST a.wunderlist.com/api/v1/tasks - Erstellung eines Tasks
@@ -107,7 +109,7 @@ Folgende Routen der REST API von Wunderlist, die im Programmcode in der Datei [/
 * POST a.wunderlist.com/api/v1/reminders - Erstellung eines Reminders
 * POST a.wunderlist.com/api/v1/notes - Erstellung einer Notiz
 
-Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen. Ein Beispiel aus dem Programmcode zum Abhaken von Tasks in der Wunderlist-App ist der Methode _app.post_ zu entnehmen. Unter der Angabe Authentifizierungsinformationen (_id_ & _token_) kann der Task mit der Identifizierung _taskid_ und der Revision _revision_ abgehakt werden. Die HTTPS-Methode für das Abhaken von bestehenden Tasks in der Wunderlist-App lautet PATCH. Die Optionen des HTTPS-Requests können dem Datensatz _options_ und die Parameter dem Datensatz _postData_ entnommen werden.
+Genaue Beschreibungen der erforderlichen Parameter, Header und HTTPS-Methoden sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen. Ein Beispiel aus dem Programmcode zum Abhaken von Tasks in der Wunderlist-App ist der folgenden Methode _app.post_ zu entnehmen. Unter der Angabe Authentifizierungsinformationen (_id_ & _token_) kann der Task mit der Identifizierung _taskid_ sowie der Revision _revision_ abgehakt werden. Die HTTPS-Methode für das Abhaken von bestehenden Tasks in der Wunderlist-App lautet PATCH. Die Optionen des HTTPS-Requests können dem Datensatz _options_ und die Parameter dem Datensatz _postData_ entnommen werden.
 
 ```javascript
 app.post('/completeTasks/:id/:token/:taskid/:revision', function(req, res){
@@ -161,8 +163,9 @@ app.post('/completeTasks/:id/:token/:taskid/:revision', function(req, res){
 ```
 
 ### Datensätze der Barcodes
-Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.controller.js) als Controller für zahlreiche Funktionalitäten und enthält darüber hinaus Datensätze, die als Datenbank für die Speicherung der Informationen von Waren und Nutzern dienen. Die Speicherung dieser Informationen im Programmcode ist lediglich eine Vereinfachung im Rahmen des Hackathons, da auf diese Daten bereits zur Laufzeit zugegriffen werden kann. Im konkreten handelt es sich um folgende Datensätze: 
-* Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung (optional), einen Preis und die Anzahl der Items im Warenkorb.
+Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.controller.js) als Controller für zahlreiche Funktionalitäten und enthält darüber hinaus die Datensätze, die als Datenbank für die Speicherung der Informationen von Waren und Nutzern dienen. Die Speicherung dieser Informationen im Programmcode ist lediglich eine Vereinfachung im Rahmen des Hackathons, da auf diese Daten bereits zur Laufzeit zugegriffen werden kann. Programmatisch werden die erkannten Identifier aus den Barcodes verwendet, um die Datensätze zu identifizieren. Im konkreten handelt es sich um folgende Datensätze:
+
+* Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung, einen Preis und die Anzahl der Items im aktuellen Warenkorb.
 
   ```javascript
   // [ Barcode-ID, Item, Description, Price, Number]
@@ -177,7 +180,6 @@ Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](http
   ];
   ```
 * Users: Diese Datensätze enthalten die Authentifizierungsdaten der Einkauflisten-Nutzer, die für die Schnittstelle einer smarten Einkauflisten-App genutzt werden.
-Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Datensätze zu identifizieren.
 
   ```javascript
   //[Barcode, Client-ID, Wunderlist-Token, Wunderlist-List-ID, isCurrentUser, Wunderlist-History-List-ID]
@@ -187,17 +189,17 @@ Programmatisch werden die erkannten Daten aus den Barcodes verwendet, um die Dat
   ];
   ```
 ### Visualisierter MVP Prozess
-Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration der MVP eine wesentliche Rolle gespielt haben.
+Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration des MVPs angehandelt wurden.
 
 ## Installationsbeschreibung
 
 ### Aufbau und Installation des Raspberry Pi 3
 Für den Prototypen wurde ein [Raspberry Pi 3](https://www.amazon.de/Raspberry-Pi-Official-Desktop-Starter/dp/B01CI58722/ref=sr_1_8?s=computers&ie=UTF8&qid=1528985737) gewählt, da dieser als vollständiger PC verwendet und direkt darauf entwickelt und getestet werden kann. Außerdem sind die entsprechenden Anschlüsse (USB, HDMI, Ethernet) vorhanden, um die erforderliche Peripherie anzuschließen.
 
-Der Raspberry Pi wurde gemäß der in der Verpackung beiliegenden Anleitung zusammengebaut und eine USB-Maus und USB-Tastatur angeschlossen. Per HDMI-Kabel wurde ein Bildschirm angeschlossen und ein LAN-Kabel eingesteckt.
+Der Raspberry Pi wurde gemäß der, in der Verpackung beiliegenden Anleitung zusammengebaut und eine USB-Maus und USB-Tastatur angeschlossen. Per HDMI-Kabel wurde ein Bildschirm angeschlossen und ein LAN-Kabel eingesteckt.
 
-Im nächsten Schritt wurde eine microSD-Karte mit Hilfe eines Laptops vorbereitet. Diese wurde zuerst mit der Anwendung "SD Formatter 5.0 for SD/SDHC/SDXC Tool" formatiert, damit sie [beschreibbar wird](http://www.technik-tipps-und-tricks.de/raspberry-pi/raspberry-pi-betriebssystem-installation/raspberry-pi-sd-karte-formatieren/#windows). Gemäß einer weiteren [Anleitung](https://praxistipps.chip.de/raspberry-pi-ubuntu-installieren-so-gehts_46394) wurde das Betriebssystem-Image (Ubuntu 16.04) heruntergeladen und auf die microSD-Karte überspielt.
-Daraufhin wurde die microSD-Karte in den Raspberry Pi gesteckt, der Micro-USB-Netzadapter angeschlossen und der Raspberry Pi startete. Die damit angestoßene Ubuntu-Installation wurde von Ubuntu selbst geführt und die Sprache, das Tastaturlayout etc. eingestellt und ein Benutzerkonto (Benutzername: iot, Passwort: Tobias1415) angelegt.
+Im nächsten Schritt wurde eine microSD-Karte mit Hilfe eines Laptops vorbereitet. Diese wurde zuerst mit der Anwendung "SD Formatter 5.0 for SD/SDHC/SDXC Tool" formatiert, damit sie [beschreibbar wird](http://www.technik-tipps-und-tricks.de/raspberry-pi/raspberry-pi-betriebssystem-installation/raspberry-pi-sd-karte-formatieren/#windows). Gemäß einer weiteren [Anleitung](https://praxistipps.chip.de/raspberry-pi-ubuntu-installieren-so-gehts_46394) wurde das Betriebssystem-Image (Ubuntu 16.04) heruntergeladen und auf die microSD-Karte überspielt, da dieses besonders für die Webcam und die beabsichtigte Anwendungssoftware geeignet ist.
+Daraufhin wurde die microSD-Karte in den Raspberry Pi gesteckt, der Micro-USB-Netzadapter angeschlossen und der Raspberry Pi startete. Die damit angestoßene Ubuntu-Installation wurde von Ubuntu selbst ausgeführt, bevor manuell die Sprache, das Tastaturlayout etc. eingestellt und ein Benutzerkonto (Benutzername: iot, Passwort: Tobias1415) angelegt wurde.
 
 ![Aufbau Raspberry Pi 3](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_5053.JPG)
 
