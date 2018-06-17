@@ -47,15 +47,14 @@ Der [MEAN](http://www.senaeh.de/definition-des-mean-stacks/)-Stack ist ein koste
 * Express: Serverseitiges Web-Framework
 * AngularJS: Clientseitiges Web-Framework
 * Node.js: Serverlaufzeitumgebung
-Das Frontend besteht aus Vereinfachungsgründen zum größten Teil aus HTML-, CSS-, and Javascript-Komponenten, da eine Einarbeitung in AngularJS als clientseitiges Web-Framework bisher noch nicht erfolgte.
+
+Das Frontend besteht aus Vereinfachungsgründen zum größten Teil aus HTML-, CSS-, and Javascript-Komponenten, da eine Einarbeitung in AngularJS, als clientseitiges Web-Framework, bisher noch nicht erfolgte.
 
 ### Grundgerüst der Web-Applikation
-Das Grundgerüst der entwickelten Web-Applikation basiert auf einem rudimentären MEAN-Stapel-Beispiel zum Login und Registrieren. Der Programmcode für das verwendete Beispiel ist auf folgendem [Github Repository](https://github.com/cornflourblue/mean-stack-registration-login-example) abrufbar und unterliegt der MIT Lizenz, das heißt, der Code kann kostenlos sowie ohne Einschränkung verwendet werden. 
-Für die Zwecke des Hackathons wurde das MEAN-Stapel-Beispiel entsprechend angepasst, vor allem unter dem Verzeichnis [/smartApp/app/home](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home) angepasst.
-Die Beispielapplikation besitzt eine Model-View-Controller-Architektur und baut auf dem MEAN-Stack auf. Das Grundgerüst bietet bereits eine grafische Benutzeroberfläche und ein funktionierendes Backend. Für die Nutzung der Applikation wird eine lokale MongoDB-Instanz benötigt, um den Login zu ermöglichen. Für den Zweck des Hackathons spielt die Login- und Register-Funktion keine funktionale Rolle.
+Das Grundgerüst der entwickelten Web-Applikation basiert auf einem rudimentären MEAN-Beispiel zum Login und Registrieren. Der Programmcode für das verwendete Beispiel ist auf folgendem [Github Repository](https://github.com/cornflourblue/mean-stack-registration-login-example) abrufbar und unterliegt der MIT Lizenz, das heißt, der Code kann kostenlos sowie ohne Einschränkung weiterverwendet werden. Für die Zwecke des Hackathons wurde das Frontend des MEAN-Beispiels entsprechend angepasst, vor allem unter dem Verzeichnis [/smartApp/app/home](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home) angepasst. Die Beispielapplikation besitzt eine Model-View-Controller-Architektur und baut direkt auf dem MEAN-Stack auf. Das Beispiel dient als Grundgerüst und bietet bereits eine grafische Benutzeroberfläche sowie ein funktionierendes Backend. Für die Nutzung der Applikation wird eine lokale MongoDB-Instanz benötigt, um den Login zu ermöglichen. Für den Zweck des Hackathons spielt die Login- und Register-Funktion keine funktionale Rolle, ist allerdings dennoch Bestandteil der Applikation.
 
 ### Grafische Benutzeroberfläche
-Die grafische Benutzeroberfläche besitzt folgende vier Seiten: 
+Die grafische Benutzeroberfläche besteht aus folgenden Seiten: 
 * Login: Dient zum Einloggen eines bestehenden Benutzers in die Web-Applikation durch die Angabe eines Usernamen und Passwords.
 
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
