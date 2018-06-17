@@ -1,13 +1,13 @@
 Wie bereits beschrieben, bietet die Methode des Living Lab einige Vorteile, weshalb sie für diesen Hackathon angewandt wird. Die in der Durchführung aufgeführten Gliederungen, stammen aus den [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#living-lab) Prozessen. In diesem Kapitel werden die einzelnen Prozesse aufgeführt und umgesetzt. Dieses Kapitel beinhaltet: 
 
-3. [Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
+[Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
    1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)
       * [Manuelles Abhaken](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#manuelles-abhaken)
-      * [Übertragung durch das Kassensystem](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#%C3%9Cbertragung-durch-das-kassensystem)
-      * [Einscannen von QR-Codes](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#einscannen-von-qr-codes)
+      * [Übertragung durch das Kassensystem](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#%C3%9Cbertragung-durch-das-kassensystem-variante-2)
+      * [Einscannen von QR-Codes](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#einscannen-von-qr-codes-variante-3)
    2. [Exploration](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration)
-      * [Variantenvergleich](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration/variantenvergleich)
-      * [Business Process Model and Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#business-process-modelling-notation-bpmn)
+      * [Variantenvergleich](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#variantenvergleich)
+      * [Business Process Model and Notation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#business-process-model-and-notation-bpmn)
       * [Service Blueprint Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#service-blueprint-canvas)
       * [Value Proposition Canvas](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Exploration#value-proposition-canvas)
    3. [Experimentation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Experimentation)
