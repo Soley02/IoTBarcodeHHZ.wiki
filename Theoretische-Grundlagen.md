@@ -1,6 +1,6 @@
 ## Internet of Things
 
-Das Internet of Things (IoT), oder zu deutsch Internet der Dinge, ist ein sehr weiter Begriff, für den es viele verschiedene Definitionen gibt. Im Allgemeinen kann gesagt werden, dass das IoT mehr ist als Geräte mit einem Internetanschluss. Es thematisiert vielmehr den Nutzen, den diese Vernetzung mit sich bringt. Die Geräte oder "Dinge" kommunizieren miteinander und bieten (sich gegenseitig) Services an. Auch den Daten, welche über ein IoT kommuniziert werden wird eine große Bedeutung zugesprochen, da sie die reale Welt abbilden.
+Das Internet of Things (IoT), oder zu deutsch Internet der Dinge, ist ein sehr weiter Begriff, für den es viele verschiedene Definitionen gibt. Im Allgemeinen kann gesagt werden, dass das IoT mehr ist als Geräte mit einem Internetanschluss. Es thematisiert vielmehr den Nutzen, den diese Vernetzung mit sich bringt. Die Geräte oder "Dinge" kommunizieren miteinander und bieten (sich gegenseitig) Services an. Auch den Daten, welche über ein IoT kommuniziert werden, wird eine große Bedeutung zugesprochen, da sie die reale Welt abbilden.
 
 Um den Aufbau eines solchen Systems zu unterstützen gibt es einige Entwurfsprinzipien, welche in der Vorlesung besprochen wurden. Da diese in dem vorliegenden Projekt einbezogen werden, werden sie im folgenden kurz dargestellt.
 
