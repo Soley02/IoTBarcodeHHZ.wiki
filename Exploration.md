@@ -26,7 +26,7 @@ In dem dargestellten BPMN-Prozess wird der Einkaufsprozess visualisiert. Die ein
    * Die Nutzerdaten werden durch den Barcode eingescannt
    * Anschließend werden die Nutzerdaten im System eingespielt
    * Im Anschluss wird der Warenkorb erstellt
-4. Das Kassensystem importiert die digitalisierte Einkaufsliste durch eine Anbindung an die App.
+4. Das Kassensystem importiert die digitalisierte Einkaufsliste durch eine Anbindung an die App zum Beispiel Wunderlist.
 5. In einem weiteren Schritt wird ein Abgleich zwischen der Einkaufsliste und dem Warenkorb in einem Subprozess durchgeführt. Beim Abgleich der Produkte wird geprüft, ob das Produkt vorhanden ist oder nicht.
    * Vorhanden: Dann wird das Produkt von der Einkaufsliste abgehakt und ein Eintrag in der Historie hinzugefügt. 
    * Nicht vorhanden: Es wird ein Eintrag in der Historie hinzugefügt, dass der Artikel gekauft wurde, allerdings wird dieser nicht in der Einkaufliste vermerkt. 
