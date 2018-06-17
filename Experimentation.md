@@ -104,7 +104,7 @@ Routen der REST API von Wunderlist, die im Programmcode verwendet werden sind fo
 Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen.
 
 ### Datensätze der Barcodes
-Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.controller.js) als Controller und enthält Datensätze, die als Datenbank für die Speicherung der Informationen von Waren und Nutzern dienen. Im konkreten handelt es sich um folgende Datensätze: 
+Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.controller.js) als Controller für zahlreiche Funktionalitäten und enthält darüber hinaus Datensätze, die als Datenbank für die Speicherung der Informationen von Waren und Nutzern dienen. Im konkreten handelt es sich um folgende Datensätze: 
 * Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung (optional), einen Preis und die Anzahl der Items im Warenkorb.
 
   ```javascript
