@@ -92,9 +92,9 @@ Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](htt
 Wunderlist ist eine von Microsoft angebotene mobile Web-Anwendung zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
 
 Routen der REST API von Wunderlist, die im Programmcode verwendet werden sind folgende:
-* Informationen über den aktuell angemeldeten Nutzer: **GET a.wunderlist.com/api/v1/user**
-* Informationen über die Tasks einer Liste: **GET a.wunderlist.com/api/v1/tasks**
-* Erstellung eines Tasks: **POST a.wunderlist.com/api/v1/tasks**
+* **GET a.wunderlist.com/api/v1/user** - Informationen über den aktuell angemeldeten Nutzer
+* **GET a.wunderlist.com/api/v1/tasks** - Informationen über die Tasks einer Liste
+* **POST a.wunderlist.com/api/v1/tasks** - Erstellung eines Tasks
 * Erstellung eines Subtasks: **POST a.wunderlist.com/api/v1/subtasks**
 * Informationen über einen Task: **GET a.wunderlist.com/api/v1/tasks/:id**
 * Bearbeitung von Task-Eigenschaften: **PATCH a.wunderlist.com/api/v1/tasks/:id**
