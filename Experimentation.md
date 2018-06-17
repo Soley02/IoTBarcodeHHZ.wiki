@@ -213,19 +213,19 @@ Nun wurde eine USB-Webcam (Logitech C525) angeschlossen, die direkt funktionsfä
 ![Aufbau USB-Webcam](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Kamera.JPG)
 
 ### Installation eines Browsers
-Für die Ausführung der Web-Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da sich dieser Browser am besten für den Raspberry eignet.
+Für die Ausführung der web-basierten Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da sich dieser Browser am besten für den Raspberry eignet.
 Im Rahmen des Hackathons wurden auch andere Browser getestet (beispielsweise Firefox-ESR, Midori, LuaKit), die sich jedoch aufgrund von Problemen bei der Webcam-Integration oder der Performanz nicht geeignet haben.
 
 ![Kassensystem_Browser](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_1326_1.JPG)
 
 ### Ausführung der Web-Applikation
-Die Ausführung der entwickelten Kassen-Applikation besteht aus zwei einzelnen Schritten. Der erste Schritt ist das Starten eines lokalen MongoDB-Servers auf dem Standard-Port 27017, der zur Speicherung der Nutzerdaten dient. Zum Starten muss der folgende Befehl über die Kommandozeile ausgeführt werden.
+Die Ausführung der entwickelten Kassenanwendung besteht aus zwei Einzelschritten. Der erste Schritt ist das Starten eines lokalen MongoDB-Servers auf dem Standard-Port 27017, der zur Speicherung der Nutzerdaten dient. Zum Starten muss der folgende Befehl über die Kommandozeile ausgeführt werden.
 
 ```
 sudo service mongod start
 ```
 
-Der zweite Schritt umfasst die Ausführung des lokalen Node.js-Webservers zur Bereitstellung des Front- und Backends der Web-Applikation. Zum Starten des Webservers dient das folgende Kommando, dass über die Kommandozeile im Pfad [/smartApp](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp) ausgeführt wird.
+Der zweite Schritt umfasst die Ausführung des lokalen Node.js-Webservers zur Bereitstellung des Front- und Backends der Web-Applikation. Zum Starten des Webservers dient das folgende Kommando, das über die Kommandozeile im Pfad [/smartApp](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp) ausgeführt wird.
 
 ```
 node server.js
