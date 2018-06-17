@@ -98,14 +98,14 @@ QuaggaJS kann direkt auf den Stream von Webcams zugreifen und eignet sich besond
 Wunderlist ist eine von Microsoft angebotene mobile Web-Anwendung zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
 
 Folgende Routen der REST API von Wunderlist, die im Programmcode in der Datei [/smartApp/server.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/server.js) enthalten sind wurden zur Ansteuerung der Wunderlist-Applikation verwendet:
-* **GET a.wunderlist.com/api/v1/user** - Informationen über den aktuell angemeldeten Nutzer
-* **GET a.wunderlist.com/api/v1/tasks** - Informationen über die Tasks einer Liste
-* **POST a.wunderlist.com/api/v1/tasks** - Erstellung eines Tasks
-* **POST a.wunderlist.com/api/v1/subtasks** - Erstellung eines Subtasks
-* **GET a.wunderlist.com/api/v1/tasks/:id** - Informationen über einen Task
-* **PATCH a.wunderlist.com/api/v1/tasks/:id** - Bearbeitung von Task-Eigenschaften
-* **POST a.wunderlist.com/api/v1/reminders** - Erstellung eines Reminders
-* **POST a.wunderlist.com/api/v1/notes** - Erstellung einer Notiz
+* GET a.wunderlist.com/api/v1/user - Informationen über den aktuell angemeldeten Nutzer
+* GET a.wunderlist.com/api/v1/tasks - Informationen über die Tasks einer Liste
+* POST a.wunderlist.com/api/v1/tasks - Erstellung eines Tasks
+* POST a.wunderlist.com/api/v1/subtasks - Erstellung eines Subtasks
+* GET a.wunderlist.com/api/v1/tasks/:id - Informationen über einen Task
+* PATCH a.wunderlist.com/api/v1/tasks/:id - Bearbeitung von Task-Eigenschaften
+* POST a.wunderlist.com/api/v1/reminders - Erstellung eines Reminders
+* POST a.wunderlist.com/api/v1/notes - Erstellung einer Notiz
 
 Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen. Ein Beispiel aus dem Programmcode zum Abhaken von Tasks in der Wunderlist-App ist der Methode _app.post_ zu entnehmen. Unter der Angabe Authentifizierungsinformationen (_id_ & _token_) kann der Task mit der Identifizierung _taskid_ und der Revision _revision_ abgehakt werden. Die HTTPS-Methode für das Abhaken von bestehenden Tasks in der Wunderlist-App lautet PATCH. Die Optionen des HTTPS-Requests können dem Datensatz _options_ und die Parameter dem Datensatz _postData_ entnommen werden.
 
