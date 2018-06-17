@@ -1,6 +1,5 @@
 Wie bereits beschrieben, bietet die Methode des Living Lab einige Vorteile, weshalb sie für diesen Hackathon angewandt wird. Die in der Durchführung aufgeführten Gliederungen, stammen aus den [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#living-lab) Prozessen. In diesem Kapitel werden die einzelnen Prozesse aufgeführt und umgesetzt. Dieses Kapitel beinhaltet: 
 
-[Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
    1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)
       * [Manuelles Abhaken](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#manuelles-abhaken)
       * [Übertragung durch das Kassensystem](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation#%C3%9Cbertragung-durch-das-kassensystem-variante-2)
