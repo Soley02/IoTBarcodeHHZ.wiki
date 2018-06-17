@@ -85,7 +85,9 @@ Für die Erstellung der Barcodes wird ein [Online-Generator](https://barcode.tec
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/quaggajs.png)
 
-Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos als JavaScript-Bibliothek in MEAN-basierte Projekte integriert werden und kann direkt auf den Stream von Webcams zugreifen. QuaggaJS eigent sich besonders durch die Robustheit gegen Rotation und Bewegungen der Barcodes. 
+Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos als JavaScript-Bibliothek in MEAN-basierte Projekte integriert werden und befindet sich im Programmcode unter dem Pfad [/smartApp/home/quaggaJS](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home/quaggaJS). QuaggaJS kann direkt auf den Stream von Webcams zugreifen und eignet sich besonders durch die Robustheit gegen Rotation und Bewegungen zur Verarbeitung von Barcodes. Die Einbindung in den Programmcode erfolgt durch die Integration von [quagga.min.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/quaggaJS/dist/quagga.min.js) als Skript in der Datei [/smartApp/app/home/index.html](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.html).
+
+`<script src="./home/quaggaJS/dist/quagga.min.js"></script>`
 
 ### Wunderlist API
 
@@ -101,7 +103,7 @@ Folgende Routen der REST API von Wunderlist, die im Programmcode in der Datei [/
 * **POST a.wunderlist.com/api/v1/reminders** - Erstellung eines Reminders
 * **POST a.wunderlist.com/api/v1/notes** - Erstellung einer Notiz
 
-Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen. Ein Beispiel aus dem Programmcode zum Abhaken von Tasks in der Wunderlist-App ist der Methode _app.post_ zu entnehmen. Unter der Angabe Authentifizierungsinformationen (_id_ & _token_) kann der Task mit der Identifizierung _taskid_ und der Revision _revision_ abgehakt werden. Die HTTPS-Methode für das Abhaken von bestehenden Tasks in der Wunderlist-App lautet PATCH. Die Optionen des PATCH-Requests können dem Datensatz _options_ und die Parameter dem Datensatz _postData_ entnommen werden.
+Genaue Beschreibungen der erforderlichen Parameter, Header und Antworten sind der [Entwicklerdokumentation](https://developer.wunderlist.com/documentation) von Wunderlist zu entnehmen. Ein Beispiel aus dem Programmcode zum Abhaken von Tasks in der Wunderlist-App ist der Methode _app.post_ zu entnehmen. Unter der Angabe Authentifizierungsinformationen (_id_ & _token_) kann der Task mit der Identifizierung _taskid_ und der Revision _revision_ abgehakt werden. Die HTTPS-Methode für das Abhaken von bestehenden Tasks in der Wunderlist-App lautet PATCH. Die Optionen des HTTPS-Requests können dem Datensatz _options_ und die Parameter dem Datensatz _postData_ entnommen werden.
 
 ```javascript
 app.post('/completeTasks/:id/:token/:taskid/:revision', function(req, res){
