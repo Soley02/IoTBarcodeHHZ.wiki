@@ -11,7 +11,7 @@ Bei einem IoT arbeitet die Technologie im Hintergrund, also ohne eine separate B
 Die Unsichtbarkeit der Technologie führt dazu, dass viele Aktionen in einem IoT automatisiert ausgelöst werden. Jedoch muss der Wunsch des Nutzers immer Vorrang haben. Eine manuelle Eingabe muss vom System erkannt und priorisiert werden. 
 
 ### Rückkopplung
-In Verbindung mit all dieser Automatisierung muss das System immer nachvollziehbar bleiben. Insbesondere in komplexen Systemen kann es schwer sein vorherzusehen, wie verschiedene Komponenten aufeinander wirken, wenn dieses Prinzip nicht erfüllt wird. Dies kann im schlechtesten Fall zu einem Sicherheitsrisiko werden.
+In Verbindung mit all dieser Automatisierung muss das System immer nachvollziehbar bleiben. Insbesondere in komplexen Systemen kann es schwer sein vorherzusehen, wie verschiedene Komponenten aufeinander wirken, wenn dieses Prinzip nicht erfüllt wird. Dies kann unter Umständen zu einem Sicherheitsrisiko für den Benutzer führen.
 
 ### Charakteristika 
 
