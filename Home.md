@@ -2,7 +2,7 @@
 
 # Smart-Checkout
 
-Willkommen auf unserer Wiki Seite des IoT "Smart Checkout" Hackathons. Auf dieser Wiki-Seite wird das "Smart Checkout" System, das Projektteam und das Vorgehen beschrieben.
+Willkommen auf der Wiki-Seite des IoT Hackathon Projekts mit der Bezeichnung "Smart Checkout". Auf diesen Wiki-Seiten werden das Projektteam, das methodische Vorgehen, die entwickelten Konzepte sowie Modelle und das implementierte "Smart Checkout" System beschrieben.
 
 ## Inhalt
 1. [Einleitung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung)
