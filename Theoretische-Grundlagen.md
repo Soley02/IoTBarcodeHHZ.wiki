@@ -18,7 +18,7 @@ In Verbindung mit all dieser Automatisierung muss das System immer nachvollziehb
 Darüber hinaus wurden in der Vorlesung einige Charakteristika von IoT-Kommunikation besprochen. Deshalb werden diese im Folgenden lediglich aufgelistet:
 * Organisation u. Struktur des Netzwerkes
 * Betriebsmodus
-* Phys. Eigenschaften
+* Physikalische Eigenschaften
 * Leistung
 
 ## Living Lab
