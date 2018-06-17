@@ -12,10 +12,10 @@ Willkommen auf der Wiki-Seite des IoT Hackathon Projekts mit der Bezeichnung "Sm
    4. [Projektorganisation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#projektorganisation)
    5. [Vorgehen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Einleitung#vorgehen)
 
-2. [Theoretische Grundlagen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen)
-   1. [Internet der Dinge](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#IoT)
-   2. [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#living-lab)
-   3. [Hackathon](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Grundlagen#hackathon)
+2. [Theoretische Grundlagen](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Theoretische-Grundlagen)
+   1. [Internet der Dinge](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Theoretische-Grundlagen#IoT)
+   2. [Living Lab](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Theoretische-Grundlagen#living-lab)
+   3. [Hackathon](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Theoretische-Grundlagen#hackathon)
 
 3. [Durchführung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Durchführung)
    1. [Co-Creation](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)
