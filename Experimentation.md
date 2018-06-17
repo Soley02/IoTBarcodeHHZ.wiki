@@ -50,7 +50,7 @@ Das Frontend besteht aus Vereinfachungsgründen zum größten Teil aus HTML-, CS
 
 ### Grundgerüst der Web-Applikation
 Das Grundgerüst der entwickelten Web-Applikation basiert auf einem rudimentären MEAN-Stapel-Beispiel zum Login und Registrieren. Der Programmcode für das verwendete Beispiel ist auf folgendem [Github Repository](https://github.com/cornflourblue/mean-stack-registration-login-example) abrufbar und unterliegt der MIT Lizenz, das heißt, der Code kann kostenlos sowie ohne Einschränkung verwendet werden. 
-Für die Zwecke des Hackathons wurde das MEAN-Stapel-Beispiel entsprechend angepasst, vor allem unter dem Verzeichnis [/app/home](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home) angepasst.
+Für die Zwecke des Hackathons wurde das MEAN-Stapel-Beispiel entsprechend angepasst, vor allem unter dem Verzeichnis [smartApp/app/home](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home) angepasst.
 Die Beispielapplikation besitzt eine Model-View-Controller-Architektur und ist baut auf dem MEAN-Stapel auf. Das Grundgerüst bietet bereits eine grafische Benutzeroberfläche und ein funktionierendes Backend. Für die Nutzung der Applikation wird eine lokale MongoDB-Instanz benötigt, um den Login zu ermöglichen. Für den Zweck des Hackathons spielt die Login- und Register-Funktion keine funktionale Rolle.
 
 ### Grafische Benutzeroberfläche
@@ -160,7 +160,7 @@ Nun wurde eine USB-Webcam (Logitech C525) angeschlossen, die direkt funktionsfä
 ![Aufbau USB-Webcam](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Kamera.JPG)
 
 ### Ausführung der Web-Applikation
-Die Ausführung der entwickelten Kassen-Applikation besteht aus zwei einzelnen Schritten. Der erste Schritt ist das Starten eines lokalen MongoDB-Servers auf dem Standard-Port 27017. Zum Starten muss der folgende Befehl über die Kommandozeile ausgeführt werden.
+Die Ausführung der entwickelten Kassen-Applikation besteht aus zwei einzelnen Schritten. Der erste Schritt ist das Starten eines lokalen MongoDB-Servers auf dem Standard-Port 27017, der zur Speicherung der Nutzerdaten dient. Zum Starten muss der folgende Befehl über die Kommandozeile ausgeführt werden.
 
 ```
 sudo service mongod start
