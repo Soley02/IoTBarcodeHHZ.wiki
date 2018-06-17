@@ -23,7 +23,8 @@ Darüber hinaus wurden in der Vorlesung einige Charakteristika von IoT-Kommunika
 
 ## Living Lab
 
-Die Ansätze des Living Labs zielen auf die Erforschung von komplexen und dynamischen Wechselwirkungen zwischen Bedarfen und Möglichkeiten in der Aneignung neuer Technologien in einer Realumgebung ab. Die Grundzüge der in der Wissenschaft anerkannten Innovations- und Forschungsmethodik gehen auf das MIT Media Lab zurück. Living Labs bilden eine Infrastruktur, in der verschiedene Akteure in einem offenen Prozess experimentell entwickeln, diese Entwicklungen in realen Kontexten nutzen und evaluieren. Durch die Kombination mehrerer Methoden nähert sich das Living Lab der komplexen Realität an und bietet, im Gegensatz zu isolierten laborbasierten Methoden, die Möglichkeit, domänenübergreifende Innovationen zu entwickeln.
+Die Ansätze des Living Labs zielen auf die Erforschung von komplexen und dynamischen Wechselwirkungen zwischen Bedarfen und Möglichkeiten in der Aneignung neuer Technologien in einer Realumgebung ab. Die Grundzüge, der in der Wissenschaft anerkannten Innovations- und Forschungsmethodik gehen auf das MIT Media Lab zurück. Living Labs bilden eine Infrastruktur, in der verschiedene Akteure in einem offenen Prozess experimentell entwickeln, diese Entwicklungen in realen Kontexten nutzen und evaluieren. Durch die Kombination mehrerer Methoden nähert sich das Living Lab der komplexen Realität an und bietet, im Gegensatz zu isolierten laborbasierten Methoden, die Möglichkeit, domänenübergreifende Innovationen zu ermöglichen.
+
 Living Labs werden durch vier Phasen charakterisiert, welche in der folgenden Abbildung dargestellt sind:
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Living%20Labs.png)
