@@ -55,7 +55,7 @@ Das Grundgerüst der entwickelten Web-Applikation basiert auf einem rudimentäre
 
 ### Grafische Benutzeroberfläche
 Die grafische Benutzeroberfläche besteht aus folgenden Seiten: 
-* Login: Dient zum Einloggen eines bestehenden Benutzers in die Web-Applikation durch die Angabe eines Usernamen und Passwords.
+* Login: Dient,  durch die Angabe eines Usernamen und Passwords, zum Einloggen eines bestehenden Benutzers in die Web-Applikation.
 
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
 
@@ -64,15 +64,15 @@ Die grafische Benutzeroberfläche besteht aus folgenden Seiten:
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/register_kasse.png)
 
 * Home: Stellt die grafische Oberfläche der Kasse dar und besteht aus folgenden Komponenten:
-  - Liste über die Artikel im Warenkorb
-  - Summe der Preise für die Artikel im Warenkorb
-  - Container für den Barcode-Scanner
-  - Tastatur für die Eingabe von Werten (aktuell keine Funktion)
-  - Leiste für den Abruf von Kassenfunktionen
+  - Einer Liste zur Darstellung der Artikel im Warenkorb
+  - Die Summe der Preise für die Artikel im Warenkorb
+  - Einem Container für die Integration des Barcode-Scanners
+  - Einer Tastatur für die Eingabe von Werten (aktuell keine Funktion)
+  - Die Leiste für den Abruf von Kassenfunktionen
 
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
 
-* Account: Ermöglicht das Abändern der Nutzerdaten durch die Bearbeitung der Daten.
+* Account: Ermöglicht das Abändern der Nutzerdaten durch die Anpassung dieser.
 
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/account_kasse.png)
 
