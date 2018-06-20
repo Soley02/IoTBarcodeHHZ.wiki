@@ -20,28 +20,28 @@ Die Modellierungssprache [Business Process Model and Notation (BPMN)](https://ww
 
 In dem dargestellten BPMN-Prozess wird der Einkaufsprozess visualisiert. Die einzelnen Schritte des Models sind: 
 
-1. Produkte werden eingescannt
-2. Das Kassensystem listet alle Produkte auf
+1. Produkte werden eingescannt.
+2. Das Kassensystem listet alle Produkte auf.
 3. Im **"Checkout durch Kassensystem"** sind drei Prozesse aufgeführt, die in dem Subprozess enthalten sind:
    * Die Nutzerdaten werden durch den Barcode eingescannt
    * Anschließend werden die Nutzerdaten im System eingespielt
    * Im Anschluss wird der Warenkorb erstellt
-4. Das Kassensystem importiert die digitalisierte Einkaufsliste durch eine Anbindung an die App zum Beispiel Wunderlist.
-5. In einem weiteren Schritt wird ein Abgleich zwischen der Einkaufsliste und dem Warenkorb in einem Subprozess durchgeführt. Beim Abgleich der Produkte wird geprüft, ob das Produkt vorhanden ist oder nicht.
-   * Vorhanden: Dann wird das Produkt von der Einkaufsliste abgehakt und ein Eintrag in der Historie hinzugefügt. 
+4. Das Kassensystem importiert die digitalisierte Einkaufsliste durch eine Anbindung an die App, zum Beispiel Wunderlist.
+5. In einem weiteren Schritt wird ein Abgleich zwischen der Einkaufsliste und dem Warenkorb in einem Subprozess durchgeführt. Beim Abgleich der Produkte wird geprüft, ob das Produkt auf der Einkaufsliste vorhanden ist oder nicht.
+   * Vorhanden: Das Produkt wird von der Einkaufsliste abgehakt und ein Eintrag in der Historie hinzugefügt. 
    * Nicht vorhanden: Es wird ein Eintrag in der Historie hinzugefügt, dass der Artikel gekauft wurde, allerdings wird dieser nicht in der Einkaufliste vermerkt. 
 6. Am Ende des Subprozesses **"Abgleich Warenkorb - Einkaufsliste"** wird eine Erinnerung in Form eines Reminders in der App hinzugefügt.
 7. Der Einkaufsprozess wird anschließend beendet.
 
 
 ## Service Blueprint Canvas
-Der Service Blueprint Canvas ist eine Methode zur Analyse, Visualisierung und Optimierung von Dienstleistungsprozessen. Der Service Blueprint vereint sowohl die Sicht des Kunden, als auch die Sicht des Anbieters auf die Dienstleistung. In dem Blueprint wird sichtbar, wie die Komponenten des Services miteinander verzahnt sind. Der Verlauf der Dienstleistung wird dabei in einem Ablaufdiagramm dargestellt. Dies ist in der folgenden Abbildung, die den Blueprint für den Smart Checkout darstellt, zu sehen.
+Der Service Blueprint Canvas ist eine Methode zur Analyse, Visualisierung und Optimierung von Dienstleistungsprozessen. Der Service Blueprint vereint sowohl die Sicht des Kunden, als auch die Sicht des Anbieters auf die Dienstleistung. In dem Blueprint wird sichtbar, wie die Komponenten des Services miteinander verzahnt sind. Der Verlauf der Dienstleistung wird dabei in einem Ablaufdiagramm dargestellt. Dies ist in der folgenden Abbildung, die den Service Blueprint für den Smart Checkout darstellt, zu sehen.
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/ServiceBlueprint.PNG)
 
 ## Value Proposition Canvas
 
-Um ein Value Proposition Canvas zu erarbeiten, ist zuerst eine Persona zu definieren. Für den Smart Checkout wurde ein 23 jähriger Wirtschaftsinformatiker, Tobias, definiert. Dieser nutzt sein Smartphone für die generelle Planung (Termine, Einkaufsliste etc.) und findet es grundsätzlich wichtig, die Digitalisierung voranzutreiben. Er sieht darin deutliche Vorteile zur Erleichterung und Unterstützung seines Alltags.
+Um ein Value Proposition Canvas zu erarbeiten, ist zuerst eine Persona zu definieren. Für den Smart Checkout wurde ein 23-jähriger Wirtschaftsinformatiker, Tobias, definiert. Dieser nutzt sein Smartphone für die generelle Planung (Termine, Einkaufsliste etc.) und findet es grundsätzlich wichtig, die Digitalisierung voranzutreiben. Er sieht darin deutliche Vorteile zur Erleichterung und Unterstützung seines Alltags.
 
 Tobias geht wöchentlich für seinen Lebensmittelbedarf etc. einkaufen. Dabei legt er wert darauf, dass er nichts vergisst, aber auch nur so viel wie nötig einkauft, um alle Vorräte daheim zu haben und für die folgende Woche versorgt zu sein.
 ![Persona für Value Proposition Model](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/VPM_Persona.JPG)
