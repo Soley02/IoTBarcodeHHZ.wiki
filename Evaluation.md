@@ -5,13 +5,13 @@ Um die Idee in die Realität umzusetzen, sind verschiedene weitere Schritte erfo
 * Die Einkaufslisten-App müsste um die Erstellung eines Barcodes ergänzt werden, damit hierüber direkt die Nutzer-Authentifikation erfolgen kann.
 * Die Installation auf dem Raspberry Pi müsste in eine bestehende Kassenanwendung integriert werden, die auch die entsprechende Performanz hat und in verschiedenen Supermärkten verwendet wird.
 * Zusätzlich ist eine Infrastruktur aufzusetzen bzw. eine bestehende zu erweitern, die eine skalierbare und zentrale Schnittstelle zwischen Einkaufslisten-App und Kassenanwendung darstellt.
-* An den Supermarkt-Kassen müssten Terminals installiert werden, an denen sich die Kunden per Barcode identifizieren und damit der smarte Checkout durchgeführt werden kann. Diese sind in [einigen Filialen der Drogeriemarkt-Kette](https://www.focus.de/finanzen/videos/raetselhaftes-geraet-an-der-kasse-so-einfach-funktionieren-die-neuen-payback-terminals-bei-dm_id_4925295.html) bereits heute vorhanden, müssten jedoch entsprechend ausgebaut werden.
+* An den Supermarkt-Kassen müssten Terminals installiert werden, an denen sich die Kunden per Barcode identifizieren damit der smarte Checkout durchgeführt werden kann. Diese sind in [einigen Filialen einer Drogeriemarkt-Kette](https://www.focus.de/finanzen/videos/raetselhaftes-geraet-an-der-kasse-so-einfach-funktionieren-die-neuen-payback-terminals-bei-dm_id_4925295.html) bereits heute vorhanden, müssten jedoch entsprechend ausgebaut werden.
 
 ### Smart Object Computer
 
 Im Rahmen von Smart Object Computern werden Computer in Dinge eingebettet, die weiterhin uneingeschränkt ihre ursprüngliche Funktion beibehalten, aber durch die Einbettung weitere Funktionen erhalten und damit zusätzlichen Nutzen generieren. Die Erweiterung der physischen Objekte durch digitale Services führt dazu, das Objekte als intelligent wahrgenommen werden. Dabei erfassen Sensoren und Aktuatoren die Umgebung des Objekts und ermöglichen eine Interaktion mit digitalen Services.
 
-Im Falle des MVP Smart Checkout erfasst die Kasse per Barcode-Scanner zum einen die gekauften Produkte und zum anderen den Barcode zur Identifikation des Anwenders. Die Daten werden dann im Hintergrund verarbeitet und durch den Zugriff auf Internet-Services mit der Einkaufslisten-App synchronisiert. Dort ist dann die weitere Interaktion mit dem Anwender, der seine aktualisierte Einkaufsliste überprüfen kann. Die Kasse selbst ist auch weiterhin ohne Benutzer-Identifikation und Synchronisation mit der Einkaufslisten-App im ursprünglichen Anwendungsfall nutzbar.
+Im Falle des MVP Smart Checkout erfasst die Kasse per Barcode-Scanner zum einen die gekauften Produkte und zum anderen den Barcode zur Identifikation des Anwenders. Die Daten werden dann im Hintergrund verarbeitet und durch den Zugriff auf Internet-Services mit der Einkaufslisten-App synchronisiert. Dort findet dann die weitere Interaktion mit dem Anwender statt, der seine aktualisierte Einkaufsliste überprüfen und bei Bedarf überarbeiten kann. Die Kasse selbst ist auch weiterhin ohne Benutzer-Identifikation und Synchronisation mit der Einkaufslisten-App im ursprünglichen Anwendungsfall nutzbar.
 
 
 ### Berücksichtigung der IoT-Entwurfsprinzipien
@@ -23,11 +23,11 @@ Für den Anwender sind zur Nutzung des Systems keine weiteren Anwendungen notwen
 
 **Manueller Vorrang**
 
-Nachdem von der Anwendung der smart Checkout durchgeführt und die Einkaufsliste überarbeitet wurde, kann der Nutzer die Änderungen wieder rückgängig machen bzw. weitere Änderungen vornehmen. Diese Änderungen überschreiben die automatischen Anpassungen.
+Nachdem von der Anwendung der Smart Checkout durchgeführt und die Einkaufsliste überarbeitet wurde, kann der Nutzer die Änderungen wieder rückgängig machen bzw. weitere Änderungen vornehmen. Diese Änderungen überschreiben die automatischen Anpassungen.
 
 **Rückkopplung**
 
-Der Nutzer erhält nach dem Aktualisieren der Einkaufsliste eine Push-Benachrichtigung und kann auch in der Einkaufslisten-App selbst die Historie des smart Checkouts einsehen. Damit sind für den Nutzer die Änderungen, die die Anwendung vorgenommen hat, nachvollziehbar. Dennoch arbeitet das System weitgehend im Hintergrund, der Nutzer interagiert nur bei der Identifikation und der Überprüfung der Änderungen mit der Anwendung.
+Der Nutzer erhält nach dem Aktualisieren der Einkaufsliste eine Push-Benachrichtigung und kann auch in der Einkaufslisten-App selbst die Historie des Smart Checkouts einsehen. Damit sind für den Nutzer die Änderungen, die die Anwendung vorgenommen hat, nachvollziehbar. Dennoch arbeitet das System weitgehend im Hintergrund, der Nutzer interagiert nur bei der Identifikation und der Überprüfung der Änderungen mit der Anwendung.
 
 ### Charakteristika von IoT-Kommunikation
 * **Organisation u. Struktur des Netzwerkes**: Zwischen dem Kassensystem und der Webcam liegt eine Point-to-Point-Kommunikation vor.
