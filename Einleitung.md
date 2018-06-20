@@ -29,8 +29,8 @@ Damit der Hackathon Früchte tragen kann, muss das Erarbeitete dokumentiert werd
 
 ## Konzept
 
-In Anbetracht der gegebenen Problemstellung muss ein Weg gefunden werden, um die eingekauften Produkte mit der Einkaufsliste abzugleichen. Diese liegt in diesem Fall digital vor (1). Der Kunde kauft im nächsten Schritt die, von ihm gewünschten Produkte ein (2), wobei nicht alle gekauften Produkte auch auf der Einkaufsliste stehen müssen. In so gut wie jedem Verkaufsszenario gibt es eine Art digitales Kassensystem (3), welches die gekauften Produkte einscannt und bei dem der Kunde bezahlt.
-Das Ziel dieses Projektes ist es, ein System zu entwickeln, welches digital die Daten des Verkaufsvorgangs an die Applikation der Einkaufsliste sendet und anhand dieser Daten die Liste abhakt(4). Dem Kunden muss es auch möglich sein, diese Liste manuell zu bearbeiten und somit eventuelle Fehleinträge zu korrigieren. 
+In Anbetracht der gegebenen Problemstellung muss ein Weg gefunden werden, um die eingekauften Produkte mit der Einkaufsliste abzugleichen. Diese liegt in diesem Fall digital vor (1). Der Kunde kauft im nächsten Schritt die von ihm gewünschten Produkte ein (2), wobei nicht alle gekauften Produkte auch auf der Einkaufsliste stehen müssen. In so gut wie jedem Verkaufsszenario gibt es eine Art digitales Kassensystem (3), welches die gekauften Produkte einscannt und bei dem der Kunde bezahlt.
+Das Ziel dieses Projektes ist es, ein System zu entwickeln, welches digital die Daten des Verkaufsvorgangs an die Applikation der Einkaufsliste sendet und anhand dieser Daten die Liste abhakt (4). Dem Kunden muss es auch möglich sein, diese Liste manuell zu bearbeiten und somit eventuelle Fehleinträge zu korrigieren. 
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Konzept.png)
 
@@ -40,7 +40,7 @@ Zur Unterstützung der Projektorganisation wird die web-basierte Projektmanageme
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/trello.JPG)
 
-Zur Dokumentation der Projektarbeit und Projektergebnisse wird [GitHub](https://github.com) verwendet. Hier werden das Team vorgestellt und das Vorgehen, die theoretischen Grundlagen und die Ergebnisse dokumentiert.
+Zur Dokumentation der Projektarbeit und Projektergebnisse wird [GitHub](https://github.com) verwendet. Hier werden das Team vorgestellt und das methodische Vorgehen, die theoretischen Grundlagen und die Ergebnisse dokumentiert.
 
 ## Vorgehen
 
