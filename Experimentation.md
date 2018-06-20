@@ -1,6 +1,7 @@
 ## Minimum Viable Product
 
-Für die konkrete Realisierung im Rahmen des Hackathons wurde als Minimimum Viable Product (MVP) folgender Inhalt gewählt:
+Für die konkrete Realisierung im Rahmen des Hackathons wurde als Minimum Viable Product (MVP) folgender Inhalt gewählt:
+
 Es soll demonstriert werden, dass
 * die Kommunikation zwischen einer Kassenanwendung und einer App zur Einkaufslistenverwaltung realisiert werden kann,
 * die App die Einkaufsliste aktualisieren kann und
