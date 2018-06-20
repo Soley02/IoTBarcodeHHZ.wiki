@@ -1,7 +1,7 @@
 ## Variantenvergleich
 
 Aus den beschriebenen Varianten (siehe ["Co-Creation"](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Co-Creation)) wird nun die vielversprechendste für den Proof-of-Concept (PoC) ausgewählt. Der gravierendste Unterschied zwischen den Varianten ist die Art und Weise, wie die Informationen über den Einkauf in die Applikation der Einkaufsliste gelangen. 
-Bei der Variante 1 handelt es sich um das, im Rahmen dieses Hackathons, verfolgte Szenario. Ziel dieses Projekts ist es, durch Digitalisierung einen besseren Weg zu finden. Folglich soll diese Auswahl zwischen den Varianten 2 und 3 diejenige finden, welche den größten Mehrwert im Vergleich zur Variante 1 liefert. 
+Bei Variante 1 handelt es sich um das, im Rahmen dieses Hackathons, definierte Ausgangs-Szenario. Ziel dieses Projekts ist es, durch Digitalisierung einen besseren Weg zu finden. Folglich soll die Auswahl zwischen den Varianten 2 und 3 diejenige finden, welche den größten Mehrwert im Vergleich zur Variante 1 liefert. 
 
 Die Varianten 1 und 2 bieten ein automatisches Abhaken der Liste, sowie eine einfache Interaktion durch den Nutzer. In diesen Punkten sind sie der Variante 1 bereits überlegen und sind somit valide Lösungen für das vorliegende Problem. Da die Lösung 2 (Übertragung durch das Kassensystem) durch die Nutzung der Kasse auf bestehende Ressourcen zugreift, wird im Folgenden diese als Gegenstand des PoC verwendet. Zwar erfordert diese einen Eingriff in das System der Kasse, doch wird hierdurch ein möglicher Medienbruch vermieden, da in der Variante 3 ein separates System die gleichen Daten erfasst, welche die Kasse bereits parallel ermittelt.
 
@@ -14,7 +14,7 @@ Zusammenfassend dienen folgende Punkte als Grundlage für die Wahl der Variante 
 
 
 ## Business Process Model and Notation (BPMN)
-Die [Business Process Model and Notation (BPMN)](https://www.it-economics.de/blog/2016-3/rolggashb0gz5cieb3ovy39if68iwf) ist in der Wirtschaftsinformatik eine grafische Spezifikationssprache für die Geschäftsprozessmodellierung. Sie stellt grafische Visualisierungsmöglichkeiten zur Verfügung, mit denen Fach- und Informatikspezialisten Geschäftsprozesse und Arbeitsabläufe modellieren und dokumentieren können. 
+Die Modellierungssprache [Business Process Model and Notation (BPMN)](https://www.it-economics.de/blog/2016-3/rolggashb0gz5cieb3ovy39if68iwf) ist in der Wirtschaftsinformatik eine grafische Spezifikationssprache für die Geschäftsprozessmodellierung. Sie stellt grafische Visualisierungsmöglichkeiten zur Verfügung, mit denen Fach- und Informatikspezialisten Geschäftsprozesse und Arbeitsabläufe modellieren und dokumentieren können. 
 
 [![BPMN-Model](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/BPMN_Final.png)](https://raw.githubusercontent.com/Soley02/IoTBarcodeHHZ/master/Bilder/BPMN_Final.png)
 
