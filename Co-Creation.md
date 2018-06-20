@@ -1,4 +1,4 @@
-Abgesehen von der theoretischen Betrachtung, welche in der Vorlesung IoT und dem ersten Teil dieser Dokumentation erfolgte, ist die Ideenfindung ein wichtiger Bestandteil eines Hackathons. Aufbauend auf der Problemstellung "Abstreichen von Positionen auf einem Einkaufszettel" werden mit Hilfe eines Brainstormings durch das Projektteam mehrere Lösungsansätze vorgeschlagen. Jeder dieser Ansätze versucht folgende Frage zu beantworten: Wie können Informationen des Einkaufs zur Web-Applikation, welche die Einkaufsliste verwaltet, übermittelt werden?
+Abgesehen von der theoretischen Betrachtung, welche in der Vorlesung IoT und dem ersten Teil dieser Dokumentation erfolgte, ist die Ideenfindung ein wichtiger Bestandteil eines Hackathons. Aufbauend auf der Problemstellung "Abstreichen von Positionen auf einem Einkaufszettel" wurden mit Hilfe eines Brainstormings durch das Projektteam mehrere Lösungsansätze vorgeschlagen. Jeder dieser Ansätze versucht folgende Frage zu beantworten: Wie können Informationen des Einkaufs zur Web-Applikation, welche die Einkaufsliste verwaltet, übermittelt werden?
 
 ## Manuelles Abhaken (Variante 1)
 
@@ -8,7 +8,7 @@ Wie mit jeder Technologie muss auch für den gegebenen Sachverhalt ein Vorteil i
 
 ## Übertragung durch das Kassensystem (Variante 2)
 
-Im Kassensystem liegen die gesammelten Informationen über den Einkauf ohnehin vor. Es ist demnach naheliegend diese Informationen direkt über dieses System an die Applikation zu senden, welche die Einkaufsliste des Kunden verwaltet. Hierfür muss das Kassensystem so erweitert werden, dass sie ihre Informationen über ein Internetprotokoll wie etwa HTTPS versenden kann. Auch muss es eine Möglichkeit für den Kunden geben, über die er sich bei diesem erweiterten System authentifizieren kann. Darauf aufbauend muss die Applikation der Einkaufsliste eine Schnittstelle bieten, über welche die Einkaufsdaten übergeben werden können. Die zuvor beschriebene Authentifizierung durch den Nutzer liefert dabei Informationen zu der Schnittstelle der verwendeten Applikation.   
+Im Kassensystem liegen die gesammelten Informationen über den Einkauf ohnehin vor. Es ist demnach naheliegend, diese Informationen direkt über dieses System an die Applikation zu senden, welche die Einkaufsliste des Kunden verwaltet. Hierfür muss das Kassensystem so erweitert werden, dass sie ihre Informationen über ein Internetprotokoll wie etwa HTTPS versenden kann. Auch muss es eine Möglichkeit für den Kunden geben, über die er sich bei diesem erweiterten System authentifizieren kann. Darauf aufbauend muss die Applikation der Einkaufsliste eine Schnittstelle bieten, über welche die Einkaufsdaten übergeben werden können. Die zuvor beschriebene Authentifizierung durch den Nutzer liefert dabei Informationen zu der Schnittstelle der verwendeten Applikation.   
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/abhaken%20durch%20Kassensystem.PNG)
 
