@@ -4,13 +4,14 @@ Das Internet of Things (IoT), oder zu deutsch Internet der Dinge, ist ein sehr w
 
 Um den Aufbau eines solchen Systems zu unterstützen gibt es einige Entwurfsprinzipien, welche in der Vorlesung des Wahlfachs SCM22/SCM32 Internet of Things besprochen wurden. Da diese in dem vorliegenden Projekt einbezogen werden, werden sie im Folgenden kurz dargestellt.
 
-### Unsichtbarkeit
+### Entwurfsprinzipien
+#### Unsichtbarkeit
 Bei einem IoT arbeitet die Technologie im Hintergrund, also ohne eine separate Benutzeroberfläche. Der Nutzer soll das Objekt als solches nutzen, wobei ihm die Technologie einen zusätzlichen Nutzen bietet.
 
-### Manueller Vorrang
+#### Manueller Vorrang
 Die Unsichtbarkeit der Technologie führt dazu, dass viele Aktionen in einem IoT automatisiert ausgelöst werden. Jedoch muss der Wunsch des Nutzers immer Vorrang haben. Eine manuelle Eingabe muss vom System erkannt und priorisiert werden. 
 
-### Rückkopplung
+#### Rückkopplung
 In Verbindung mit all dieser Automatisierung muss das System immer nachvollziehbar bleiben. Insbesondere in komplexen Systemen kann es schwer sein vorherzusehen, wie verschiedene Komponenten aufeinander wirken, wenn dieses Prinzip nicht erfüllt wird. Dies kann unter Umständen zu einem Sicherheitsrisiko für den Benutzer führen.
 
 ### Charakteristika 
