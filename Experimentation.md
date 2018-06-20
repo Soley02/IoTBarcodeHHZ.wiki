@@ -4,7 +4,7 @@ Für die konkrete Realisierung im Rahmen des Hackathons wurde als Minimum Viable
 
 Es soll demonstriert werden, dass
 * die Kommunikation zwischen einer Kassenanwendung und einer App zur Einkaufslistenverwaltung realisiert werden kann,
-* die App die Einkaufsliste aktualisieren kann und
+* die digitale Einkaufsliste automatisch aktualisieren werden kann und
 * sich Nutzer per Barcode identifiziert werden können.
 
 Hierbei wurde auf die bestehende App _Wunderlist_ zurückgegriffen, da diese bereits die Möglichkeit zur Verwaltung von Einkaufslisten bietet und damit nicht neu entwickelt werden muss. Gleiches gilt für die Erstellung von Barcodes, für das auf bestehende Anwendungen zurückgegriffen wurde.
@@ -18,7 +18,7 @@ Die folgende Abbildung zeigt den Aufbau des MVP:
 Der Nachrichtenaustausch im MVP basiert auf einem Push/Pull Konzept. Beim Push wird der Nachrichtenaustausch initiiert und zum Sender übertragen. Auf der anderen Seite ist Pull die Anfrage für eine Information. Die Kassenanwendung fordert per Pull-Anfrage Daten (zum Beispiel für die Einkaufsliste und User-Informationen) von der Wunderlist-App an und per Push können die Einkaufsinformationen an die Wunderlist-App gesendet werden. Der Datentransport findet in zufälligen Intervallen statt, nachdem sich der Nutzer an der Kasse authentifiziert hat und der smarte Checkout durchgeführt wurde.
 
 ### Architekturmodell
-Die folgende Abbildung zeigt das Architekturmodell nach Elgar Fleisch et al., das die Aufteilung des MVP in die verschiedene Architektur-Layer darstellt. Dieses wurde verwendet, da der komplette IoT-Stack anhand dieses Architektur verständlich abgebildet werden kann. Anhand der Abbildung wird darüber hinaus deutlich, dass IoT mehr als eine Telemetrie Applikation ist und zusätzliche Hintergrund-Services bietet.
+Die folgende Abbildung zeigt das Architekturmodell nach Elgar Fleisch et al., das die Aufteilung des MVP in die verschiedene Architektur-Layer darstellt. Dieses wurde verwendet, da der komplette IoT-Stack anhand dieses Architektur verständlich abgebildet werden kann. Anhand der Abbildung wird darüber hinaus deutlich, dass IoT mehr als eine Telemetrie-Applikation ist und zusätzliche Hintergrund-Services bietet.
 
 ![Architekturmodell](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Achitekturmodell3.JPG)
 
@@ -36,7 +36,7 @@ In der folgenden Grafik wird dargestellt, auf welche bestehenden Protokolle und 
 
 Die Synchronisation zwischen Smartphone und dem Kassesystem erfolgt mit einem Webserver per TCP/IP, der in das Smart Object "Kasse" integriert ist. Das Smartphone bzw. die Kassenanwendung kann über verschiedene Lower Layer angeschlossen sein. Im MVP ist das Smartphone mit dem Wi-Fi verbunden und die Kassenanwendung per Ethernet an das Internet angeschlossen.
 
-Zwischen Smartphone und USB-Webcam besteht eine Point-to-Point Verbindung, die Ad-hoc aufgebaut wird, sobald ein Barcode zur Identifikation vor die Kamera gehalten wird.
+Zwischen Smartphone und USB-Webcam besteht eine Point-to-Point Verbindung, die ad-hoc aufgebaut wird, sobald ein Barcode zur Identifikation vor die Kamera gehalten wird.
 Zwischen Kamera und Kassensystem (und den daran anknüpfenden Systemen) liegt eine ständig aufgebaute Netzwerkinfrastruktur vor.
 
 ### MEAN-Stack
@@ -49,10 +49,10 @@ Der [MEAN](http://www.senaeh.de/definition-des-mean-stacks/)-Stack ist ein koste
 * AngularJS: Clientseitiges Web-Framework
 * Node.js: Serverlaufzeitumgebung
 
-Das Frontend besteht aus Vereinfachungsgründen zum größten Teil aus HTML-, CSS-, and Javascript-Komponenten, da eine Einarbeitung in AngularJS, als clientseitiges Web-Framework, bisher noch nicht erfolgte.
+Das entwickelte Frontend besteht aus Vereinfachungsgründen zum größten Teil aus HTML-, CSS-, and Javascript-Komponenten, da eine Einarbeitung in AngularJS, als clientseitiges Web-Framework, bisher noch nicht erfolgte.
 
 ### Grundgerüst der Web-Applikation
-Das Grundgerüst der entwickelten Web-Applikation basiert auf einem rudimentären MEAN-Beispiel zum Login und Registrieren. Der Programmcode für das verwendete Beispiel ist auf folgendem [Github Repository](https://github.com/cornflourblue/mean-stack-registration-login-example) abrufbar und unterliegt der MIT Lizenz, das heißt, der Code kann kostenlos sowie ohne Einschränkung weiterverwendet werden. Für die Zwecke des Hackathons wurde das Frontend des MEAN-Beispiels entsprechend angepasst, vor allem unter dem Verzeichnis [/smartApp/app/home](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home) angepasst. Die Beispielapplikation besitzt eine Model-View-Controller-Architektur und baut direkt auf dem MEAN-Stack auf. Das Beispiel dient als Grundgerüst und bietet bereits eine grafische Benutzeroberfläche sowie ein funktionierendes Backend. Für die Nutzung der Applikation wird eine lokale MongoDB-Instanz benötigt, um den Login zu ermöglichen. Für den Zweck des Hackathons spielt die Login- und Register-Funktion keine funktionale Rolle, ist allerdings dennoch Bestandteil der Applikation.
+Das Grundgerüst der entwickelten Web-Applikation basiert auf einem rudimentären MEAN-Beispiel zum Login und Registrieren. Der Programmcode für das verwendete Beispiel ist im dazugehörigen [Github Repository](https://github.com/cornflourblue/mean-stack-registration-login-example) abrufbar und unterliegt der MIT Lizenz, womit der Code kostenlos sowie ohne Einschränkung weiterverwendet werden kann. Für die Zwecke des Hackathons wurde das Frontend des MEAN-Beispiels entsprechend angepasst, vor allem unter dem Verzeichnis [/smartApp/app/home](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home). Die Beispielapplikation besitzt eine Model-View-Controller-Architektur und baut direkt auf dem MEAN-Stack auf. Das Beispiel dient als Grundgerüst und bietet bereits eine grafische Benutzeroberfläche sowie ein funktionierendes Backend. Für die Nutzung der Applikation wird eine lokale MongoDB-Instanz benötigt, um den Login zu ermöglichen. Für den Zweck des Hackathons spielt die Login- und Register-Funktion keine funktionale Rolle, ist allerdings dennoch Bestandteil der Applikation.
 
 ### Grafische Benutzeroberfläche
 Die grafische Benutzeroberfläche besteht aus folgenden Seiten: 
@@ -82,13 +82,13 @@ Barcode sind maschinenlesbare Codes in Form von Zahlen oder der Struktur von Lin
 
 Es gibt unterschiedliche Arten von Barcodes, die für verschiedene Anwendungsfelder entwickelt wurden. Der Barcode ist in der ISO Norm ISO/IEC 15420 festgelegt. Für den Handel ist unter anderem der Type EAN-8 üblich, der auch für das MVP im Rahmen des Hackathons benutzt wird. EAN-8 besitzt bei einem Zeichenvorrat 0-9 insgesamt acht Stellen, wobei die letzte Stelle eine Prüfziffer darstellt.
 
-Für die Erstellung der Barcodes wird ein [Online-Generator](https://barcode.tec-it.com) verwendet, bei dem unter der Angabe des Barcodetyps und numerische Werte ein eindeutiger Barcode generiert wird, der als Download heruntergeladen werden kann. 
+Für die Erstellung der Barcodes wird ein [Online-Generator](https://barcode.tec-it.com) verwendet, bei dem unter der Angabe des Barcodetyps und numerischer Werte ein eindeutiger Barcode generiert wird, der als Download heruntergeladen werden kann. 
 
 ### Barcode-Scanner-Software
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/quaggajs.png)
 
-Für die Erkennung der Barcodes wird der Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos als JavaScript-Bibliothek in MEAN-basierte Projekte integriert werden und befindet sich im Programmcode unter dem Pfad [/smartApp/home/quaggaJS](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home/quaggaJS).
+Für die Erkennung der Barcodes wird die Barcode-Scanner-Software [QuaggaJS](https://github.com/serratus/quaggaJS) verwendet. Es handelt sich dabei um eine in JavaScript geschriebenen Echtzeiterkennung von verschiedenen Barcode-Arten. Die Software kann problemlos als JavaScript-Bibliothek in MEAN-basierte Projekte integriert werden und befindet sich im Programmcode unter dem Pfad [/smartApp/home/quaggaJS](https://github.com/Soley02/IoTBarcodeHHZ/tree/master/Programmcode/smartApp/app/home/quaggaJS).
 
 QuaggaJS kann direkt auf den Stream von Webcams zugreifen und eignet sich besonders durch die Robustheit gegen Rotation und Bewegungen zur Verarbeitung von Barcodes. Die Einbindung der Funktionalitäten von QuaggaJS in den Programmcode erfolgte durch die Integration von [quagga.min.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/quaggaJS/dist/quagga.min.js) als Skript in der Datei [/smartApp/app/home/index.html](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.html):
 
@@ -98,7 +98,7 @@ QuaggaJS kann direkt auf den Stream von Webcams zugreifen und eignet sich besond
 
 ### Wunderlist API
 
-Wunderlist ist eine von Microsoft angebotene mobile Web-Anwendung zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST-API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
+Wunderlist ist eine von Microsoft angebotene mobile Web-Applikation zur Verwaltung von Aufgaben und Notizen. Die Applikation verfügt über eine REST-API, die Entwicklern die Möglichkeit bietet, programmatischen Zugang zu Funktionalitäten von Wunderlist zu erhalten und diese in andere Applikationen zu integrieren.
 
 Folgende Routen der REST-API von Wunderlist, die im Programmcode in der Datei [/smartApp/server.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/server.js) enthalten sind, wurden zur Ansteuerung der Wunderlist-Applikation verwendet:
 * GET a.wunderlist.com/api/v1/user - Informationen über den aktuell angemeldeten Nutzer
@@ -190,14 +190,14 @@ Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](http
   ];
   ```
 ### Visualisierter MVP Prozess
-Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration des MVPs angehandelt wurden.
+Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration des MVPs behandelt wurden.
 
 ## Installationsbeschreibung
 
 ### Aufbau und Installation des Raspberry Pi 3
-Für den Prototypen wurde ein [Raspberry Pi 3](https://www.amazon.de/Raspberry-Pi-Official-Desktop-Starter/dp/B01CI58722/ref=sr_1_8?s=computers&ie=UTF8&qid=1528985737) gewählt, da dieser als vollständiger PC verwendet und direkt darauf entwickelt und getestet werden kann. Außerdem sind die entsprechenden Anschlüsse (USB, HDMI, Ethernet) vorhanden, um die erforderliche Peripherie anzuschließen.
+Für den Prototypen wurde ein [Raspberry Pi 3](https://www.amazon.de/Raspberry-Pi-Official-Desktop-Starter/dp/B01CI58722/ref=sr_1_8?s=computers&ie=UTF8&qid=1528985737) gewählt, da dieser als vollständiger PC verwendet und direkt darauf entwickelt und getestet werden kann. Außerdem sind die entsprechenden Anschlüsse (USB, HDMI, Ethernet) vorhanden, um die erforderliche Peripherie anzuschließen und eine stabile Netzwerkverbindung herzustellen.
 
-Der Raspberry Pi wurde gemäß der, in der Verpackung beiliegenden Anleitung zusammengebaut und eine USB-Maus und USB-Tastatur angeschlossen. Per HDMI-Kabel wurde ein Bildschirm angeschlossen und ein LAN-Kabel eingesteckt.
+Der Raspberry Pi wurde gemäß der, in der Verpackung beiliegenden, Anleitung zusammengebaut und eine USB-Maus und USB-Tastatur angeschlossen. Per HDMI-Kabel wurde ein Bildschirm angeschlossen und ein LAN-Kabel eingesteckt.
 
 Im nächsten Schritt wurde eine microSD-Karte mit Hilfe eines Laptops vorbereitet. Diese wurde zuerst mit der Anwendung ["SD Formatter 5.0 for SD/SDHC/SDXC Tool"](http://www.technik-tipps-und-tricks.de/raspberry-pi/raspberry-pi-betriebssystem-installation/raspberry-pi-sd-karte-formatieren/#windows) formatiert, damit sie beschreibbar wird. Gemäß einer weiteren [Anleitung](https://praxistipps.chip.de/raspberry-pi-ubuntu-installieren-so-gehts_46394) wurde das Betriebssystem-Image (Ubuntu 16.04) heruntergeladen und auf die microSD-Karte überspielt, da dieses besonders für die Webcam und die beabsichtigte Anwendungssoftware geeignet ist.
 Daraufhin wurde die microSD-Karte in den Raspberry Pi gesteckt, der Micro-USB-Netzadapter angeschlossen und der Raspberry Pi startete. Die damit angestoßene Ubuntu-Installation wurde von Ubuntu selbst ausgeführt, bevor manuell die Sprache, das Tastaturlayout etc. eingestellt und ein Benutzerkonto (Benutzername: iot, Passwort: Tobias1415) angelegt wurde.
@@ -209,7 +209,7 @@ Für den vorliegenden Prototypen wurde auf die bereits vorinstallierten Versione
 Die Begründung für die Wahl dieser beiden Komponenten wird in der [Technischen Implementierung](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Experimentation#technische-implementierung) beschrieben.
 
 ### Installation der USB-Webcam
-Nun wurde eine USB-Webcam (Logitech C525) angeschlossen, die direkt funktionsfähig war. Dies wurde mit einer [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera wurde ausgewählt, da sie ohne zusätzliche Stromversorgung auskommt und Full HD als Auflösung bietet. Zur Konfigurierung der Webcam wurde die Kontrollapplikation [Gtk-v4l](http://www.techytalk.info/webcam-settings-control-ubuntu-linux/) verwendet, um die Auflösung und Bildwechselfrequenz auf die Rechenleistung des Raspi Pis anzupassen.
+Nun wurde eine USB-Webcam (Logitech C525) angeschlossen, die direkt funktionsfähig war. Dies wurde mit einer [Webcam Application](http://ask.xmodulo.com/install-usb-webcam-raspberry-pi.html) geprüft. Diese Kamera wurde ausgewählt, da sie ohne zusätzliche Stromversorgung auskommt und Full HD als Auflösung bietet. Zur Konfigurierung der Webcam wurde die Kontrollapplikation [Gtk-v4l](http://www.techytalk.info/webcam-settings-control-ubuntu-linux/) verwendet, um die Auflösung und Bildwechselfrequenz auf die Rechenleistung des Raspberry Pis anzupassen.
 
 ![Aufbau USB-Webcam](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Kamera.JPG)
 
