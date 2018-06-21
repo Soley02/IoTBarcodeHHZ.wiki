@@ -22,16 +22,16 @@ In dem dargestellten BPMN-Prozess wird der Einkaufsprozess visualisiert. Die ein
 
 1. Produkte werden eingescannt.
 2. Das Kassensystem listet alle Produkte auf.
-3. Im **"Checkout durch Kassensystem"** sind drei Prozesse aufgeführt, die in dem Subprozess enthalten sind:
+3. Im **"Checkout durch Kassensystem"** sind drei Subprozesse aufgeführt, die in dem Prozess enthalten sind:
    * Die Nutzerdaten werden durch den Barcode eingescannt
    * Anschließend werden die Nutzerdaten im System eingespielt
    * Im Anschluss wird der Warenkorb erstellt
 4. Das Kassensystem importiert die digitalisierte Einkaufsliste durch eine Anbindung an die App, zum Beispiel Wunderlist.
-5. In einem weiteren Schritt wird ein Abgleich zwischen der Einkaufsliste und dem Warenkorb in einem Subprozess durchgeführt. Beim Abgleich der Produkte wird geprüft, ob das Produkt auf der Einkaufsliste vorhanden ist oder nicht.
+5. In einem weiteren Schritt wird ein Abgleich zwischen der Einkaufsliste und dem Warenkorb durchgeführt. Beim Abgleich der Produkte wird geprüft, ob das Produkt auf der Einkaufsliste vorhanden ist oder nicht.
    * Vorhanden: Das Produkt wird von der Einkaufsliste abgehakt und ein Eintrag in der Historie hinzugefügt. 
-   * Nicht vorhanden: Es wird ein Eintrag in der Historie hinzugefügt, dass der Artikel gekauft wurde, allerdings wird dieser nicht in der Einkaufliste vermerkt. 
-6. Am Ende des Subprozesses **"Abgleich Warenkorb - Einkaufsliste"** wird eine Erinnerung in Form eines Reminders in der App hinzugefügt.
-7. Der Einkaufsprozess wird anschließend beendet.
+   * Nicht vorhanden: Es wird ein Eintrag in der Historie hinzugefügt, da der Artikel gekauft wurde, allerdings kann dieser nicht in der Einkaufliste abgehakt werden. 
+6. Am Ende des Subprozesses **"Abgleich Warenkorb - Einkaufsliste"** wird eine Erinnerung in Form einer Push Notification in der App hinzugefügt.
+7. Der Prozess wird anschließend beendet.
 
 
 ## Service Blueprint Canvas
