@@ -56,7 +56,7 @@ Das Grundgerüst der entwickelten Web-Applikation basiert auf einem rudimentäre
 
 ### Grafische Benutzeroberfläche
 Die grafische Benutzeroberfläche besteht aus folgenden Seiten: 
-* Login: Dient,  durch die Angabe eines Usernamen und Passwords, zum Einloggen eines bestehenden Benutzers in die Web-Applikation.
+* Login: Dient,  durch die Angabe eines Usernamens und Passwords, zum Einloggen eines bestehenden Benutzers in die Web-Applikation.
 
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/login_kasse.png)
 
@@ -68,7 +68,7 @@ Die grafische Benutzeroberfläche besteht aus folgenden Seiten:
   - Einer Liste zur Darstellung der Artikel im Warenkorb
   - Die Summe der Preise für die Artikel im Warenkorb
   - Einem Container für die Integration des Barcode-Scanners
-  - Einer Tastatur für die Eingabe von Werten (aktuell keine Funktion)
+  - Ein Nummernblock für die Eingabe von Werten (aktuell keine Funktion)
   - Die Leiste für den Abruf von Kassenfunktionen
 
   ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/dashboard_kasse.png)
@@ -164,9 +164,9 @@ app.post('/completeTasks/:id/:token/:taskid/:revision', function(req, res){
 ```
 
 ### Datensätze der Barcodes
-Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.controller.js) als Controller für zahlreiche Funktionalitäten und enthält darüber hinaus die Datensätze, die als Datenbank für die Speicherung der Informationen von Waren und Nutzern dienen. Die Speicherung dieser Informationen im Programmcode ist lediglich eine Vereinfachung im Rahmen des Hackathons, da auf diese Daten bereits zur Laufzeit zugegriffen werden kann. Programmatisch werden die erkannten Identifier aus den Barcodes verwendet, um die Datensätze zu identifizieren. Im konkreten handelt es sich um folgende Datensätze:
+Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Programmcode/smartApp/app/home/index.controller.js) als Controller für zahlreiche Funktionalitäten und enthält darüber hinaus die Datensätze, die als Datenbank für die Speicherung der Informationen von Waren und Nutzern dienen. Die Speicherung dieser Informationen im Programmcode ist lediglich eine Vereinfachung im Rahmen des Hackathons, da auf diese Daten bereits zur Laufzeit zugegriffen werden kann. Programmatisch werden die erkannten Identifier aus den Barcodes verwendet, um die Datensätze zu identifizieren. Im Konkreten handelt es sich um folgende Datensätze:
 
-* Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, das Bezeichnung des Items, eine Beschreibung, einen Preis und die Anzahl der Items im aktuellen Warenkorb.
+* Items: Enthält die Datensätze, die repräsentativ als digitales Abbild der Waren fungieren. Das Format der Datensätze beinhaltet die Barcode-ID, die Bezeichnung des Items, eine Beschreibung, einen Preis und die Anzahl der Items im aktuellen Warenkorb.
 
   ```javascript
   // [ Barcode-ID, Item, Description, Price, Number]
@@ -190,7 +190,7 @@ Im Programmcode fungiert die Datei [/smartApp/app/home/index.controller.js](http
   ];
   ```
 ### Visualisierter MVP Prozess
-Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration des MVPs behandelt wurden.
+Der smarte Checkout Prozess des MVP kann der folgenden Präsentation entnommen werden: [Visualisierter MVP Prozess.pptx](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Dateien/Visualisierter%20MVP%20Prozess.pptx). Die Präsentation enthält die einzelnen Schritte als Bildschirmaufnahmen, die bei der Demonstration des MVPs durchgeführt wurden.
 
 ## Installationsbeschreibung
 
