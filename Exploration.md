@@ -7,7 +7,7 @@ Die Varianten 1 und 2 bieten ein automatisches Abhaken der Liste, sowie eine ein
 
 Zusammenfassend dienen folgende Punkte als Grundlage für die Wahl der Variante 2 "Übertragung durch das Kassensystem":
 * Automatisches Abhaken der Liste (gilt auch für Variante 3)
-* Einfache Interaktion für den Anwender (gilt auch für Variante 3)
+* Einfache Interaktion durch den Anwender (gilt auch für Variante 3)
 * Optimale Nutzung gegebener Ressourcen
 * Nur geringe Anpassungen an der Einkaufslisten-App notwendig
 * Einbindung in das Kassensystem reduziert den Medienbruch
