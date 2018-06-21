@@ -4,8 +4,8 @@ Für die konkrete Realisierung im Rahmen des Hackathons wurde als Minimum Viable
 
 Es soll demonstriert werden, dass
 * die Kommunikation zwischen einer Kassenanwendung und einer App zur Einkaufslistenverwaltung realisiert werden kann,
-* die digitale Einkaufsliste automatisch aktualisieren werden kann und
-* sich Nutzer per Barcode identifiziert werden können.
+* die digitale Einkaufsliste automatisch aktualisiert werden kann und
+* Nutzer per Barcode identifiziert werden können.
 
 Hierbei wurde auf die bestehende App _Wunderlist_ zurückgegriffen, da diese bereits die Möglichkeit zur Verwaltung von Einkaufslisten bietet und damit nicht neu entwickelt werden muss. Gleiches gilt für die Erstellung von Barcodes, für das auf bestehende Anwendungen zurückgegriffen wurde.
 Der Fokus wurde wie beschrieben gewählt, um einen Prototypen zu erstellen, der die Grundfunktionalitäten darstellt und die Basis für weitere Entwicklungen bildet.
