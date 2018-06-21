@@ -58,7 +58,7 @@ Für das Vorgehen hat sich das Team auf die folgenden Punkte geeinigt.
 * Zuweisung der Verantwortlichkeiten
 * Aufsetzen der Hardware
 * Konzeption und Entwicklung des Lösungsansatzes
-* Implementierung des Minimal Valuable Product (MVP)
+* Implementierung des Minimal Viable Product (MVP)
 * Erstellung und sukzessive Erweiterung der Dokumentation
 
 **Hackathon Tag 2:**
@@ -68,5 +68,6 @@ Für das Vorgehen hat sich das Team auf die folgenden Punkte geeinigt.
 * Dreh des Erklärvideos
 * Präsentationsvorbereitung und Abschluss
 
-Das wissenschaftliche Vorgehen orientiert sich am Living Lab und wird bei den theoretischen Grundlagen unter dem gleichnamigen [Kapitel](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Theoretische-Grundlagen#living-lab) näher erläutert.
+Das wissenschaftliche Vorgehen orientiert sich am Living Lab und wird im gleichnamigen [Kapitel](https://github.com/Soley02/IoTBarcodeHHZ/wiki/Theoretische-Grundlagen#living-lab) unter den theoretischen Grundlagen näher erläutert.
+
 
