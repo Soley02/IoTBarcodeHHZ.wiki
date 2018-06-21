@@ -30,7 +30,7 @@ In dem dargestellten BPMN-Prozess wird der Einkaufsprozess visualisiert. Die ein
 5. In einem weiteren Schritt wird ein Abgleich zwischen der Einkaufsliste und dem Warenkorb durchgeführt. Beim Abgleich der Produkte wird geprüft, ob das Produkt auf der Einkaufsliste vorhanden ist oder nicht.
    * Vorhanden: Das Produkt wird von der Einkaufsliste abgehakt und ein Eintrag in der Historie hinzugefügt. 
    * Nicht vorhanden: Es wird ein Eintrag in der Historie hinzugefügt, da der Artikel gekauft wurde, allerdings kann dieser nicht in der Einkaufliste abgehakt werden. 
-6. Am Ende des Subprozesses **"Abgleich Warenkorb - Einkaufsliste"** wird eine Erinnerung in Form einer Push Notification in der App hinzugefügt.
+6. Am Ende des Subprozesses **"Abgleich Warenkorb - Einkaufsliste"** wird eine Erinnerung in Form einer Push-Benachrichtigung ausgelöst.
 7. Der Prozess wird anschließend beendet.
 
 
