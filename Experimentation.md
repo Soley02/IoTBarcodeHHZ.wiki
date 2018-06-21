@@ -214,7 +214,7 @@ Nun wurde eine USB-Webcam (Logitech C525) angeschlossen, die direkt funktionsfä
 ![Aufbau USB-Webcam](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Kamera.JPG)
 
 ### Installation eines Browsers
-Für die Ausführung der web-basierten Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da sich dieser Browser am besten für den Raspberry eignet.
+Für die Ausführung der web-basierten Kassenanwendung ist ein Browser notwendig. Hierfür wurde eine aktuelle Version von Chromium installiert, da sich dieser Browser am besten für den Raspberry Pi eignet.
 Im Rahmen des Hackathons wurden auch andere Browser getestet (beispielsweise Firefox-ESR, Midori, LuaKit), die sich jedoch aufgrund von Problemen bei der Webcam-Integration oder der Performanz nicht geeignet haben.
 
 ![Kassensystem_Browser](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_1326_1.JPG)
