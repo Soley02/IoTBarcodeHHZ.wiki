@@ -1,4 +1,4 @@
-Im Hackathon wurde anhand der bereits beschriebenen Technologien und Vorgehensweise ein Prototyp für den Smart Checkout erstellt. Hierbei wurde festgestellt, dass die Idee grundsätzlich mit heute vorhandener Technologie realisierbar ist.
+Im Hackathon wurde anhand der bereits beschriebenen Technologien und Vorgehensweisen ein Prototyp für den Smart Checkout erstellt. Hierbei wurde festgestellt, dass die Idee grundsätzlich mit heute vorhandener Technologie realisierbar ist.
 Bei den Tests mit dem Raspberry Pi ist jedoch aufgefallen, dass die CPU-Auslastung sehr hoch war, sobald die USB-Webcam angeschlossen und in der Kassenanwendung verwendet wurde. Dadurch wird auch die Dauer beeinflusst, die bis zur Erkennung des Barcodes benötigt wird.
 
 Um die Idee in die Realität umzusetzen, sind verschiedene weitere Schritte erforderlich:
