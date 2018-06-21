@@ -9,23 +9,25 @@ Ziel dieses Projekts ist es, ein IoT-System zu entwickeln, welches diesen manuel
 
 Das Projektteam besteht aus Studenten des [Herman Hollerith Zentrums](http://www.hhz.de/home/) (Studiengang [Services Computing](http://www.hhz.de/master/services-computing/)), welche dieses Projekt im Rahmen des Wahlfachs "Internet of Things" bearbeiten. Das Team unterteilt sich in die drei Arbeitsgruppen Entwicklung, Modellierung und Dokumentation, die im Folgenden beschrieben werden.
 
-### Entwicklung
-
-![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_7337.JPG)
-
-Zuständig für die Entwicklung des Proof of Concept (PoC) sind Marcel Boer und Mario Krämer. Sie erproben die Ideen und arbeiten an einem MVP bzw. der Realisierung eines Prototyps. Außerdem wird von ihnen die Experimentation dokumentiert.
-
 ### Modellierung 
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_7304.JPG)
 
 Zusätzlich zur technischen Evaluation ist es die Aufgabe des Projektteams, den vorliegenden Sachverhalt aus einer Makroperspektive zu beleuchten. Marcus Friedrich und Jan Niclas Weiss sind dafür zuständig, verschiedene Varianten zur Problemlösung zu definieren.
 
+### Entwicklung
+
+![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_7337.JPG)
+
+Zuständig für die Entwicklung des Proof of Concept (PoC) sind Marcel Boer und Mario Krämer. Sie erproben die Ideen und arbeiten an einem MVP bzw. der Realisierung eines Prototyps. Außerdem wird von ihnen die Experimentation dokumentiert.
+
 ### Dokumentation
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/IMG_7306.JPG)
 
 Damit der Hackathon Früchte tragen kann, muss das Erarbeitete dokumentiert werden. Der Weg von den ersten Ideen bis zum fertigen PoC wird von Philipp Noack und M. Soleyman Fazeli niedergeschrieben. 
+
+Das Ergebnis dieses Hackathons basiert auf der engen Zusammenarbeit aller beteiligten Arbeitsgruppen.
 
 ## Konzept
 
