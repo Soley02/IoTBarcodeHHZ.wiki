@@ -2,7 +2,7 @@ Abgesehen von der theoretischen Betrachtung, welche in der Vorlesung IoT und dem
 
 ## Manuelles Abhaken (Variante 1)
 
-Wie mit jeder Technologie muss auch für den gegebenen Sachverhalt ein Vorteil in der Adaption bestehen, wenn diese mit bereits bestehenden Lösungen verglichen wird. Aus diesem Grund wird im Folgenden der Lösungsansatz beschrieben, durch den das vorliegende Problem aktuell und ohne digitale Unterstützung gelöst wird - manuelles Abhaken. Dieses Vorgang ist in erster Linie zunächst zeitintensiv und fehleranfällig, jedoch schnell umsetzbar und flexibel. Der Kunde muss nach dem Einkauf seine beabsichtigte Einkaufsliste aktiv mit den gekauften Produkten abgleichen und Positionen auf der Liste abstreichen. Die Systeme _Einkaufsliste_ und _Kassensystem_ kommunizieren hierbei nicht miteinander. Daher handelt es sich um keine konsistente IoT Lösung.
+Wie mit jeder Technologie muss auch für den gegebenen Sachverhalt ein Vorteil in der Adaption bestehen, wenn diese mit bereits bestehenden Lösungen verglichen wird. Aus diesem Grund wird im Folgenden der Lösungsansatz beschrieben, durch den das vorliegende Problem aktuell und ohne digitale Unterstützung gelöst wird - manuelles Abhaken. Dieser Vorgang ist in erster Linie zunächst zeitintensiv und fehleranfällig, jedoch schnell umsetzbar und flexibel. Der Kunde muss nach dem Einkauf seine beabsichtigte Einkaufsliste aktiv mit den gekauften Produkten abgleichen und Positionen auf der Liste abstreichen. Die Systeme _Einkaufsliste_ und _Kassensystem_ kommunizieren hierbei nicht miteinander. Daher handelt es sich um keine konsistente IoT Lösung.
 
 ![](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/manuelles%20abhaken.PNG)
 
