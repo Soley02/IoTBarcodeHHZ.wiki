@@ -39,4 +39,4 @@ Die vier Hauptcharakteristika von Hackathons sind die folgenden:
 * Teilnehmer, die in kleinen Gruppen organisiert sind und intensiv arbeiten
 * Eine kurze Zeitspanne in der das Projekt vom Konzept bis zum Prototyp umgesetzt wird
 * Ein zentraler Ort an dem sich die Teams treffen, arbeiten und Ressourcen teilen
-* Unterstützung durch Organisatoren und Sponsoren in Form von technischer Ausrüstung, Essen sowie Betreuung
+* Unterstützung durch Organisatoren und Sponsoren in Form von technischer Ausrüstung, Verpflegung sowie Betreuung
