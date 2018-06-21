@@ -18,7 +18,7 @@ Die Modellierungssprache [Business Process Model and Notation (BPMN)](https://ww
 
 [![BPMN-Model](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/BPMN_Final.png)](https://raw.githubusercontent.com/Soley02/IoTBarcodeHHZ/master/Bilder/BPMN_Final.png)
 
-In dem dargestellten BPMN-Prozess wird der Einkaufsprozess visualisiert. Die einzelnen Schritte des Models sind: 
+In dem dargestellten BPMN-Prozess wird der Einkaufsprozess visualisiert. Die einzelnen Schritte des Modells sind: 
 
 1. Produkte werden eingescannt.
 2. Das Kassensystem listet alle Produkte auf.
