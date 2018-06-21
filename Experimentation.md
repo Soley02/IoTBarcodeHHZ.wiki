@@ -18,7 +18,7 @@ Die folgende Abbildung zeigt den Aufbau des MVP:
 Der Nachrichtenaustausch im MVP basiert auf einem Push/Pull Konzept. Beim Push wird der Nachrichtenaustausch initiiert und zum Sender übertragen. Auf der anderen Seite ist Pull die Anfrage für eine Information. Die Kassenanwendung fordert per Pull-Anfrage Daten (zum Beispiel für die Einkaufsliste und User-Informationen) von der Wunderlist-App an und per Push können die Einkaufsinformationen an die Wunderlist-App gesendet werden. Der Datentransport findet in zufälligen Intervallen statt, nachdem sich der Nutzer an der Kasse authentifiziert hat und der smarte Checkout durchgeführt wurde.
 
 ### Architekturmodell
-Die folgende Abbildung zeigt das Architekturmodell nach Elgar Fleisch et al., das die Aufteilung des MVP in die verschiedene Architektur-Layer darstellt. Dieses wurde verwendet, da der komplette IoT-Stack anhand dieses Architektur verständlich abgebildet werden kann. Anhand der Abbildung wird darüber hinaus deutlich, dass IoT mehr als eine Telemetrie-Applikation ist und zusätzliche Hintergrund-Services bietet.
+Die folgende Abbildung zeigt das Architekturmodell nach Elgar Fleisch et al., das die Aufteilung des MVP in die verschiedenen Architektur-Layer darstellt. Dieses wurde verwendet, da der komplette IoT-Stack anhand dieser Architektur verständlich abgebildet werden kann. Anhand der Abbildung wird darüber hinaus deutlich, dass IoT mehr als eine Telemetrie-Applikation ist und zusätzliche Hintergrund-Services bietet.
 
 ![Architekturmodell](https://github.com/Soley02/IoTBarcodeHHZ/blob/master/Bilder/Achitekturmodell3.JPG)
 
